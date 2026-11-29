@@ -1,120 +1,5 @@
 [
   {
-    "title": "ClawDOS - DOS용 AI 코딩 에이전트",
-    "link": "https://news.hada.io/topic?id=37604&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "마음으로 몸을 이끌어, 몸이 나를 이끌게 하기",
-    "link": "https://news.hada.io/topic?id=37603&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Astra 6.2와 Sol 6.2, SimpleBench에서 부진",
-    "link": "https://news.hada.io/topic?id=37602&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "UI SDK - AI 에이전트가 UI의 기본 동작을 조합해 컴포넌트를 만드는 라이브러리",
-    "link": "https://news.hada.io/topic?id=37600&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "췌장암 치료 알약, ‘수십 년 만의 최대 돌파구’로 평가받음",
-    "link": "https://news.hada.io/topic?id=37598&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-    "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "A tale of two Nvidias",
-    "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Here are the top AI agents that can live in your text messages",
-    "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "link": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
-    "link": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "OpenRouter Cuts Three Providers After AI Prompt Exposure Findings",
-    "link": "https://www.unite.ai/openrouter-cuts-three-providers-after-ai-prompt-exposure-findings/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Together AI Discloses Prompt Leak After Coding Agent Exposed Credential",
-    "link": "https://www.unite.ai/together-ai-discloses-prompt-leak-after-coding-agent-exposed-credential/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Lean and Mathlib Communities Certify Claude-Assisted Riemann Proof",
-    "link": "https://www.unite.ai/lean-and-mathlib-communities-certify-claude-assisted-riemann-proof/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "PcapAnalyzer - 27개 문제 탐지기를 갖춘 셀프 호스팅 pcap 분석기",
-    "link": "https://news.hada.io/topic?id=37636&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Upload2Shell(CVE-2026-125396) - Ghostscript 샌드박스를 우회하는 문서 처리 취약점",
-    "link": "https://news.hada.io/topic?id=37635&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "YC와 스타트업의 이민 업무를 맡는 변호사 Peter Roberts입니다. 무엇이든 물어보세요",
-    "link": "https://news.hada.io/topic?id=37630&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "나스닥, 2026년 상승분 모두 반납",
-    "link": "https://news.hada.io/topic?id=37629&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "심각한 사이버공격 배후에 막대한 자금력을 갖춘 세력이 있는 것으로 추정",
-    "link": "https://news.hada.io/topic?id=37628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-    "link": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "monday.com vs. ClickUp: Which Is Better for Managing Work?",
-    "link": "https://www.unite.ai/monday-vs-clickup/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Robotics in 2027: The Winners Will Be Measured in Hours Without Human Help",
-    "link": "https://www.unite.ai/robotics-in-2027-the-winners-will-be-measured-in-hours-without-human-help/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Anthropic Sought Limits on IPO Deal Teams and Work with Rivals",
-    "link": "https://www.unite.ai/anthropic-sought-limits-on-ipo-deal-teams-and-work-with-rivals/",
-    "date": "2026-11-22"
-  },
-  {
-    "title": "Tesla Rolls Out FSD V15 with Reality View and Vision Upgrades",
-    "link": "https://www.unite.ai/tesla-rolls-out-fsd-v15-with-reality-view-and-vision-upgrades/",
-    "date": "2026-11-22"
-  },
-  {
     "title": "Internet Archive의 잊힌 영상으로 만든 무료 대안 TV 네트워크",
     "link": "https://news.hada.io/topic?id=37690&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-23"
@@ -1077,6 +962,56 @@
   {
     "title": "AI Tutoring in 2027: Startups Will Have to Prove Students Learn More",
     "link": "https://www.unite.ai/ai-tutoring-in-2027-startups-will-have-to-prove-students-learn-more/",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
+    "link": "https://news.hada.io/topic?id=38044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "PocketBase가 GitHub를 떠남",
+    "link": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+    "link": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+    "link": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "내 게임을 C3로 다시 작성했다",
+    "link": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Samsung Electronics Plans CES Debut for Humanoid Prototype",
+    "link": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre",
+    "link": "https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Slack vs. Miro: Team Communication or Visual Collaboration?",
+    "link": "https://www.unite.ai/slack-vs-miro/",
     "date": "2026-11-29"
   }
 ]
