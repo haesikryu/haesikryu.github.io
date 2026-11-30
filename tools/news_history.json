@@ -1,75 +1,5 @@
 [
   {
-    "title": "Internet Archive의 잊힌 영상으로 만든 무료 대안 TV 네트워크",
-    "link": "https://news.hada.io/topic?id=37690&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "GL.iNet 보안 공지 2026-11-20: 라우터와 KVM 악성코드 감염 대응",
-    "link": "https://news.hada.io/topic?id=37689&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "에이전트 시대의 Postgres 데이터베이스",
-    "link": "https://news.hada.io/topic?id=37687&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Nespresso의 캡슐당 커피 중량 감축 프로젝트",
-    "link": "https://news.hada.io/topic?id=37686&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Alibaba에서 구한 RISC-V 보드에 NixOS 구동하기",
-    "link": "https://news.hada.io/topic?id=37685&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-    "link": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-    "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Why data centers are at the center of the Big Tech backlash",
-    "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Perplexity and Intelligence",
-    "link": "https://openai.com/index/perplexity-and-intelligence",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Visa CLI Adds Card Verification for AI Agents and OUSD Task Payouts",
-    "link": "https://www.unite.ai/visa-cli-adds-card-verification-for-ai-agents-and-ousd-task-payouts/",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "XPENG Moves Public NGP Rides Into Its Paris Retail Store",
-    "link": "https://www.unite.ai/xpeng-moves-public-ngp-rides-into-its-paris-retail-store/",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Jay Clayton to Temporarily Serve as Acting National Cyber Director",
-    "link": "https://www.unite.ai/jay-clayton-to-temporarily-serve-as-acting-national-cyber-director/",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Bessent Declines to Back Huang’s Return Amid Nvidia Investigations",
-    "link": "https://www.unite.ai/bessent-declines-to-back-huangs-return-amid-nvidia-investigations/",
-    "date": "2026-11-23"
-  },
-  {
-    "title": "Employee Health Benefits End at Foundation Future Industries",
-    "link": "https://www.unite.ai/employee-health-benefits-end-at-foundation-future-industries/",
-    "date": "2026-11-23"
-  },
-  {
     "title": "Ladybird 브라우저, 알파 버전 공개",
     "link": "https://news.hada.io/topic?id=37724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-24"
@@ -1062,6 +992,66 @@
   {
     "title": "UBTECH Introduces Walker S3 as Its New Industrial Humanoid Robot",
     "link": "https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "ICE, 이민자 체포 위한 Flock 카메라 사용 급증",
+    "link": "https://news.hada.io/topic?id=38106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "양자내성 암호화 도입 현황",
+    "link": "https://news.hada.io/topic?id=38104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Show GN: AI 구독료 계산기 – 겹치는 AI 구독과 한 달에 줄일 수 있는 돈 (가입·저장 없음)",
+    "link": "https://news.hada.io/topic?id=38103&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Claude와 내가 왜소행성 후보를 발견했다",
+    "link": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "과소평가된 감사할 이유들 VI",
+    "link": "https://news.hada.io/topic?id=38099&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+    "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Circles Sets Global Growth Plan Around AI-Native Telecom Platform",
+    "link": "https://www.unite.ai/circles-sets-global-growth-plan-around-ai-native-telecom-platform/",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Lockheed Martin Sends Robotic Welding Payload to Space Station",
+    "link": "https://www.unite.ai/lockheed-martin-sends-robotic-welding-payload-to-space-station/",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "ScreenPoint Launches MammoCloud and Unveils TRI5 Breast Cancer Risk AI",
+    "link": "https://www.unite.ai/screenpoint-launches-mammocloud-and-unveils-tri5-breast-cancer-risk-ai/",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Rocket to Shut Down After Investors Cancel Planned Funding Round",
+    "link": "https://www.unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round/",
     "date": "2026-11-30"
   }
 ]
