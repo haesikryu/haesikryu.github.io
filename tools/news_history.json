@@ -1,235 +1,5 @@
 [
   {
-    "title": "Ladybird 브라우저, 알파 버전 공개",
-    "link": "https://news.hada.io/topic?id=37724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Win4wine - Wine에서 Windows 셸을 Linux 데스크톱으로 실행",
-    "link": "https://news.hada.io/topic?id=37723&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Nospeaker - 햅틱 모터로 MacBook 트랙패드가 말하게 만들기",
-    "link": "https://news.hada.io/topic?id=37722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Nvidia, Jensen Huang을 CEO로 복귀시킴",
-    "link": "https://news.hada.io/topic?id=37721&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "보안 지옥의 다음 단계",
-    "link": "https://news.hada.io/topic?id=37719&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-    "link": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-    "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Jensen Huang isn’t out of the woods yet",
-    "link": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-    "link": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
-    "link": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-    "link": "https://huggingface.co/blog/allenai/robotrack",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "How to build and maintain an agentic evaluation",
-    "link": "https://huggingface.co/blog/agentic-evals",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Marvel crams every superhero ever into Avengers: Doomsday final trailer",
-    "link": "https://arstechnica.com/culture/2026/11/marvel-crams-every-superhero-ever-into-avengers-doomsday-final-trailer/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-    "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "COP31 ends in failure as countries split over fossil fuels, climate finance",
-    "link": "https://arstechnica.com/science/2026/11/cop31-ends-in-failure-as-countries-split-over-fossil-fuels-climate-finance/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "F1 in Las Vegas: You've never seen an F1 race like this before",
-    "link": "https://arstechnica.com/cars/2026/11/f1-in-las-vegas-youve-never-seen-an-f1-race-like-this-before/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Tri-screen portable monitors aren’t for the faint of heart",
-    "link": "https://arstechnica.com/gadgets/2026/11/a-triple-screen-portable-monitor-means-more-pixels-and-more-bulk/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "AWS Releases Strands Decider V2 and Sandboxes More Coding Agents",
-    "link": "https://www.unite.ai/aws-releases-strands-decider-v2-and-sandboxes-more-coding-agents/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Google Adds File Slicing and Native Office Support to Gemini API",
-    "link": "https://www.unite.ai/google-adds-file-slicing-and-native-office-support-to-gemini-api/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Anthropic Launches Zero-Retention Enterprise Frontier Safeguards Beta",
-    "link": "https://www.unite.ai/anthropic-launches-zero-retention-enterprise-frontier-safeguards-beta/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Mercedes-Benz Adopts Atlas AI Agents for Factory Electrical Diagnostics",
-    "link": "https://www.unite.ai/mercedes-benz-adopts-atlas-ai-agents-for-factory-electrical-diagnostics/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Google Research Details DeepCrossAttention’s Dynamic Layer Routing",
-    "link": "https://www.unite.ai/google-research-details-deepcrossattentions-dynamic-layer-routing/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Show GN: Whaatcher - AI 에이전트 기반 W/F에 최적화된 새로운 지향점의 개발 도구",
-    "link": "https://news.hada.io/topic?id=37766&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "뉴욕주, 지속 비용 없는 자동차 내장 기능의 구독료와 구매 후 추가 요금 금지",
-    "link": "https://news.hada.io/topic?id=37765&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "뉴욕주, 자동차 구독료와 구매 후 추가 요금 금지",
-    "link": "https://news.hada.io/topic?id=37764&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Show GN: Synology Markdown Note - Synology Note Station용 Markdown 편집기",
-    "link": "https://news.hada.io/topic?id=37757&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Bored.com: 심심할 때 둘러볼 재미있고 흥미로운 웹사이트 모음",
-    "link": "https://news.hada.io/topic?id=37755&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-    "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-    "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-    "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-    "link": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-    "link": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "link": "https://openai.com/index/introducing-shirudo",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Connected intelligence for in-house legal",
-    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Trump halts Iowa detonation, says new governor to blame if it blows accidentally",
-    "link": "https://arstechnica.com/health/2026/11/trump-halts-iowa-detonation-says-new-governor-to-blame-if-it-blows-accidentally/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-    "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Russia will launch a routine ISS supply mission tomorrow—apparently, it's a big secret",
-    "link": "https://arstechnica.com/space/2026/11/russia-will-launch-a-routine-iss-supply-mission-tomorrow-apparently-its-a-big-secret/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Surveillance pricing uses our personal data to make us pay more",
-    "link": "https://arstechnica.com/tech-policy/2026/11/surveillance-pricing-uses-our-personal-data-to-make-us-pay-more/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Amazon fights Delivery Protection Act by putting stickers on its packages",
-    "link": "https://arstechnica.com/tech-policy/2026/11/amazon-fights-delivery-protection-act-by-putting-stickers-on-its-packages/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Meta Brings Muse Personal AI Agent to UK With Purchase Controls",
-    "link": "https://www.unite.ai/meta-brings-muse-personal-ai-agent-to-uk-with-purchase-controls/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "AWS Makes Bedrock Trusted Access Program API Generally Available",
-    "link": "https://www.unite.ai/aws-makes-bedrock-trusted-access-program-api-generally-available/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "DXC Launches Frontier Code Assurance with Claude Mythos",
-    "link": "https://www.unite.ai/dxc-launches-frontier-code-assurance-with-claude-mythos/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "Prosecutors Detail Alleged Recordings of OpenAI Meetings in Bail Fight",
-    "link": "https://www.unite.ai/prosecutors-detail-alleged-recordings-of-openai-meetings-in-bail-fight/",
-    "date": "2026-11-24"
-  },
-  {
-    "title": "BIS Adds Megaspeed and Six Other Entities to Entity List",
-    "link": "https://www.unite.ai/bis-adds-megaspeed-and-six-other-entities-to-entity-list/",
-    "date": "2026-11-24"
-  },
-  {
     "title": "Grafana 12.4.16, 13.0.14, 13.1.11, 13.2.7, 13.3.2 (여러 CVE 관련)",
     "link": "https://news.hada.io/topic?id=37814&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-25"
@@ -1192,6 +962,111 @@
   {
     "title": "Datadog Automates Incident Response and Adds Controls for AI Agents",
     "link": "https://www.unite.ai/datadog-automates-incident-response-and-adds-controls-for-ai-agents/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "동형 암호화된 Llama 3.1 8B, 초당 1.7토큰으로 실행",
+    "link": "https://news.hada.io/topic?id=38188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Netflix, GlowNet으로 저품질 미디어를 제작용 HDR로 변환",
+    "link": "https://news.hada.io/topic?id=38187&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "보안은 늘 다음 차례였다 – AI 업무 환경 보안 점검표를 만들고 건네기까지",
+    "link": "https://news.hada.io/topic?id=38186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
+    "link": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
+    "link": "https://news.hada.io/topic?id=38184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+    "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+    "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "China’s new export rules may block US access to robotics hardware",
+    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Apple launches its first (RED) products in three years",
+    "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "NVIDIA Introduces Verified CUDA-X Skills and Vera RTX PRO Server",
+    "link": "https://www.unite.ai/nvidia-introduces-verified-cuda-x-skills-and-vera-rtx-pro-server/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "NVIDIA Expands US AI Manufacturing and Data-Center Job Training",
+    "link": "https://www.unite.ai/nvidia-expands-us-ai-manufacturing-and-data-center-job-training/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Akamai Introduces Agent Security to Govern Enterprise AI Agents",
+    "link": "https://www.unite.ai/akamai-introduces-agent-security-to-govern-enterprise-ai-agents/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "7 End-of-Year Takeaways on AI Chatbot Development in 2026",
+    "link": "https://www.unite.ai/ai-chatbot-trends-2026/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease",
+    "link": "https://www.unite.ai/hut-8-to-build-200-mw-ai-data-center-in-house-under-18-year-lease/",
     "date": "2026-12-01"
   }
 ]
