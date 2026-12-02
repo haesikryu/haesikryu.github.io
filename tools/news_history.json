@@ -1,140 +1,5 @@
 [
   {
-    "title": "Grafana 12.4.16, 13.0.14, 13.1.11, 13.2.7, 13.3.2 (여러 CVE 관련)",
-    "link": "https://news.hada.io/topic?id=37814&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Matrix Multiplication의 Θ(n^2.25) 시간 복잡도 [pdf]",
-    "link": "https://news.hada.io/topic?id=37813&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "심장마비와 뇌졸중 위험, 수십 년 전에 감지 가능",
-    "link": "https://news.hada.io/topic?id=37812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Show GN: Tern - Ctrl+ㅊ 를 Ctrl-C 로 처리해주는 한글 특화 터미널 에뮬레이터 앱",
-    "link": "https://news.hada.io/topic?id=37811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "GPT-6 모델, 내재적 단백질 설계 능력 입증",
-    "link": "https://news.hada.io/topic?id=37808&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-    "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-    "link": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Even the best AI agents struggle with everyday life",
-    "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-    "link": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "How Intentful uses dots to make more time for growth",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-    "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Half of NASA's aging Mars fleet knocked offline by technical issues",
-    "link": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Microsoft's historic cloud outage exposed an engineering “fog of war”",
-    "link": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "What's going on with the Riemann hypothesis?",
-    "link": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Back-to-back measles deaths is our new reality; US tally now at 14",
-    "link": "https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-    "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "OpenAI Preprint Reports 9/4 Bound for Matrix Multiplication",
-    "link": "https://www.unite.ai/openai-preprint-reports-9-4-bound-for-matrix-multiplication/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Perplexity Guide Details Permission and Citation Tests for AI Search",
-    "link": "https://www.unite.ai/perplexity-guide-details-permission-and-citation-tests-for-ai-search/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "OpenTable Agrees to Acquire Me&u for Voice AI and Venue Software",
-    "link": "https://www.unite.ai/opentable-agrees-to-acquire-me-and-u-for-voice-ai-and-venue-software/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Together AI Launches Preemptible GPU Compute at Half On-Demand Rates",
-    "link": "https://www.unite.ai/together-ai-launches-preemptible-gpu-compute-at-half-on-demand-rates/",
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Judge Grants Bond to Former OpenAI Engineer in Recording Case",
-    "link": "https://www.unite.ai/judge-grants-bond-to-former-openai-engineer-in-recording-case/",
-    "date": "2026-11-25"
-  },
-  {
     "title": "Google, 정수 소인수분해와 이산로그 등을 다룬 Cogentic 논문 공개",
     "link": "https://news.hada.io/topic?id=37842&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-26"
@@ -1068,5 +933,135 @@
     "title": "Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease",
     "link": "https://www.unite.ai/hut-8-to-build-200-mw-ai-data-center-in-house-under-18-year-lease/",
     "date": "2026-12-01"
+  },
+  {
+    "title": "경쟁 우위의 해자가 가라앉고 있다",
+    "link": "https://news.hada.io/topic?id=38261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
+    "link": "https://news.hada.io/topic?id=38260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "NSA, 포스트 양자 암호로 즉각 전환 권고",
+    "link": "https://news.hada.io/topic?id=38259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
+    "link": "https://news.hada.io/topic?id=38258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "&quot;AI&quot;에 반대하는 이유",
+    "link": "https://news.hada.io/topic?id=38257&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "A more tailored Google Search that’s uniquely yours",
+    "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "How new materials can beat copper for internal chip wiring",
+    "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+    "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Professor says West Point fired him for challenging climate science censorship",
+    "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "You can now hail a robotaxi through Uber in Las Vegas",
+    "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Do adults need a measles booster vaccine? It's complicated.",
+    "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Anthropic Study Links Intentional Claude Use to Higher Wellbeing",
+    "link": "https://www.unite.ai/anthropic-study-links-intentional-claude-use-to-higher-wellbeing/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Novarc to Add Adaptive Welding AI to Valstad’s Shipbuilding Robots",
+    "link": "https://www.unite.ai/novarc-to-add-adaptive-welding-ai-to-valstads-shipbuilding-robots/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Enchanted Tools Seeks Buyer for Mirokaï Robot Business in Liquidation",
+    "link": "https://www.unite.ai/enchanted-tools-seeks-buyer-for-mirokai-robot-business-in-liquidation/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Lutnick Agrees to Closed-Door Senate Panel Interview on Nvidia Exports",
+    "link": "https://www.unite.ai/lutnick-agrees-to-closed-door-senate-panel-interview-on-nvidia-exports/",
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Starburst Unveils Nitro to Cut CPU Use in AI Agent Queries",
+    "link": "https://www.unite.ai/starburst-unveils-nitro-to-cut-cpu-use-in-ai-agent-queries/",
+    "date": "2026-12-03"
   }
 ]
