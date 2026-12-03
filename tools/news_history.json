@@ -1,215 +1,5 @@
 [
   {
-    "title": "Google, 정수 소인수분해와 이산로그 등을 다룬 Cogentic 논문 공개",
-    "link": "https://news.hada.io/topic?id=37842&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "개당 3달러로 미국 재무부 서브도메인 탈취하기",
-    "link": "https://news.hada.io/topic?id=37841&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Windows Loudness Equalization을 역공학해 PipeWire로 이식",
-    "link": "https://news.hada.io/topic?id=37840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Marginalia Search, 자금, C++, Rust, AI와 이런저런 이야기",
-    "link": "https://news.hada.io/topic?id=37838&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Show HN: 브라우저에서 다시 실행하는 옛 Nvidia와 ATI 기술 데모",
-    "link": "https://news.hada.io/topic?id=37835&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "State AGs fight Character.AI’s plan to auction off users’ private chats",
-    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "An Indic Voice Agent with CUGA",
-    "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Ladybird's new alpha shows there's life beyond Chromium",
-    "link": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Etsy clarifies AI terms after seller backlash",
-    "link": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-    "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
-    "link": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Lead azide detonation sends clouds over Iowa as questions of health risks swirl",
-    "link": "https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Guilherme Joventino, Co-Founder & COO of MIGNOW – Interview Series",
-    "link": "https://www.unite.ai/guilherme-joventino-co-founder-coo-of-mignow-interview-series/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "When One Robot Learns, Can a Thousand Others Follow?",
-    "link": "https://www.unite.ai/robot-learning-from-humans-and-other-robots/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Anthropic Details Claude-Assisted Rust Migration of Messages API",
-    "link": "https://www.unite.ai/anthropic-details-claude-assisted-rust-migration-of-messages-api/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Elisa Seghetti, Co-Founder & CEO of Saturn Dynamics – Interview Series",
-    "link": "https://www.unite.ai/elisa-seghetti-co-founder-ceo-of-saturn-dynamics-interview-series/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "XPENG Debuts IRON Humanoid and Outlines Store Training Plan",
-    "link": "https://www.unite.ai/xpeng-debuts-iron-humanoid-and-outlines-store-training-plan/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Show GN: 하루뇌운동 - 60세 이상을 위한 매일 2분 두뇌 측정과 시간 제한 없는 훈련 게임",
-    "link": "https://news.hada.io/topic?id=37878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Ubuntu의 느린 보안 대응",
-    "link": "https://news.hada.io/topic?id=37876&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "1인 조직이 온다",
-    "link": "https://news.hada.io/topic?id=37871&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "우리가 알던 기능 발견 방식의 종말",
-    "link": "https://news.hada.io/topic?id=37870&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "지금 효과를 내는 B2B GTM 전략 5가지와 실제 사례",
-    "link": "https://news.hada.io/topic?id=37868&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-    "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-    "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Where scientists draw the line on AI agents",
-    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "European spacecraft finds chaotic scene after asteroid deflection experiment",
-    "link": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Google search alternative Kagi launches Gmail rival",
-    "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Backblaze explains why it's sharing customer information with advertisers",
-    "link": "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "The FCC has authorized SpaceX to deploy 1 million satellites",
-    "link": "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "XEBO.ai Raises $10.5M Series A to Expand Agentic AI and Analytics",
-    "link": "https://www.unite.ai/xebo-ai-raises-10-5m-series-a-to-expand-agentic-ai-and-analytics/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "RoboSense LiDAR Sales Surge as Robotics and AI Sensing Expand",
-    "link": "https://www.unite.ai/robosense-lidar-sales-surge-as-robotics-and-ai-sensing-expand/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "S&P Global Ratings Puts NVIDIA’s AA Ratings on CreditWatch",
-    "link": "https://www.unite.ai/s-and-p-global-ratings-puts-nvidias-aa-ratings-on-creditwatch/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Fireworks AI Adds Tencent’s Hy4 Flash to Its Serverless API",
-    "link": "https://www.unite.ai/fireworks-ai-adds-tencents-hy4-flash-to-its-serverless-api/",
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Tempus AI Secures $385M Term Loan Facility to Fund Personalis Deal",
-    "link": "https://www.unite.ai/tempus-ai-secures-385m-term-loan-facility-to-fund-personalis-deal/",
-    "date": "2026-11-26"
-  },
-  {
     "title": "Moat: OpenRouter를 대체하는 서비스",
     "link": "https://news.hada.io/topic?id=37908&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-27"
@@ -1063,5 +853,185 @@
     "title": "Starburst Unveils Nitro to Cut CPU Use in AI Agent Queries",
     "link": "https://www.unite.ai/starburst-unveils-nitro-to-cut-cpu-use-in-ai-agent-queries/",
     "date": "2026-12-03"
+  },
+  {
+    "title": "NixOS 26.11 - GNOME 51과 GCC 16을 도입한 Linux 배포판 릴리스",
+    "link": "https://news.hada.io/topic?id=38328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "인간의 생각을 Qwen으로 전달하기",
+    "link": "https://news.hada.io/topic?id=38327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Show HN: 스템 추출과 NAM 리그를 지원하는 오픈소스 기타 연습 스튜디오",
+    "link": "https://news.hada.io/topic?id=38326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Adobe Acrobat Pro 2020 영구 라이선스, 더 이상 지원되지 않음",
+    "link": "https://news.hada.io/topic?id=38325&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Superlogical의 터미널 앱 Rex, 초대 없이 무료로 이용 가능",
+    "link": "https://news.hada.io/topic?id=38324&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "How we measure alignment",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Killed by a cheesesteak: Man dies from mysterious tick-linked allergy",
+    "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Two intact royal tombs discovered in Guatemalan jungle",
+    "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+    "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Google gives Googlebook OS some much-needed attention in big December update",
+    "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+    "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+    "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
+    "link": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+    "link": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "A concrete vision: Saint-Gobain and Microsoft Discovery build for the future",
+    "link": "https://news.microsoft.com/source/emea/features/a-concrete-vision-saint-gobain-and-microsoft-discovery-build-for-the-future/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Multi-Million-Dollar SBIR Award Sends Digit to Robins AFB Inspections",
+    "link": "https://www.unite.ai/multi-million-dollar-sbir-award-sends-digit-to-robins-afb-inspections/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "3M Expands AWS AI Collaboration with 30,000-Employee Quick Rollout",
+    "link": "https://www.unite.ai/3m-expands-aws-ai-collaboration-with-30-000-employee-quick-rollout/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "OpenAI Reports Rising Evaluation Awareness Across Model Generations",
+    "link": "https://www.unite.ai/openai-reports-rising-evaluation-awareness-across-model-generations/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "OpenEvidence Offers Enterprise AI With No License or Integration Fees",
+    "link": "https://www.unite.ai/openevidence-offers-enterprise-ai-with-no-license-or-integration-fees/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Google Releases MedGemma 2 for Clinical Tool Use and Edge Devices",
+    "link": "https://www.unite.ai/google-releases-medgemma-2-for-clinical-tool-use-and-edge-devices/",
+    "date": "2026-12-04"
   }
 ]
