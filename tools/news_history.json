@@ -1,95 +1,5 @@
 [
   {
-    "title": "Claude Code의 사보타주: 예비 벤치마킹",
-    "link": "https://news.hada.io/topic?id=38005&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "작별 인사: Heretic 개발 활동 종료와 저장소 아카이브",
-    "link": "https://news.hada.io/topic?id=38003&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Rayshader 1.0: 행렬을 벗어나 공간 데이터를 바로 3D로",
-    "link": "https://news.hada.io/topic?id=38002&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Show GN: 눈떠보니 건물주 – Expo로 1인 개발한 건물 운영 시뮬레이션 게임 (유료, iOS·Android)",
-    "link": "https://news.hada.io/topic?id=38001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "9/UX: Macintosh에서 영감을 받은 9front용 데스크톱",
-    "link": "https://news.hada.io/topic?id=38000&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-    "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "AI Tutoring in 2027: Startups Will Have to Prove Students Learn More",
-    "link": "https://www.unite.ai/ai-tutoring-in-2027-startups-will-have-to-prove-students-learn-more/",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
-    "link": "https://news.hada.io/topic?id=38044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "PocketBase가 GitHub를 떠남",
-    "link": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
-    "link": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
-    "link": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "내 게임을 C3로 다시 작성했다",
-    "link": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Samsung Electronics Plans CES Debut for Humanoid Prototype",
-    "link": "https://www.unite.ai/samsung-electronics-plans-ces-debut-for-humanoid-prototype/",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre",
-    "link": "https://www.unite.ai/arvica-cloud-secures-us-28m-commitment-for-queensland-ai-data-centre/",
-    "date": "2026-11-29"
-  },
-  {
-    "title": "Slack vs. Miro: Team Communication or Visual Collaboration?",
-    "link": "https://www.unite.ai/slack-vs-miro/",
-    "date": "2026-11-29"
-  },
-  {
     "title": "Show GN: Markdown Preview Editor &amp; Diff - 미리보기에서 표를 고치고 바뀐 셀을 확인하는 VS Code 확장",
     "link": "https://news.hada.io/topic?id=38066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-11-30"
@@ -1002,6 +912,66 @@
   {
     "title": "Liam Byrne Seeks Confidential METR Report After Anthropic Refusal",
     "link": "https://www.unite.ai/liam-byrne-seeks-confidential-metr-report-after-anthropic-refusal/",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
+    "link": "https://news.hada.io/topic?id=38447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
+    "link": "https://news.hada.io/topic?id=38444&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
+    "link": "https://news.hada.io/topic?id=38443&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "P-256은 아마도 안전하지 않을 것이다",
+    "link": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "기업을 위한 코딩 에이전트 보안 가이드",
+    "link": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "US official: China tested a new kind of space weapon nobody else has",
+    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies",
+    "link": "https://www.unite.ai/odyssey-ceo-details-few-shot-adaptation-across-robot-bodies/",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "Anthropic and OpenAI Move Up Post-Quantum Migration After AI Discoveries",
+    "link": "https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/",
     "date": "2026-12-06"
   }
 ]
