@@ -1,250 +1,5 @@
 [
   {
-    "title": "남세균은 모사된 화성 환경에 적응할 수 있음",
-    "link": "https://news.hada.io/topic?id=38140&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Linux 커널에 숨겨진 TCP 속도 제한의 원인 추적",
-    "link": "https://news.hada.io/topic?id=38139&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "대기 중 CO2 농도가 우리의 지능을 낮추고 불안하게 만드는가?",
-    "link": "https://news.hada.io/topic?id=38138&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Jensen Huang의 복귀는 기술 업계의 수치다",
-    "link": "https://news.hada.io/topic?id=38137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Roc 0.1.0, 8년 개발 끝에 나온 함수형 프로그래밍 언어의 첫 정식 버전 번호 릴리스",
-    "link": "https://news.hada.io/topic?id=38136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Google backtracks on controversial AI training policy",
-    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "People must remain in control of the future",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "AutoFA: Towards Targeted AI Improvement",
-    "link": "https://huggingface.co/blog/nvidia/autofa",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Edge AI in wonderland",
-    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-    "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-    "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "The Star Wars: Starfighter teaser is finally here",
-    "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-    "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-    "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI Proposes Shared Limits on Superintelligence Development",
-    "link": "https://www.unite.ai/openai-proposes-shared-limits-on-superintelligence-development/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic Plans Disclosure on Post-Quantum Encryption Security",
-    "link": "https://www.unite.ai/anthropic-plans-disclosure-on-post-quantum-encryption-security/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Salesforce Brings Seller Workflows to AWS Quick with Beta Plugin",
-    "link": "https://www.unite.ai/salesforce-brings-seller-workflows-to-aws-quick-with-beta-plugin/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic Model Finds 18-Year-Old Pre-Boot Firmware Flaw",
-    "link": "https://www.unite.ai/anthropic-model-finds-18-year-old-pre-boot-firmware-flaw/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Datadog Automates Incident Response and Adds Controls for AI Agents",
-    "link": "https://www.unite.ai/datadog-automates-incident-response-and-adds-controls-for-ai-agents/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "동형 암호화된 Llama 3.1 8B, 초당 1.7토큰으로 실행",
-    "link": "https://news.hada.io/topic?id=38188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Netflix, GlowNet으로 저품질 미디어를 제작용 HDR로 변환",
-    "link": "https://news.hada.io/topic?id=38187&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "보안은 늘 다음 차례였다 – AI 업무 환경 보안 점검표를 만들고 건네기까지",
-    "link": "https://news.hada.io/topic?id=38186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Show GN: KoTag Guard - 위인명과 고객명을 구분해 마스킹하는 로컬 한국어 LLM 프록시",
-    "link": "https://news.hada.io/topic?id=38185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Advent of Puzzles - 논리 퍼즐 25개로 구성된 어드벤트 캘린더",
-    "link": "https://news.hada.io/topic?id=38184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "How agents are reshaping software engineering",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-    "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-    "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "China’s new export rules may block US access to robotics hardware",
-    "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Apple launches its first (RED) products in three years",
-    "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Amazon takes another shot at productivity software, this time with AI agents",
-    "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "NVIDIA Introduces Verified CUDA-X Skills and Vera RTX PRO Server",
-    "link": "https://www.unite.ai/nvidia-introduces-verified-cuda-x-skills-and-vera-rtx-pro-server/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "NVIDIA Expands US AI Manufacturing and Data-Center Job Training",
-    "link": "https://www.unite.ai/nvidia-expands-us-ai-manufacturing-and-data-center-job-training/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Akamai Introduces Agent Security to Govern Enterprise AI Agents",
-    "link": "https://www.unite.ai/akamai-introduces-agent-security-to-govern-enterprise-ai-agents/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "7 End-of-Year Takeaways on AI Chatbot Development in 2026",
-    "link": "https://www.unite.ai/ai-chatbot-trends-2026/",
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Hut 8 to Build 200 MW AI Data Center In-House Under 18-Year Lease",
-    "link": "https://www.unite.ai/hut-8-to-build-200-mw-ai-data-center-in-house-under-18-year-lease/",
-    "date": "2026-12-01"
-  },
-  {
     "title": "경쟁 우위의 해자가 가라앉고 있다",
     "link": "https://news.hada.io/topic?id=38261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-03"
@@ -1082,6 +837,91 @@
   {
     "title": "Linux Foundation Plans Velox Foundation After Meta Contribution",
     "link": "https://www.unite.ai/linux-foundation-plans-velox-foundation-after-meta-contribution/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Allstate CEO “광범위한 기술 장애는 필요했고 의도적으로 실행했다”",
+    "link": "https://news.hada.io/topic?id=38594&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "2026 AI Music Index: 국내 신보 속 AI 생성 음악 비중 분석",
+    "link": "https://news.hada.io/topic?id=38593&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Show GN: ZUZ - AI가 잘 맞는 사람을 찾아 연결하는 앱",
+    "link": "https://news.hada.io/topic?id=38592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Alpöge, ABC와 Vojta 등 주요 정수론 추측을 증명했다고 주장",
+    "link": "https://news.hada.io/topic?id=38589&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "link": "https://news.hada.io/topic?id=38588&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Post-quantum SSH on the Hub",
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Recovered files expose years of bar exam tampering in Arkansas",
+    "link": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+    "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "California orders wireless carriers to publish accurate signal strength maps",
+    "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "SeeTrue Wins Dutch Approval for AI Screening on Smiths Detection Scanner",
+    "link": "https://www.unite.ai/seetrue-wins-dutch-approval-for-ai-screening-on-smiths-detection-scanner/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Innok Robotics Confirms Listing Completion and Plans Xetra Move",
+    "link": "https://www.unite.ai/innok-robotics-confirms-listing-completion-and-plans-xetra-move/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Hugging Face Schedules SSH Host-Key Rotation with Post-Quantum Keys",
+    "link": "https://www.unite.ai/hugging-face-schedules-ssh-host-key-rotation-with-post-quantum-keys/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Amazon Tests RIVR Delivery Robots Alongside Drivers in Austin",
+    "link": "https://www.unite.ai/amazon-tests-rivr-delivery-robots-alongside-drivers-in-austin/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "SpaceXSI Sued Over Alleged Use of Millions of Times Works for Grok",
+    "link": "https://www.unite.ai/spacexsi-sued-over-alleged-use-of-millions-of-times-works-for-grok/",
     "date": "2026-12-08"
   }
 ]
