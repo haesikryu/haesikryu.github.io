@@ -1,135 +1,5 @@
 [
   {
-    "title": "경쟁 우위의 해자가 가라앉고 있다",
-    "link": "https://news.hada.io/topic?id=38261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "벤치마크 점수는 왜 왜곡되기 시작하나 — 지수 개편과 Terminal-Bench 2.1 이후의 급락",
-    "link": "https://news.hada.io/topic?id=38260&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "NSA, 포스트 양자 암호로 즉각 전환 권고",
-    "link": "https://news.hada.io/topic?id=38259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "쓰라린 교훈이 당신의 AI 팩토리를 집어삼켰다",
-    "link": "https://news.hada.io/topic?id=38258&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "&quot;AI&quot;에 반대하는 이유",
-    "link": "https://news.hada.io/topic?id=38257&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-    "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "A more tailored Google Search that’s uniquely yours",
-    "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "How new materials can beat copper for internal chip wiring",
-    "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-    "link": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Professor says West Point fired him for challenging climate science censorship",
-    "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "You can now hail a robotaxi through Uber in Las Vegas",
-    "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Do adults need a measles booster vaccine? It's complicated.",
-    "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Anthropic Study Links Intentional Claude Use to Higher Wellbeing",
-    "link": "https://www.unite.ai/anthropic-study-links-intentional-claude-use-to-higher-wellbeing/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Novarc to Add Adaptive Welding AI to Valstad’s Shipbuilding Robots",
-    "link": "https://www.unite.ai/novarc-to-add-adaptive-welding-ai-to-valstads-shipbuilding-robots/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Enchanted Tools Seeks Buyer for Mirokaï Robot Business in Liquidation",
-    "link": "https://www.unite.ai/enchanted-tools-seeks-buyer-for-mirokai-robot-business-in-liquidation/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Lutnick Agrees to Closed-Door Senate Panel Interview on Nvidia Exports",
-    "link": "https://www.unite.ai/lutnick-agrees-to-closed-door-senate-panel-interview-on-nvidia-exports/",
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Starburst Unveils Nitro to Cut CPU Use in AI Agent Queries",
-    "link": "https://www.unite.ai/starburst-unveils-nitro-to-cut-cpu-use-in-ai-agent-queries/",
-    "date": "2026-12-03"
-  },
-  {
     "title": "NixOS 26.11 - GNOME 51과 GCC 16을 도입한 Linux 배포판 릴리스",
     "link": "https://news.hada.io/topic?id=38328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-04"
@@ -1053,5 +923,150 @@
     "title": "OpenAI Details AI-Assisted Response to Critical NemesIIS Flaw",
     "link": "https://www.unite.ai/openai-details-ai-assisted-response-to-critical-nemesiis-flaw/",
     "date": "2026-12-09"
+  },
+  {
+    "title": "Show GN: System Pattern Atlas - 시스템 패턴 사전",
+    "link": "https://news.hada.io/topic?id=38734&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Show GN: 컷레이어 - 스티커 칼선을 만들고 .ai로 저장하는 웹 편집기",
+    "link": "https://news.hada.io/topic?id=38733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
+    "link": "https://news.hada.io/topic?id=38731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+    "link": "https://news.hada.io/topic?id=38728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Android에서 iOS 27을 앱으로 실행하기",
+    "link": "https://news.hada.io/topic?id=38727&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "link": "https://huggingface.co/blog/recall-eval",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+    "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Microsoft finally addresses years of complaints about Windows Search",
+    "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+    "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+    "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+    "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Cochise County Approves Land Use for SpaceX’s Planned AI Campus",
+    "link": "https://www.unite.ai/cochise-county-approves-land-use-for-spacexs-planned-ai-campus/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "OpenAI Restores ChatGPT Web and Codex Web After Elevated Errors",
+    "link": "https://www.unite.ai/openai-restores-chatgpt-web-and-codex-web-after-elevated-errors/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Language AI After Translation: What Enterprises Will Ask of It Next",
+    "link": "https://www.unite.ai/enterprise-ai-localization-workflows/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Huawei Cloud Launches APAC Agent Platforms and Partner Programs",
+    "link": "https://www.unite.ai/huawei-cloud-launches-apac-agent-platforms-and-partner-programs/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Keeper Security Puts AI Agent Controls in New Developer Center",
+    "link": "https://www.unite.ai/keeper-security-puts-ai-agent-controls-in-new-developer-center/",
+    "date": "2026-12-10"
   }
 ]
