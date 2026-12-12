@@ -1,145 +1,5 @@
 [
   {
-    "title": "GitHub SSH의 포스트 양자 암호 대응",
-    "link": "https://news.hada.io/topic?id=38402&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
-    "link": "https://news.hada.io/topic?id=38401&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
-    "link": "https://news.hada.io/topic?id=38400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
-    "link": "https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
-    "link": "https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Fairy 서비스 오픈 및 GeekNews Show GN 연동",
-    "link": "https://news.hada.io/blog/fairy_and_geeknews",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "GeekBadge 시스템을 추가했습니다",
-    "link": "https://news.hada.io/blog/introducing_geekbadge",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "List 가 GeekLists 기능으로 확대 개편 되었습니다.",
-    "link": "https://news.hada.io/blog/GeekLists",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "‘함께 보면 좋은 글’ 기능을 추가했습니다",
-    "link": "https://news.hada.io/blog/related-reads",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "GeekNews를 편하게 구독하는 법",
-    "link": "https://news.hada.io/blog/subscribe_geeknews",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Expanding AI access for California’s public servants",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-    "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-    "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-    "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-    "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Chrome will stop trusting popular HTTPS certificates in March",
-    "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "OpenAI Reports Six Manuscripts Disprove 4D Smooth Poincaré Conjecture",
-    "link": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "House Panels Release Jensen Huang Transcript on Chip Diversion",
-    "link": "https://www.unite.ai/house-panels-release-jensen-huang-transcript-on-chip-diversion/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "NVIDIA Delays 10-Q Over Financial Reporting Control Weaknesses",
-    "link": "https://www.unite.ai/nvidia-delays-10-q-over-financial-reporting-control-weaknesses/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "TSMC Announces New Arizona Investment at Fab 5 Groundbreaking",
-    "link": "https://www.unite.ai/tsmc-announces-new-arizona-investment-at-fab-5-groundbreaking/",
-    "date": "2026-12-05"
-  },
-  {
-    "title": "Second Circuit Clears Amended DMCA Claim Against OpenAI to Proceed",
-    "link": "https://www.unite.ai/second-circuit-clears-amended-dmca-claim-against-openai-to-proceed/",
-    "date": "2026-12-05"
-  },
-  {
     "title": "Show GN: Astra 6.2와 함께 하루 동안 《진격의 거인》 웹 게임을 만들어봤습니다",
     "link": "https://news.hada.io/topic?id=38422&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-06"
@@ -978,5 +838,145 @@
     "title": "Cisco Acquires Crimson Ray for Human-Governed AI Security Operations",
     "link": "https://www.unite.ai/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations/",
     "date": "2026-12-11"
+  },
+  {
+    "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+    "link": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "외교관은 세계를 어떻게 바라보는가",
+    "link": "https://news.hada.io/topic?id=38848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
+    "link": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+    "link": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Cosmopolitan Libc 5.0 출시 - C/C++ 표준 호환성과 Windows 지원 개선",
+    "link": "https://news.hada.io/topic?id=38844&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Jensen Huang had another bad day in Congress",
+    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "For sale: Custom space program, ready to launch",
+    "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+    "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+    "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Discord is ditching Electron for a new Rust-based client",
+    "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+    "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+    "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+    "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
+    "link": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
+    "link": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "A concrete vision: Saint-Gobain and Microsoft Discovery build for the future",
+    "link": "https://news.microsoft.com/source/emea/features/a-concrete-vision-saint-gobain-and-microsoft-discovery-build-for-the-future/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Trump Orders Civilian Agencies to Use SI for Cybersecurity",
+    "link": "https://www.unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Thinking Machines Lab Shares Pre-Assistant Checkpoint for Research",
+    "link": "https://www.unite.ai/thinking-machines-lab-shares-pre-assistant-checkpoint-for-research/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Waters Seeks SEC Probe of NVIDIA’s Reinstatement of Jensen Huang",
+    "link": "https://www.unite.ai/waters-seeks-sec-probe-of-nvidias-reinstatement-of-jensen-huang/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Maryland Mobilizes National Guard for Cyber Incidents It Attributes to AI",
+    "link": "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Senate Advances Bill to Let President Appoint Copyright Chief",
+    "link": "https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/",
+    "date": "2026-12-12"
   }
 ]
