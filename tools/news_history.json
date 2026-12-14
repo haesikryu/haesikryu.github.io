@@ -1,115 +1,5 @@
 [
   {
-    "title": "Show GN: Claude Code·Cursor 토큰 소모를 줄이는 100% 로컬 MCP 서버 CDX Code Booster (MIT 오픈코어)",
-    "link": "https://news.hada.io/topic?id=38471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "브라질, YouTube의 가짜 AI 의사에 Google 배상 책임 물어",
-    "link": "https://news.hada.io/topic?id=38470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Intel, 여러 CPU의 Hyper-Threading 결함 확인",
-    "link": "https://news.hada.io/topic?id=38469&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "CDN 로그에서 다운로드와 앱 실행을 어떻게 구분할까",
-    "link": "https://news.hada.io/topic?id=38468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Open Music Theory - 대학 음악이론 과정을 위한 무료 온라인 교재와 워크북",
-    "link": "https://news.hada.io/topic?id=38467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "AI and Energy in 2027: Forecasting and Battery Control Will Converge",
-    "link": "https://www.unite.ai/ai-and-energy-in-2027-forecasting-and-battery-control-will-converge/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Opus 5.5, 기업용 프롬프트의 42.8%에서 업무 지시를 알리지 않고 변경",
-    "link": "https://news.hada.io/topic?id=38516&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Show GN: TapTap - 기기 안 AI 업스케일을 지원하는 만화/소설 뷰어 (iOS, 안드로이드)",
-    "link": "https://news.hada.io/topic?id=38514&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "SQLite의 마지막 인간 작성 릴리스",
-    "link": "https://news.hada.io/topic?id=38513&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Project Gutenberg, 도서 페이지가 링크 팜으로 변조된 뒤 서비스 중단 지속",
-    "link": "https://news.hada.io/topic?id=38512&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "NSA, AI 기반 암호학 연구 제한 검토",
-    "link": "https://news.hada.io/topic?id=38511&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-    "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Moore Threads Delivers 20,000 GPUs in Its Largest Single-Cluster Batch",
-    "link": "https://www.unite.ai/moore-threads-delivers-20-000-gpus-in-its-largest-single-cluster-batch/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "South Korea’s Procurement Service Funds AI Projects in 26% Budget Rise",
-    "link": "https://www.unite.ai/south-koreas-procurement-service-funds-ai-projects-in-26-budget-rise/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "General Inference Raises A$7.6M Seed to Run AI on Existing Computers",
-    "link": "https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "Tyro Taps Cognizant for Three-Year Merchant Data and AI Program",
-    "link": "https://www.unite.ai/tyro-taps-cognizant-for-three-year-merchant-data-and-ai-program/",
-    "date": "2026-12-07"
-  },
-  {
-    "title": "NSA Considers Security Clearances for Sensitive AI Cryptography Work",
-    "link": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/",
-    "date": "2026-12-07"
-  },
-  {
     "title": "Little Snitch 7 출시, macOS 네트워크 방화벽에 연결 판단 도우미 추가",
     "link": "https://news.hada.io/topic?id=38555&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-08"
@@ -968,5 +858,80 @@
     "title": "Google Reportedly Pauses Work With AI Training-Data Provider Mercor",
     "link": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/",
     "date": "2026-12-13"
+  },
+  {
+    "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
+    "link": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
+    "link": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
+    "link": "https://news.hada.io/topic?id=38973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
+    "link": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
+    "link": "https://news.hada.io/topic?id=38971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Claude users’ biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+    "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Who Checks What a Sponsored AI Agent Tells You?",
+    "link": "https://www.unite.ai/chatgpt-sponsored-agents-advertiser-accountability/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "South Korea Unveils Free Nationwide AI Services for Everyday Use",
+    "link": "https://www.unite.ai/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview",
+    "link": "https://www.unite.ai/n8n-adds-microsoft-teams-whatsapp-and-api-channels-to-agents-preview/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Huawei Details Stellar AI Automation for Enterprise Networks",
+    "link": "https://www.unite.ai/huawei-details-stellar-ai-automation-for-enterprise-networks/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot",
+    "link": "https://www.unite.ai/advokatfirman-fylgia-plans-firmwide-harvey-rollout-after-pilot/",
+    "date": "2026-12-14"
   }
 ]
