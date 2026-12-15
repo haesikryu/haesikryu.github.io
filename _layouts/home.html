@@ -16,7 +16,9 @@ layout: default
         <a href="{{ '/about/' | relative_url }}">소개</a>
         <a href="https://github.com/{{ site.github.username }}">GitHub</a>
         <a href="{{ '/portfolio/microservice_dev_using_ddd/' | relative_url }}">저서</a>
-        <a href="{{ site.data.projects.edubox.url }}#curriculum">강의</a>
+        {% assign edubox = site.data.projects.edubox %}
+        <a href="{{ edubox.url }}{{ edubox.links.curriculum.fragment }}">강의</a>
+        <a href="{{ edubox.url }}{{ edubox.links.live.fragment }}">실시간 수업</a>
         <a href="{{ '/portfolio/' | relative_url }}">프로젝트</a>
       </nav>
     </header>

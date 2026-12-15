@@ -7,7 +7,13 @@ icon: fas fa-book
 ## 저서와 강의
 
 - [도메인 주도 설계로 시작하는 마이크로서비스 개발](/portfolio/microservice_dev_using_ddd/)
-- [EduBox 강의 커리큘럼]({{ site.data.projects.edubox.url }}#curriculum)
+
+### EduBox
+
+{% assign edubox = site.data.projects.edubox %}
+- [{{ edubox.links.curriculum.label }}]({{ edubox.url }}{{ edubox.links.curriculum.fragment }}) · 원하는 과정을 골라 한국어 음성 해설과 함께 공부하세요.
+- [{{ edubox.links.live.label }}]({{ edubox.url }}{{ edubox.links.live.fragment }}) · 강사가 보낸 참여 링크나 코드를 입력하세요.
+- [{{ edubox.links.instructor.label }}]({{ edubox.url }}{{ edubox.links.instructor.fragment }}) · 등록된 강사 계정으로 로그인하고 교안과 시작할 레슨을 선택하세요.
 
 ## 책을 읽고 나누는 곳
 

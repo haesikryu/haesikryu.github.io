@@ -12,10 +12,12 @@
       <section class="project-profile" aria-labelledby="project-{{ pair[0] }}">
         {{ symbol }}
         <h2 id="project-{{ pair[0] }}">{{ project.name }} <small>{{ project.tagline }}</small></h2>
-        <p>{{ project.description | escape }}</p>
+        {{ project.description | markdownify }}
         <div class="topic-links">
           <a href="{{ project.url }}">{{ project.action }} <span aria-hidden="true">↗</span></a>
-          {% if project.extra %}<a href="{{ project.url }}{{ project.extra.fragment }}">{{ project.extra.label }} <span aria-hidden="true">↗</span></a>{% endif %}
+          {% for link in project.links %}
+            <a href="{{ project.url }}{{ link[1].fragment }}">{{ link[1].label }} <span aria-hidden="true">↗</span></a>
+          {% endfor %}
         </div>
       </section>
     {% endif %}

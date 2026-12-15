@@ -3,10 +3,10 @@ title: 프로젝트
 icon: fas fa-project-diagram
 order: 4
 layout: page
-description: "직접 만드는 학습 플랫폼 EduBox, PDF·EPUB 전자책 리더 여백, 독서 커뮤니티 여백 라운지를 소개합니다."
+description: "하나의 교안으로 개인 학습과 실시간 수업을 지원하는 EduBox, PDF·EPUB 전자책 리더 여백, 독서 커뮤니티 여백 라운지를 소개합니다."
 ---
 
-요즘은 강의와 독서에 쓰는 도구를 직접 만들고 있습니다. 강의를 듣고 혼자 복습할 때, 읽던 책을 다시 펼칠 때, 다 읽은 책을 누군가에게 권하고 싶을 때 써 보세요.
+요즘은 강의와 독서에 쓰는 도구를 직접 만들고 있습니다. 수업에서 배운 내용을 혼자 복습할 때, 읽던 책을 다시 펼칠 때, 다 읽은 책을 누군가에게 권하고 싶을 때 써 보세요.
 {: .project-intro }
 
 {% include projects.html %}

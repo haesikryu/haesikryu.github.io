@@ -14,7 +14,7 @@ description: "SK(주) AX에서 SW Architect와 AI Architect로 일하는 유해�
 
 <nav class="topic-links" aria-label="유해식의 활동과 연락처">
   <a href="{{ '/portfolio/' | relative_url }}">개인 프로젝트</a>
-  <a href="{{ site.data.projects.edubox.url }}#curriculum">EduBox 강의 커리큘럼</a>
+  <a href="{{ site.data.projects.edubox.url }}{{ site.data.projects.edubox.links.curriculum.fragment }}">EduBox 강의 커리큘럼</a>
   <a href="https://github.com/{{ site.github.username }}">GitHub</a>
   <a href="#contact">연락하기</a>
 </nav>
@@ -28,7 +28,9 @@ description: "SK(주) AX에서 SW Architect와 AI Architect로 일하는 유해�
 
 ## 직접 만드는 서비스
 
-강의 자료를 읽다가 그 자리에서 퀴즈를 풀어 볼 수 있도록 [EduBox]({{ site.data.projects.edubox.url }})를 만들고 있습니다. 책을 읽을 때 쓰는 도구도 두 가지가 있습니다. [여백]({{ site.data.projects.reader.url }})은 PDF와 EPUB을 읽고 메모를 남기는 개인 서재이고, [여백 라운지]({{ site.data.projects.lounge.url }})는 다른 독자에게 책을 추천하고 감상을 나누는 공간입니다.
+강의를 하다 보면 어느 대목에서 설명을 더 해야 할지 궁금합니다. 그래서 [EduBox]({{ site.data.projects.edubox.url }})에 [실시간 수업]({{ site.data.projects.edubox.url }}{{ site.data.projects.edubox.links.live.fragment }})을 만들었습니다. 제가 교안을 넘기면 교육생 화면도 함께 바뀝니다. 중간중간 퀴즈와 투표를 열어 응답을 보고 설명의 속도를 조절합니다. 수업이 끝나면 각자 같은 교안을 다시 펼쳐 헷갈렸던 부분만 한국어 음성 해설로 들을 수 있습니다.
+
+책을 읽을 때 쓰는 도구도 두 가지가 있습니다. [여백]({{ site.data.projects.reader.url }})은 PDF와 EPUB을 읽고 메모를 남기는 개인 서재이고, [여백 라운지]({{ site.data.projects.lounge.url }})는 다른 독자에게 책을 추천하고 감상을 나누는 공간입니다.
 
 ## 이곳에 쓰는 글
 
@@ -84,7 +86,7 @@ description: "SK(주) AX에서 SW Architect와 AI Architect로 일하는 유해�
 
 SK와 KAIST가 공동으로 개설한 **Cloud 기반 소프트웨어 엔지니어링** 묶음 과정에서 ‘마이크로서비스 설계 및 구현’을 맡았습니다. 교육부와 국가평생교육진흥원이 주관한 공개 강좌입니다.
 
-[EduBox 강의 커리큘럼 보기]({{ site.data.projects.edubox.url }}#curriculum)
+[EduBox 강의 커리큘럼 보기]({{ site.data.projects.edubox.url }}{{ site.data.projects.edubox.links.curriculum.fragment }})
 
 ## 경력
 {: #career }
