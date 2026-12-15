@@ -2,24 +2,24 @@
  * Build-time Knowledge Graph 데이터 생성
  *
  * _posts/ 이하 모든 .md를 파싱하여:
- * - 노드: 각 포스트 (id=URL 경로, name=제목, group=주요 태그)
- * - 엣지: 마크다운 내부 링크([text](/posts/slug/), [[slug]]) + 공통 태그로 연결
+ * - 노드: 각 포스트 (id=URL 경로, name=제목, group=주제)
+ * - 엣지: 연재 순서, 본문 참조, 공통 태그를 글 쌍마다 하나로 합친다.
  *
  * Usage: node scripts/generate-graph-data.js
  * Output: assets/data/graph-data.json
  */
 
-import fs from "node:fs";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
-import matter from "gray-matter";
-import { publishedPosts } from "./posts.js";
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import matter from 'gray-matter';
+import { publishedPosts } from './posts.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const REPO_ROOT = path.resolve(__dirname, "..");
-const OUT_DIR = path.join(REPO_ROOT, "assets", "data");
-const OUT_FILE = path.join(OUT_DIR, "graph-data.json");
+const REPO_ROOT = path.resolve(__dirname, '..');
+const OUT_DIR = path.join(REPO_ROOT, 'assets', 'data');
+const OUT_FILE = path.join(OUT_DIR, 'graph-data.json');
 
 /** 마크다운 링크 추출: [text](url) 또는 [[slug]] */
 const LINK_REGEX = /\[([^\]]*)\]\(([^)]+)\)|\[\[([^\]]+)\]\]/g;
@@ -28,10 +28,12 @@ const LINK_REGEX = /\[([^\]]*)\]\(([^)]+)\)|\[\[([^\]]+)\]\]/g;
  * 슬러그 → /posts/slug/ 경로
  */
 function slugToPath(slug) {
-  const s = String(slug).trim().replace(/^\/*|\/*$/g, "");
+  const s = String(slug)
+    .trim()
+    .replace(/^\/*|\/*$/g, '');
   if (!s) return null;
-  if (s.startsWith("posts/") || s.startsWith("/posts/")) {
-    const inner = s.replace(/^\/?posts\/?/, "");
+  if (s.startsWith('posts/') || s.startsWith('/posts/')) {
+    const inner = s.replace(/^\/?posts\/?/, '');
     return `/posts/${inner}/`;
   }
   return `/posts/${s}/`;
@@ -47,10 +49,13 @@ function extractLinks(content) {
   while ((m = LINK_REGEX.exec(content)) !== null) {
     if (m[2]) {
       // [text](url)
-      const url = m[2].trim().split("#")[0];
-      if (url.startsWith("/")) {
-        links.add(url);
-      } else if (!url.startsWith("http") && !url.startsWith("mailto:")) {
+      const url = m[2]
+        .trim()
+        .replace(/^https?:\/\/haesikryu\.github\.io(?=\/)/i, '')
+        .split(/[?#]/)[0];
+      if (url.startsWith('/')) {
+        links.add(url.replace(/\/?$/, '/'));
+      } else if (!url.startsWith('http') && !url.startsWith('mailto:')) {
         links.add(slugToPath(url));
       }
     } else if (m[3]) {
@@ -61,67 +66,118 @@ function extractLinks(content) {
   return [...links].filter(Boolean);
 }
 
-function main() {
-  console.log("[generate-graph-data] Starting…");
+// 분야 전체를 나타내는 태그는 단독 근거로 쓰지 않는다.
+const generic = new Set(['ai', 'daily-news', 'news', 'automation']);
+const broad = new Set([
+  'cloud',
+  'aws',
+  'openai',
+  'google',
+  'microsoft',
+  'anthropic',
+  'llm',
+  'book',
+  'blog',
+]);
+const isNews = (post) => post.path.startsWith('_posts/news/');
 
-  const posts = publishedPosts();
-  const validUrls = new Set(posts.map((post) => post.url));
-  const nodes = [];
-  const linkSet = new Set();
-  const authorsByTag = new Map();
-
-  function connect(source, target) {
-    if (source !== target && validUrls.has(target)) {
-      linkSet.add([source, target].sort().join("|"));
-    }
-  }
-
-  // 뉴스끼리 ai 같은 공통 태그로 연결하면 수십만 개의 간선이 생긴다.
-  // 직접 작성한 글은 모든 태그로 연결하고 뉴스는 구체적인 주제별로 연결한다.
-  for (const post of posts) {
-    const tags = post.tags.map((tag) => String(tag).toLowerCase());
-    const news = post.path.startsWith("_posts/news/");
-    nodes.push({
-      id: post.url,
-      name: post.title,
-      group: news ? "news" : tags[0] || "default",
-      val: news ? 1 : 1 + Math.min(tags.length, 3),
-    });
-    const { content } = matter.read(path.join(REPO_ROOT, post.path));
-    for (const target of extractLinks(content)) connect(post.url, target);
-    if (news) continue;
-    for (const tag of tags) {
-      const related = authorsByTag.get(tag) || [];
-      for (const other of related) connect(post.url, other);
-      related.push(post.url);
-      authorsByTag.set(tag, related);
-    }
-  }
-
-  const generic = new Set(["ai", "daily-news", "news", "automation"]);
-  for (const post of posts) {
-    if (!post.path.startsWith("_posts/news/")) continue;
-    const matches = new Map();
-    for (const tag of post.tags) {
-      const key = String(tag).toLowerCase();
-      if (generic.has(key)) continue;
-      for (const url of authorsByTag.get(key) || []) {
-        matches.set(url, (matches.get(url) || 0) + 1);
+export function buildGraph(posts, readBody) {
+  const byUrl = new Map(posts.map((p) => [p.url, p]));
+  const topics = {};
+  const tags = new Map();
+  const series = new Map();
+  const pairs = new Map();
+  const frequency = new Map();
+  const nodes = posts.map((post) => {
+    const news = isNews(post);
+    const group = news ? 'news' : post.topic || 'other';
+    topics[group] =
+      post.topicTitle ||
+      { portfolio: '포트폴리오', news: '기술 뉴스' }[group] ||
+      '기타';
+    const keys = new Set(
+      post.tags
+        .map((t) => String(t).trim().toLowerCase())
+        .filter((t) => t && !generic.has(t)),
+    );
+    tags.set(post.url, keys);
+    if (!news) {
+      for (const tag of keys) frequency.set(tag, (frequency.get(tag) || 0) + 1);
+      if (post.series) {
+        const entries = series.get(post.series.title) || [];
+        entries[post.series.order] = post.url;
+        series.set(post.series.title, entries);
       }
     }
-    const ranked = [...matches].sort((a, b) => b[1] - a[1]);
-    for (const [url] of ranked.slice(0, 2)) connect(post.url, url);
-  }
-  const links = [...linkSet].map((k) => {
-    const [source, target] = k.split("|");
-    return { source, target };
+    return {
+      id: post.url,
+      name: post.title.trim(),
+      group,
+      series: post.series,
+    };
   });
 
-  const graphData = { nodes, links };
-  if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
-  fs.writeFileSync(OUT_FILE, JSON.stringify(graphData, null, 2), "utf8");
+  // 한 쌍에 선은 하나만 그리고, 연재 순서와 본문 참조 방향은 각각 보존한다.
+  function pair(source, target) {
+    const key = [source, target].sort().join('|');
+    if (!pairs.has(key)) pairs.set(key, { source, target, tags: [] });
+    return pairs.get(key);
+  }
+  for (const [title, entries] of series) {
+    entries.forEach((url, i) => {
+      if (entries[i + 1]) pair(url, entries[i + 1]).series = title;
+    });
+  }
+  for (const post of posts) {
+    for (const target of extractLinks(readBody(post))) {
+      if (post.url === target || !byUrl.has(target)) continue;
+      const link = pair(post.url, target);
+      (link.references ??= []).push(post.url);
+    }
+  }
 
-  console.log(`[generate-graph-data] Done. ${nodes.length} nodes, ${links.length} links → ${OUT_FILE}`);
+  const articles = posts.filter((p) => !isNews(p));
+  const shared = (a, b) =>
+    [...tags.get(a.url)].filter((t) => tags.get(b.url).has(t));
+  for (const [i, post] of articles.entries()) {
+    for (const other of articles.slice(i + 1)) {
+      const common = shared(post, other);
+      if (
+        common.length >= 2 ||
+        common.some((t) => frequency.get(t) <= 3 && !broad.has(t))
+      ) {
+        pair(post.url, other.url).tags = common;
+      }
+    }
+  }
+  // 뉴스는 두 태그 이상이 겹치는 글만 최대 두 편까지 연결한다.
+  for (const post of posts.filter(isNews)) {
+    const ranked = articles
+      .map((article) => ({ article, common: shared(post, article) }))
+      .filter((m) => m.common.length >= 2)
+      .sort(
+        (a, b) =>
+          b.common.length - a.common.length ||
+          b.article.date.localeCompare(a.article.date),
+      );
+    for (const { article, common } of ranked.slice(0, 2))
+      pair(post.url, article.url).tags = common;
+  }
+  const links = [...pairs.values()].map((link) => ({
+    ...link,
+    type: link.series ? 'series' : link.references ? 'reference' : 'tags',
+  }));
+  return { topics, nodes, links };
 }
 
-main();
+if (process.argv[1] === __filename) {
+  const graph = buildGraph(
+    publishedPosts(),
+    (post) => matter.read(path.join(REPO_ROOT, post.path)).content,
+  );
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+  fs.writeFileSync(OUT_FILE, JSON.stringify(graph), 'utf8');
+  console.log(
+    `[generate-graph-data] ${graph.nodes.length} nodes, ${graph.links.length} links`,
+  );
+}

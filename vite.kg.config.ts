@@ -6,9 +6,10 @@ export default defineConfig({
     outDir: "assets/js/kg",
     emptyOutDir: true,
     rollupOptions: {
-      input: path.resolve(__dirname, "kg-graph/main.ts"),
+      input: path.resolve(__dirname, "kg-graph/main.tsx"),
       output: {
         entryFileNames: "kg-graph.js",
+        assetFileNames: "[name][extname]",
         format: "es",
       },
     },
