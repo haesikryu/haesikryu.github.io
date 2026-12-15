@@ -78,9 +78,22 @@
       li { grid-template-columns: 1fr; gap: .15rem; }
     }
   }
-  .about-detail {
-    border-bottom: 1px solid var(--main-border-color);
-    summary { cursor: pointer; font-weight: 600; padding: .8rem 0; }
-    li + li { margin-top: .45rem; }
+  .about-index {
+    margin-top: .7rem;
+    padding-top: .7rem;
+    border-top: 1px solid var(--main-border-color);
+  }
+  h3 { font-size: 1.1rem; margin: 1.6rem 0 .75rem; line-height: 1.6; }
+  ul:not(.about-reading) li + li { margin-top: .55rem; }
+  .about-records {
+    display: grid;
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    dt, dd { border-top: 1px solid var(--main-border-color); padding: .85rem 0; margin: 0; }
+    dt { padding-right: 1.2rem; color: var(--heading-color); }
+    @media (max-width: 767px) {
+      grid-template-columns: 1fr;
+      dt { padding: .85rem 0 .15rem; }
+      dd { border-top: 0; padding: 0 0 .85rem; }
+    }
   }
 }

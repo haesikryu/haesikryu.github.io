@@ -15,28 +15,16 @@
         <code class="ml-1 rounded bg-zinc-200 px-1">npm run build:rag</code> 후 사이트에 배포하세요.
       </p>
 
-      <div class="flex flex-col gap-8 lg:flex-row">
-        <div class="min-w-0 flex-1 rounded-xl border border-zinc-200 bg-white p-4 shadow-sm">
-          <h1 class="mb-2 text-base font-semibold">본문 하단 (inline)</h1>
-          <p class="mb-3 text-xs text-zinc-500">
-            <code>data-current-url</code>을 바꾸면 시드·추천이 달라집니다. 링크로 다른 포스트를 열면 읽기 이력이 쌓입니다.
-          </p>
-          <div
-            id="recommendation-inline-root"
-            data-baseurl=""
-            data-current-url="/posts/welcome/"
-          ></div>
-        </div>
-
-        <aside class="w-full min-w-0 shrink-0 lg:w-80">
-          <h2 class="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-500">사이드바</h2>
-          <div
-            id="recommendation-sidebar-root"
-            class="rounded-xl border border-zinc-200 bg-white p-3 shadow-sm"
-            data-baseurl=""
-            data-current-url="/posts/welcome/"
-          ></div>
-        </aside>
+      <div class="rounded-xl border border-zinc-200 bg-white p-4 shadow-sm">
+        <h1 class="mb-2 text-base font-semibold">본문 하단 (inline)</h1>
+        <p class="mb-3 text-xs text-zinc-500">
+          <code>data-current-url</code>을 바꾸면 시드·추천이 달라집니다. 링크로 다른 포스트를 열면 읽기 이력이 쌓입니다.
+        </p>
+        <div
+          id="recommendation-inline-root"
+          data-baseurl=""
+          data-current-url="/posts/hyper_modular_microservices_blog/"
+        ></div>
       </div>
     </div>
 

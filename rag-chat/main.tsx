@@ -9,7 +9,6 @@ import { StrictMode, Suspense, lazy } from "react";
 import { createPortal } from "react-dom";
 import { createRoot } from "react-dom/client";
 import { PostRecommendationIsland } from "../components/PostRecommendationIsland";
-import { SidebarRecommendations } from "../components/SidebarRecommendations";
 import { AppProviders } from "./_app";
 import "./index.css";
 
@@ -28,15 +27,10 @@ function readRagDataset(el: HTMLElement) {
 
 if (islandsEl && ragRootEl) {
   const { baseUrl, proxyUrl, chatEnabled } = readRagDataset(ragRootEl);
-  const recInlineEl =
-    document.getElementById("recommendation-inline-root") ??
-    document.getElementById("recommendation-widget-root");
-  const recSidebarEl = document.getElementById("recommendation-sidebar-root");
+  const recInlineEl = document.getElementById("recommendation-inline-root");
 
   const inlineBaseUrl = (recInlineEl?.getAttribute("data-baseurl") ?? baseUrl).trim();
   const inlinePostUrl = (recInlineEl?.getAttribute("data-current-url") ?? "").trim();
-  const sidebarBaseUrl = (recSidebarEl?.getAttribute("data-baseurl") ?? baseUrl).trim();
-  const sidebarPostUrl = (recSidebarEl?.getAttribute("data-current-url") ?? "").trim();
 
   createRoot(islandsEl).render(
     <StrictMode>
@@ -53,12 +47,6 @@ if (islandsEl && ragRootEl) {
           ? createPortal(
               <PostRecommendationIsland baseUrl={inlineBaseUrl} currentPostUrl={inlinePostUrl} />,
               recInlineEl
-            )
-          : null}
-        {recSidebarEl
-          ? createPortal(
-              <SidebarRecommendations baseUrl={sidebarBaseUrl} currentPostUrl={sidebarPostUrl} />,
-              recSidebarEl
             )
           : null}
       </AppProviders>
