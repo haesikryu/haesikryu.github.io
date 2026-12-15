@@ -2,7 +2,7 @@
   {% for item in include.posts %}
     <li>
       <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%Y.%m.%d' }}</time>
-      <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+      <a href="{{ item.url | relative_url }}">{{ item.title | escape }}{% include new-post.html url=item.url %}</a>
     </li>
   {% endfor %}
 </ul>

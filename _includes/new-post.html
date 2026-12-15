@@ -1,0 +1,3 @@
+{%- if site.data.recent_posts[include.url] -%}
+<span data-new-post="{{ include.url | escape }}"></span>
+{%- endif -%}

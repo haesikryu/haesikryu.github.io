@@ -1,5 +1,6 @@
 ---
 layout: post
+math: true
 title: "소프트웨어 공학의 종말인가, 추상화 경계의 이동인가: Agentic Software 논문 읽기"
 date: 2026-09-03 10:00:00 +0900
 categories: [Engineering, AI]

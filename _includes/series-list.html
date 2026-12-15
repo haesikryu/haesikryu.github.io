@@ -4,7 +4,7 @@
       {% if entry.url == page.url %}
         <strong aria-current="page">{{ entry.title | escape }}</strong>
       {% else %}
-        <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>
+        <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}{% include new-post.html url=entry.url %}</a>
       {% endif %}
     </li>
   {% endfor %}

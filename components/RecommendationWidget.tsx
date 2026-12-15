@@ -1,3 +1,4 @@
+import { NewPostBadge } from "./NewPostBadge";
 import { ArrowUpRight } from "lucide-react";
 import type { InlineRecommendation } from "../utils/inlineRecommendations";
 
@@ -25,7 +26,7 @@ export function RecommendationWidget({
         {recommendations.map(({ node, kind, reason, detail }) => (
           <li key={node.id}>
             <a href={baseUrl.replace(/\/$/, "") + node.id}>
-              <span className="post-reading-title">{node.name}</span>
+              <span className="post-reading-title">{node.name}<NewPostBadge url={node.id} /></span>
               <span className="post-reading-why">
                 <span className={"post-reading-reason is-" + kind}>
                   {reason}

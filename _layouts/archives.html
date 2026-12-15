@@ -20,7 +20,7 @@ layout: page
     {% endif %}
     <li>
       <span class="date">{{ post.date | date: "%d %b" }}</span>
-      <span class="title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span>
+      <span class="title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}{% include new-post.html url=post.url %}</a></span>
     </li>
     {% if forloop.last %}</ol>{% endif %}
   {% endfor %}

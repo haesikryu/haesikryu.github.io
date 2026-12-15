@@ -4,7 +4,7 @@
 {% endcomment %}
 {% assign widget_version = site.time | date: '%s' %}
 <link rel="stylesheet" href="{{ '/assets/js/rag/rag-chat.css' | relative_url }}?v={{ widget_version }}" />
-<div id="react-islands-root" data-version="{{ widget_version }}" hidden></div>
+<div id="react-islands-root" data-version="{{ widget_version }}" data-recent-posts="{{ site.data.recent_posts | jsonify | escape }}" hidden></div>
 <div
   id="rag-chat-root"
   data-baseurl="{{ site.baseurl | default: '' }}"

@@ -26,7 +26,7 @@ layout: default
           <a href="{{ item.url | relative_url }}">
             <div>
               <small>{{ site.data.topics[item.topic].title | default: '기술 글' }} · {{ item.date | date: '%Y.%m.%d' }}</small>
-              <h3>{{ item.title | escape }}</h3>
+              <h3>{{ item.title | escape }}{% include new-post.html url=item.url %}</h3>
               {% if item.description %}<p>{{ item.description | escape }}</p>{% endif %}
             </div>
             {% if item.image.path %}
@@ -39,7 +39,8 @@ layout: default
     <section>
       <div class="section-heading"><h2>연재</h2><a href="{{ '/series/' | relative_url }}">목차 보기 →</a></div>
       {% for pair in site.data.series %}
-        <p><a href="{{ '/series/' | relative_url }}#{{ pair[0] }}">{{ pair[1].title }}</a> · {{ pair[1].items.size }}편</p>
+        {% assign newest = pair[1].items | sort: 'date' | last %}
+        <p><a href="{{ '/series/' | relative_url }}#{{ pair[0] }}">{{ pair[1].title }}{% if newest %}{% include new-post.html url=newest.url %}{% endif %}</a> · {{ pair[1].items.size }}편</p>
       {% endfor %}
     </section>
     <section>

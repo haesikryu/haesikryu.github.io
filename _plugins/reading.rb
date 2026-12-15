@@ -14,6 +14,16 @@ Jekyll::Hooks.register :site, :post_read do |site|
     end
   end
 
+  # 추천 글까지 같은 발행 시각을 쓰되, 만료된 글의 정보는 페이지에 싣지 않는다.
+  recent = site.data["recent_posts"] = {}
+  site.posts.docs.each do |post|
+    published = post.date.to_i
+    expires = published + (post.data["automated_news"] ? 1 : 7) * 86_400
+    next unless published <= site.time.to_i && site.time.to_i < expires
+
+    recent[post.url] = [published * 1000, expires * 1000]
+  end
+
   articles = {}
   site.posts.docs.each do |post|
     next unless post.relative_path.start_with?("_posts/blog/")
@@ -38,7 +48,7 @@ Jekyll::Hooks.register :site, :post_read do |site|
       next unless post
 
       post.data["series_key"] = key
-      { "url" => post.url, "title" => post.data["title"] }
+      { "url" => post.url, "title" => post.data["title"], "date" => post.date }
     end
   end
 end

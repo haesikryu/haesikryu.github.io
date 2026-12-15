@@ -87,3 +87,37 @@
 .post-reading a:is(:hover, :focus-visible) :is(.post-reading-title, svg) {
   color: var(--link-color);
 }
+
+.post-new-badge {
+  display: inline-block;
+  margin-inline-start: 0.48em;
+  padding: 0.12em 0.46em;
+  border-radius: 0.38em;
+  vertical-align: 0.13em;
+  background: #dcf6e9;
+  color: #086543;
+  font: 700 0.68rem/1.35 system-ui, sans-serif;
+  letter-spacing: 0.035em;
+  white-space: nowrap;
+}
+[data-mode='dark'] .post-new-badge {
+  background: #153f34;
+  color: #91efc4;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-mode]) .post-new-badge {
+    background: #153f34;
+    color: #91efc4;
+  }
+}
+
+/* 좁은 화면에서 제목의 마지막 줄에 배지만 남지 않도록 한다. */
+.series-list a:has(.post-new-badge),
+#archives .title a:has(.post-new-badge) {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: top;
+}
+:is(.series-list a, #archives .title a, .reading-list a, .notebook-entry h3, .post-reading-title):has(.post-new-badge) {
+  text-wrap: balance;
+}

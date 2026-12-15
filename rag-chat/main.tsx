@@ -9,6 +9,7 @@ import { StrictMode, Suspense, lazy } from "react";
 import { createPortal } from "react-dom";
 import { createRoot } from "react-dom/client";
 import { PostRecommendationIsland } from "../components/PostRecommendationIsland";
+import { NewPostBadge } from "../components/NewPostBadge";
 import { AppProviders } from "./_app";
 import "./index.css";
 
@@ -27,6 +28,7 @@ function readRagDataset(el: HTMLElement) {
 
 if (islandsEl && ragRootEl) {
   const { baseUrl, proxyUrl, chatEnabled } = readRagDataset(ragRootEl);
+  const badgeSlots = document.querySelectorAll<HTMLElement>("[data-new-post]");
   const recInlineEl = document.getElementById("recommendation-inline-root");
 
   const inlineBaseUrl = (recInlineEl?.getAttribute("data-baseurl") ?? baseUrl).trim();
@@ -35,6 +37,9 @@ if (islandsEl && ragRootEl) {
   createRoot(islandsEl).render(
     <StrictMode>
       <AppProviders>
+        {Array.from(badgeSlots, (slot, i) =>
+          createPortal(<NewPostBadge url={slot.dataset.newPost!} />, slot, String(i))
+        )}
         {chatEnabled
           ? createPortal(
               <Suspense fallback={null}>
