@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import os
 import datetime
 import feedparser
@@ -61,7 +63,9 @@ Your task is to:
     - A clear title as a header (e.g. ## 1. Title — use h2 `##`, not h3 `###`)
     - **요약** A detailed explanation of the event or announcement.
     - **왜 중요한가** An analysis of its significance.
-    - **출처** [Source](URL) on its own line. Copy exactly one URL from the provided list for each story.
+    End each story with a separate paragraph in exactly this format:
+    **출처** [Source](URL)
+    Copy one URL verbatim from the provided list. Do not include other links, dates, or list markers on this line.
 7. Use proper Markdown formatting. **Do NOT use tables.** Use blockquotes (>) or regular paragraphs.
 8. Make it easy to read but informative.
 9. If multiple sources cover the same topic, combine them into one strong entry.
@@ -1157,6 +1161,16 @@ def article_key(url):
     return urlunsplit((parts.scheme, parts.netloc.lower(), parts.path.rstrip('/'), urlencode(query), ''))
 
 
+# 출처 줄의 인용, 목록, 강조 표시는 무시하고 링크와 표시 날짜는 RSS에서 다시 만든다.
+SOURCE_LINE = re.compile(
+    r'^[^\S\n]*(?:>[^\S\n]*)*(?:[-+*][^\S\n]+)?'
+    r'[*_]*(?:출처|source)[:：*_\s]*'
+    r'\[[^\n]*?\]\([^\S\n]*(?P<url><https?://[^\s<>]+>|https?://[^\s<>]+)'
+    r'[^\S\n]*\)[*_]*[^\S\n]*$',
+    re.MULTILINE | re.IGNORECASE,
+)
+
+
 def validate_digest(content, candidates):
     """기사별 출처를 RSS 원본과 대조하고 실제 인용한 기사만 반환한다."""
     sources = {article_key(item['link']): item for item in candidates}
@@ -1169,10 +1183,12 @@ def validate_digest(content, candidates):
         section = sections[index]
         if not re.match(rf'^## +{index}\. +\S', section):
             raise ValueError(f"기사 번호 또는 제목을 확인하세요: {index}")
-        links = re.findall(r'\]\((https?://[^\s]+)\)', section)
-        if len(links) != 1:
+        if len(re.findall(r'https?://', section, re.IGNORECASE)) != 1:
             raise ValueError(f"{index}번 기사의 원문 링크를 확인하세요.")
-        key = article_key(links[0])
+        match = SOURCE_LINE.search(section)
+        if not match:
+            raise ValueError(f"{index}번 기사의 출처 형식을 확인하세요.")
+        key = article_key(match.group('url').strip('<>'))
         if key not in sources or key in used:
             raise ValueError(f"{index}번 기사의 출처가 중복되거나 RSS 목록에 없습니다.")
         item = sources[key]
@@ -1180,11 +1196,7 @@ def validate_digest(content, candidates):
         host = urlsplit(item['link']).hostname
         date = f" · {item['published']} (UTC)" if item.get('published') else ""
         source = f"**출처** [{host}](<{item['link']}>){date}"
-        sections[index], count = re.subn(
-            r'(?im)^[ *]*(?:출처|source)[:： *]*\[[^\n]*?\]\(https?://\S+\)[ \t]*$',
-            lambda _: source, section)
-        if count != 1:
-            raise ValueError(f"{index}번 기사의 출처 형식을 확인하세요.")
+        sections[index] = section[:match.start()].rstrip() + '\n\n' + source + section[match.end():]
     return ''.join(sections), list(used.values())
 
 
