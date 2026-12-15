@@ -21,7 +21,8 @@ type Article = {
 type Link = {
   source: string;
   target: string;
-  type: "series" | "reference" | "tags";
+  type: "series" | "reference" | "tags" | "semantic";
+  similarity?: number;
   tags: string[];
   series?: string;
   references?: string[];
@@ -60,6 +61,7 @@ const short = (n: Article) =>
 const other = (l: Link, id: string) => (l.source === id ? l.target : l.source);
 
 function reason(l: Link, id: string) {
+  if (l.type === "semantic") return "내용 유사도 " + l.similarity!.toFixed(2);
   const items = [];
   if (l.series)
     items.push(l.series + (l.source === id ? " · 다음 편" : " · 이전 편"));
@@ -140,12 +142,14 @@ function captions(
 function MapView({
   nodes,
   links,
+  layoutLinks,
   active,
   select,
   single,
 }: {
   nodes: Article[];
   links: Link[];
+  layoutLinks: Link[];
   active: string;
   select: (id: string) => void;
   single: boolean;
@@ -171,17 +175,17 @@ function MapView({
   }, []);
   const points: Point[] = useMemo(() => {
     const degree = new Map<string, number>();
-    for (const l of links)
+    for (const l of layoutLinks)
       for (const k of [l.source, l.target])
         degree.set(k, (degree.get(k) || 0) + 1);
     return positions(
       nodes.map((n) => ({ ...n, degree: degree.get(n.id) || 0 })),
-      links,
+      layoutLinks,
       w,
       h,
       single,
     );
-  }, [nodes, links, w, h, single]);
+  }, [nodes, layoutLinks, w, h, single]);
   const byId = new Map(points.map((p) => [p.id, p]));
   const focus = active || hover;
   const neighbors = new Set([focus]);
@@ -277,11 +281,13 @@ function MapView({
                         : 0.58
                 }
                 stroke={
-                  l.type === "tags"
-                    ? on
-                      ? color(a.group)
-                      : "#90a1b6"
-                    : "currentColor"
+                  l.type === "semantic"
+                    ? "var(--kg-semantic)"
+                    : l.type === "tags"
+                      ? on
+                        ? color(a.group)
+                        : "#90a1b6"
+                      : "currentColor"
                 }
                 markerEnd={l.series ? "url(#kg-arrow)" : undefined}
               />
@@ -360,6 +366,8 @@ function MapView({
 function Graph({ data }: { data: Data }) {
   const [topic, setTopic] = useState("");
   const [news, setNews] = useState(false);
+  const hasSemantic = data.links.some((l) => l.type === "semantic");
+  const [semantic, setSemantic] = useState(hasSemantic);
   const [active, setActive] = useState("");
   const [query, setQuery] = useState("");
   const panel = useRef<HTMLElement>(null);
@@ -367,7 +375,7 @@ function Graph({ data }: { data: Data }) {
     () => new Map(data.nodes.map((n) => [n.id, n])),
     [data],
   );
-  const { nodes, links } = useMemo(() => {
+  const { nodes, links: allLinks } = useMemo(() => {
     const visible = new Set(
       data.nodes
         .filter((n) => n.group !== "news" && (!topic || n.group === topic))
@@ -387,6 +395,12 @@ function Graph({ data }: { data: Data }) {
         .reverse(),
     };
   }, [data, index, topic, news]);
+  // 점선만 켜고 끌 때 글의 위치와 확대 상태를 유지한다.
+  const layoutLinks = useMemo(
+    () => allLinks.filter((l) => l.type !== "semantic"),
+    [allLinks],
+  );
+  const links = semantic ? allLinks : layoutLinks;
   function select(id: string) {
     setActive(id);
     setQuery("");
@@ -395,12 +409,14 @@ function Graph({ data }: { data: Data }) {
   const current = index.get(active);
   const related = data.links
     .filter((l) => l.source === active || l.target === active)
+    .filter((l) => semantic || l.type !== "semantic")
     .filter((l) => news || index.get(other(l, active))?.group !== "news")
     .sort(
       (a, b) =>
         Number(!!b.series) - Number(!!a.series) ||
         Number(!!b.references) - Number(!!a.references) ||
-        b.tags.length - a.tags.length,
+        b.tags.length - a.tags.length ||
+        (b.similarity ?? 0) - (a.similarity ?? 0),
     );
   const filtered = nodes.filter((n) =>
     (n.name + " " + (n.series?.title || ""))
@@ -433,18 +449,31 @@ function Graph({ data }: { data: Data }) {
           <h1>지식 그래프</h1>
           <p>점을 선택하면 연결된 글과 연결 이유를 볼 수 있습니다.</p>
         </div>
-        <label title="현재 주제의 글과 연결된 뉴스만 표시합니다">
-          <input
-            type="checkbox"
-            role="switch"
-            checked={news}
-            onChange={(e) => {
-              setNews(e.target.checked);
-              if (current?.group === "news") select("");
-            }}
-          />
-          관련 뉴스
-        </label>
+        <div className="kg-switches">
+          {hasSemantic && (
+            <label title="제목과 본문의 의미가 가까운 글을 점선으로 연결합니다">
+              <input
+                type="checkbox"
+                role="switch"
+                checked={semantic}
+                onChange={(e) => setSemantic(e.target.checked)}
+              />
+              내용 유사도
+            </label>
+          )}
+          <label title="현재 주제의 글과 연결된 뉴스만 표시합니다">
+            <input
+              type="checkbox"
+              role="switch"
+              checked={news}
+              onChange={(e) => {
+                setNews(e.target.checked);
+                if (current?.group === "news") select("");
+              }}
+            />
+            관련 뉴스
+          </label>
+        </div>
       </header>
       <div className="kg-filters" role="group" aria-label="주제 선택">
         {[
@@ -470,6 +499,7 @@ function Graph({ data }: { data: Data }) {
           <MapView
             nodes={nodes}
             links={links}
+            layoutLinks={layoutLinks}
             active={active}
             single={!!topic}
             select={select}
@@ -484,6 +514,12 @@ function Graph({ data }: { data: Data }) {
             <span>
               <b>─</b> 공통 태그
             </span>
+            {semantic && (
+              <span>
+                <i className="kg-dash" />
+                내용 유사도
+              </span>
+            )}
             {news && (
               <span>
                 <i style={{ background: colors.news }} />
@@ -514,6 +550,12 @@ function Graph({ data }: { data: Data }) {
               <h3>
                 연결된 글 <span>{related.length}</span>
               </h3>
+              {related.some((l) => l.type === "semantic") && (
+                <p className="kg-note">
+                  점선은 제목과 본문을 비교해 서로 유사도 상위 두 편에 든
+                  글입니다. 점수가 1에 가까울수록 내용이 비슷합니다.
+                </p>
+              )}
               {related.map((l) =>
                 row(index.get(other(l, active))!, reason(l, active)),
               )}

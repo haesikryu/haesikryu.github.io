@@ -3,7 +3,7 @@
  *
  * _posts/ 이하 모든 .md를 파싱하여:
  * - 노드: 각 포스트 (id=URL 경로, name=제목, group=주제)
- * - 엣지: 연재 순서, 본문 참조, 공통 태그를 글 쌍마다 하나로 합친다.
+ * - 엣지: 연재 순서, 본문 참조, 공통 태그를 우선하고 의미 유사도를 보완한다.
  *
  * Usage: node scripts/generate-graph-data.js
  * Output: assets/data/graph-data.json
@@ -14,6 +14,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 import { publishedPosts } from './posts.js';
+import { addSemanticLinks } from './semantic-links.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -171,10 +172,22 @@ export function buildGraph(posts, readBody) {
 }
 
 if (process.argv[1] === __filename) {
-  const graph = buildGraph(
-    publishedPosts(),
-    (post) => matter.read(path.join(REPO_ROOT, post.path)).content,
-  );
+  const bodies = new Map();
+  const graph = buildGraph(publishedPosts(), (post) => {
+    const content = matter.read(path.join(REPO_ROOT, post.path)).content;
+    if (!isNews(post)) bodies.set(post.url, content);
+    return content;
+  });
+  const previous = fs.existsSync(OUT_FILE)
+    ? JSON.parse(fs.readFileSync(OUT_FILE, 'utf8'))
+    : null;
+  try {
+    await addSemanticLinks(graph, (id) => bodies.get(id), previous);
+    console.log('[generate-graph-data] Semantic links:', graph.semantic.count);
+  } catch (error) {
+    // 모델을 내려받을 수 없어도 기존 연결과 뉴스 발행은 유지한다.
+    console.warn('::warning::Semantic links unavailable:', error.message);
+  }
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(OUT_FILE, JSON.stringify(graph), 'utf8');
   console.log(

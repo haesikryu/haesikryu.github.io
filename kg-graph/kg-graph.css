@@ -1,4 +1,5 @@
 .kg {
+  --kg-semantic: #9464ce;
   --kg-bg: var(--main-bg, #fff);
   --ink: var(--heading-color, #18243a);
   --muted: var(--text-muted-color, #617088);
@@ -64,6 +65,11 @@
   font-size: 0.91rem;
   margin: 6px 0 0;
   line-height: 1.55;
+}
+.kg-switches {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 .kg header label {
   font-size: 0.86rem;
@@ -178,6 +184,21 @@
 }
 .kg-tags {
   stroke-width: 1.1px;
+}
+.kg-semantic {
+  stroke-width: 1.75px;
+  stroke-dasharray: 5 3;
+}
+.kg-key i.kg-dash {
+  width: 17px;
+  height: 0;
+  vertical-align: middle;
+  border-radius: 0;
+  border-top: 2px dashed var(--kg-semantic);
+}
+.kg p.kg-note {
+  font-size: 0.78rem;
+  line-height: 1.6;
 }
 .kg-controls {
   position: absolute;
@@ -329,13 +350,8 @@
   .kg header h1 {
     font-size: 1.55rem;
   }
-  .kg header {
-    position: relative;
-  }
-  .kg header label {
-    position: absolute;
-    top: 4px;
-    right: 0;
+  .kg-switches {
+    margin-top: 4px;
   }
   .kg-filters {
     margin: 12px 0;
