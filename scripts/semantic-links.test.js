@@ -64,6 +64,11 @@ test('뉴스, 기존 직접 참조, 같은 연재의 지름길은 의미 연결�
   await addSemanticLinks(graph, read, null, load);
   assert.equal(graph.links[0].type, 'reference');
   assert.equal(graph.semantic.count, 4);
+  assert.deepEqual(graph.semantic.byTopic.a, [
+    ['b', 1],
+    ['c', 1],
+  ]);
+  assert.equal(graph.semantic.byTopic.news, undefined);
   assert.deepEqual(
     graph.links.slice(1).map((l) => l.source + l.target),
     ['ac', 'de', 'df', 'ef'],
@@ -80,6 +85,11 @@ test('뉴스 변경 시 결과를 재사용하고 글이나 기존 연결이 바
     assert.fail('unexpected model load'),
   );
   assert.deepEqual(next.links.slice(2), original.links.slice(1));
+  assert.deepEqual(next.semantic.byTopic, original.semantic.byTopic);
+  const moved = fixture();
+  moved.nodes[1].group = 'software';
+  await addSemanticLinks(moved, read, original, load);
+  assert.deepEqual(moved.semantic.byTopic.a, [['c', 1]]);
   const edited = fixture();
   await addSemanticLinks(edited, (id) => '수정 ' + id, original, load);
   assert.notEqual(edited.semantic.fingerprint, original.semantic.fingerprint);

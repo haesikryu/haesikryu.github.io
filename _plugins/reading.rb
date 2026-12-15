@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
 Jekyll::Hooks.register :site, :post_read do |site|
+  # 상단 경로와 모바일 제목에도 테마의 '정보' 대신 소개 페이지의 제목을 쓴다.
+  site.data.dig("locales", "ko-KR", "tabs")&.delete("about")
+
   # AI/ai, DDD/ddd 등 같은 주소를 쓰는 분류는 한 목록으로 모은다.
   %w[tags categories].each do |field|
     labels = {}

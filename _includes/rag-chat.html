@@ -2,12 +2,13 @@
   RAG 챗봇 위젯 (Vite 빌드: npm run build:rag → embed.js, rag-chat.css)
   react-islands-root: RecommendationProvider 등 공통 루트 — createPortal로 rag-chat·추천 패널 마운트
 {% endcomment %}
-<link rel="stylesheet" href="{{ '/assets/js/rag/rag-chat.css' | relative_url }}" />
-<div id="react-islands-root" hidden></div>
+{% assign widget_version = site.time | date: '%s' %}
+<link rel="stylesheet" href="{{ '/assets/js/rag/rag-chat.css' | relative_url }}?v={{ widget_version }}" />
+<div id="react-islands-root" data-version="{{ widget_version }}" hidden></div>
 <div
   id="rag-chat-root"
   data-baseurl="{{ site.baseurl | default: '' }}"
   data-proxy-url="{% if site.rag_chat %}{{ site.rag_chat.proxy_url | default: '' | strip }}{% endif %}"
   data-chat-enabled="{% if site.rag_chat.enabled == false %}false{% else %}true{% endif %}"
 ></div>
-<script type="module" src="{{ '/assets/js/rag/embed.js' | relative_url }}"></script>
+<script type="module" src="{{ '/assets/js/rag/embed.js' | relative_url }}?v={{ widget_version }}"></script>

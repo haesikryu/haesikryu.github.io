@@ -56,3 +56,31 @@
   .notebook-entry .preview-img { display: none; }
   .notebook-entry h3 { font-size: 1.12rem; }
 }
+
+.about-author {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+  .about-lead { font-size: 1.12rem; margin-top: 1rem; }
+  h2 { margin: 2.25rem 0 1rem; font-size: 1.35rem; }
+  .about-reading {
+    list-style: none;
+    padding: 0;
+    li {
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      align-items: baseline;
+      padding: .75rem 0;
+      border-bottom: 1px solid var(--main-border-color);
+    }
+    span { font-size: .9rem; color: var(--text-muted-color); }
+    @media (max-width: 576px) {
+      li { grid-template-columns: 1fr; gap: .15rem; }
+    }
+  }
+  .about-detail {
+    border-bottom: 1px solid var(--main-border-color);
+    summary { cursor: pointer; font-weight: 600; padding: .8rem 0; }
+    li + li { margin-top: .45rem; }
+  }
+}

@@ -44,8 +44,8 @@ export async function embed(inputs, extractor) {
 const MIN_SIMILARITY = 0.44;
 const NEIGHBORS = 2;
 
-export function mutualMatches(documents) {
-  if (documents.length < 2) return [];
+function rankedNeighbors(documents) {
+  if (documents.length < 2) return new Map();
   const dimensions = documents[0].vector.length;
   for (const { id, vector } of documents) {
     if (
@@ -75,10 +75,21 @@ export function mutualMatches(documents) {
     for (const b of normalized) {
       if (a.id === b.id) continue;
       const score = a.vector.reduce((sum, x, i) => sum + x * b.vector[i], 0);
-      if (score >= MIN_SIMILARITY) candidates.push({ id: b.id, score });
+      if (score > 0) candidates.push({ id: b.id, score });
     }
     candidates.sort((a, b) => b.score - a.score || a.id.localeCompare(b.id));
-    nearest.set(a.id, candidates.slice(0, NEIGHBORS));
+    nearest.set(a.id, candidates);
+  }
+  return nearest;
+}
+
+function graphMatches(ranked) {
+  const nearest = new Map();
+  for (const [id, candidates] of ranked) {
+    nearest.set(
+      id,
+      candidates.slice(0, NEIGHBORS).filter((c) => c.score >= MIN_SIMILARITY),
+    );
   }
   const matches = [];
   for (const [source, candidates] of nearest) {
@@ -89,6 +100,26 @@ export function mutualMatches(documents) {
     }
   }
   return matches;
+}
+
+export function mutualMatches(documents) {
+  return graphMatches(rankedNeighbors(documents));
+}
+
+// 본문 하단 추천에서만 사용한다. 낮은 점수도 주제 안의 순서에는 쓰되
+// 그래프 연결을 추가하거나 강한 유사 관계로 표시하지 않는다.
+function topicScores(ranked, articles) {
+  const groups = new Map(articles.map((n) => [n.id, n.group]));
+  const byTopic = {};
+  for (const [id, candidates] of ranked) {
+    const group = groups.get(id);
+    if (!group || group === 'other') continue;
+    byTopic[id] = candidates
+      .filter((c) => groups.get(c.id) === group)
+      .slice(0, 6)
+      .map((c) => [c.id, Number(c.score.toFixed(4))]);
+  }
+  return byTopic;
 }
 
 async function loadExtractor() {
@@ -108,6 +139,7 @@ export async function addSemanticLinks(
   const documents = articles
     .map((n) => ({
       id: n.id,
+      group: n.group,
       series: n.series?.title,
       inputs: passages(n.name, readBody(n.id)),
     }))
@@ -116,7 +148,7 @@ export async function addSemanticLinks(
     .update(
       JSON.stringify([
         MODEL,
-        'centered-v1',
+        'centered-v2',
         MIN_SIMILARITY,
         NEIGHBORS,
         documents,
@@ -126,9 +158,13 @@ export async function addSemanticLinks(
       ]),
     )
     .digest('hex');
-  let semantic;
-  if (previous?.semantic?.fingerprint === fingerprint) {
+  let semantic, byTopic;
+  if (
+    previous?.semantic?.fingerprint === fingerprint &&
+    previous.semantic.byTopic
+  ) {
     semantic = previous.links.filter((l) => l.type === 'semantic');
+    byTopic = previous.semantic.byTopic;
   } else {
     const extractor = await load();
     const vectors = [];
@@ -137,7 +173,9 @@ export async function addSemanticLinks(
     const series = new Map(documents.map((d) => [d.id, d.series]));
     const key = (a, b) => [a, b].sort().join('|');
     const existing = new Set(graph.links.map((l) => key(l.source, l.target)));
-    semantic = mutualMatches(vectors)
+    const ranked = rankedNeighbors(vectors);
+    byTopic = topicScores(ranked, articles);
+    semantic = graphMatches(ranked)
       .filter(
         ({ source, target }) =>
           !existing.has(key(source, target)) &&
@@ -146,5 +184,10 @@ export async function addSemanticLinks(
       .map((match) => ({ ...match, type: 'semantic', tags: [] }));
   }
   graph.links.push(...semantic);
-  graph.semantic = { model: MODEL, fingerprint, count: semantic.length };
+  graph.semantic = {
+    model: MODEL,
+    fingerprint,
+    count: semantic.length,
+    byTopic,
+  };
 }

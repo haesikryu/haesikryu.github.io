@@ -20,10 +20,85 @@
 /* Chirpy 본문과 겹칠 때 최소 보장 */
 .rag-fab,
 .rag-panel {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
 }
 
 /* 사이드바 소셜 아이콘과 유사: 그림자 없이 얇은 테두리 원 */
 .rag-fab {
   box-shadow: none;
+}
+
+/* 글 하단은 제목과 추천 이유를 한 링크로 제공한다. */
+.post-reading {
+  color: var(--text-color);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.post-reading h2 {
+  margin: 0;
+  padding-bottom: 0.8rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+  border-bottom: 2px solid var(--heading-color);
+}
+.post-reading ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.post-reading li {
+  border-bottom: 1px solid var(--main-border-color);
+}
+.post-reading li a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.45rem 1rem;
+  padding: 1rem 0.1rem;
+  color: inherit;
+  text-decoration: none;
+}
+.post-reading-title {
+  font-size: 1.04rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+.post-reading-why {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  flex-wrap: wrap;
+  color: var(--text-muted-color);
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+.post-reading-reason {
+  font-weight: 550;
+  font-size: 0.78rem;
+  padding: 0.14rem 0.5rem;
+  border-radius: 0.35rem;
+  color: var(--text-color);
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+.post-reading-reason.is-series,
+.post-reading-reason.is-reference {
+  color: var(--link-color);
+}
+.post-reading-reason.is-semantic {
+  color: #7452bd;
+}
+[data-mode='dark'] .post-reading-reason.is-semantic {
+  color: #c4abff;
+}
+.post-reading svg {
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  color: var(--text-muted-color);
+}
+.post-reading a:is(:hover, :focus-visible) :is(.post-reading-title, svg) {
+  color: var(--link-color);
 }

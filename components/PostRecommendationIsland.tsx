@@ -1,6 +1,7 @@
 import { useEffect, useMemo } from "react";
 import { useRecommendationContext } from "../contexts/RecommendationContext";
-import { useRecommendations } from "../hooks/useRecommendations";
+import { useRecommendationGraph } from "../hooks/useRecommendations";
+import { inlineRecommendations } from "../utils/inlineRecommendations";
 import { graphPathFromPageUrl } from "../utils/jekyllPageUrl";
 import { RecommendationWidget } from "./RecommendationWidget";
 
@@ -14,14 +15,15 @@ export function PostRecommendationIsland(props: PostRecommendationIslandProps) {
   const { baseUrl, currentPostUrl } = props;
   const graphPath = useMemo(
     () => graphPathFromPageUrl(currentPostUrl, baseUrl),
-    [currentPostUrl, baseUrl]
+    [currentPostUrl, baseUrl],
   );
 
-  const { markAsRead } = useRecommendationContext();
-  const { recommendations, isLoading, error } = useRecommendations({
-    currentPostId: graphPath || undefined,
-    baseUrl,
-  });
+  const { markAsRead, readHistory } = useRecommendationContext();
+  const { data, isLoading, error } = useRecommendationGraph(baseUrl);
+  const recommendations = useMemo(
+    () => (data ? inlineRecommendations(data, graphPath, readHistory) : []),
+    [data, graphPath, readHistory],
+  );
 
   useEffect(() => {
     if (/^\/(posts|news|portfolio)\/.+/.test(graphPath)) markAsRead(graphPath);
@@ -40,7 +42,7 @@ export function PostRecommendationIsland(props: PostRecommendationIslandProps) {
   return (
     <RecommendationWidget
       recommendations={recommendations}
-      currentSlug={graphPath}
+      baseUrl={baseUrl}
       isLoading={isLoading}
     />
   );

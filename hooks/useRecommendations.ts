@@ -16,11 +16,18 @@ export type EnhancedNode = {
 export type GraphLink = {
   source: string;
   target: string;
+  type?: "series" | "reference" | "semantic" | "tags";
+  series?: string;
+  references?: string[];
+  similarity?: number;
+  tags?: string[];
 };
 
 export type GraphPayload = {
   nodes: EnhancedNode[];
   links: GraphLink[];
+  topics?: Record<string, string>;
+  semantic?: { byTopic?: Record<string, [string, number][]> };
 };
 
 export type Recommendation = {
@@ -40,7 +47,8 @@ function trimBaseUrl(base: string): string {
 
 function graphDataUrl(baseUrl: string): string {
   const b = trimBaseUrl(baseUrl);
-  return `${b}/assets/data/graph-data.json`;
+  const version = typeof document !== "undefined" && document.getElementById("react-islands-root")?.dataset.version;
+  return `${b}/assets/data/graph-data.json${version ? "?v=" + version : ""}`;
 }
 
 /**
@@ -69,7 +77,17 @@ function normalizeLink(raw: unknown): GraphLink | null {
   if (!raw || typeof raw !== "object") return null;
   const o = raw as Record<string, unknown>;
   if (typeof o.source !== "string" || typeof o.target !== "string") return null;
-  return { source: o.source, target: o.target };
+  const strings = (value: unknown) =>
+    Array.isArray(value) ? value.filter((v): v is string => typeof v === "string") : [];
+  return {
+    source: o.source,
+    target: o.target,
+    type: o.type === "series" || o.type === "reference" || o.type === "semantic" || o.type === "tags" ? o.type : undefined,
+    series: typeof o.series === "string" ? o.series : undefined,
+    references: strings(o.references),
+    tags: strings(o.tags),
+    similarity: typeof o.similarity === "number" ? o.similarity : undefined,
+  };
 }
 
 async function fetchGraphJson(url: string): Promise<GraphPayload> {
@@ -81,14 +99,22 @@ async function fetchGraphJson(url: string): Promise<GraphPayload> {
   if (!json || typeof json !== "object") {
     throw new Error("graph-data: invalid root");
   }
-  const root = json as { nodes?: unknown; links?: unknown };
+  const root = json as Partial<GraphPayload>;
   const nodes = Array.isArray(root.nodes)
     ? root.nodes.map(normalizeNode).filter((n): n is EnhancedNode => n !== null)
     : [];
   const links = Array.isArray(root.links)
     ? root.links.map(normalizeLink).filter((l): l is GraphLink => l !== null)
     : [];
-  return { nodes, links };
+  return { nodes, links, topics: root.topics, semantic: root.semantic };
+}
+
+// 두 추천 영역은 데이터를 함께 읽고, 후보 선정과 정렬은 각각 수행한다.
+export function useRecommendationGraph(baseUrl: string) {
+  return useSWR<GraphPayload>(graphDataUrl(baseUrl), fetchGraphJson, {
+    revalidateOnFocus: false,
+    dedupingInterval: 60_000,
+  });
 }
 
 /** 무방향 인접 리스트 */
@@ -183,18 +209,10 @@ export function useRecommendations(
   mutate: ReturnType<typeof useSWR<GraphPayload>>["mutate"];
 } {
   const { currentPostId, baseUrl = "" } = options;
-  const url = useMemo(() => graphDataUrl(baseUrl || ""), [baseUrl]);
 
   const ctxReadHistory = useContext(RecommendationContext)?.readHistory;
 
-  const { data, error, isLoading, isValidating, mutate } = useSWR<GraphPayload>(
-    url,
-    fetchGraphJson,
-    {
-      revalidateOnFocus: false,
-      dedupingInterval: 60_000,
-    }
-  );
+  const { data, error, isLoading, isValidating, mutate } = useRecommendationGraph(baseUrl);
 
   const readHistory = useMemo(() => {
     if (ctxReadHistory != null) return [...ctxReadHistory];
