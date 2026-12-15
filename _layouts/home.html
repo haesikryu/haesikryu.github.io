@@ -16,7 +16,8 @@ layout: default
         <a href="{{ '/about/' | relative_url }}">소개</a>
         <a href="https://github.com/{{ site.github.username }}">GitHub</a>
         <a href="{{ '/portfolio/microservice_dev_using_ddd/' | relative_url }}">저서</a>
-        <a href="https://haesikryu.github.io/edubox/#curriculum">강의</a>
+        <a href="{{ site.data.projects.edubox.url }}#curriculum">강의</a>
+        <a href="{{ '/portfolio/' | relative_url }}">프로젝트</a>
       </nav>
     </header>
     <section>
@@ -35,6 +36,10 @@ layout: default
           </a>
         </article>
       {% endfor %}
+    </section>
+    <section>
+      <div class="section-heading"><h2>만들고 있는 프로젝트</h2><a href="{{ '/portfolio/' | relative_url }}">프로젝트 소개 →</a></div>
+      {% include projects.html compact=true %}
     </section>
     <section>
       <div class="section-heading"><h2>연재</h2><a href="{{ '/series/' | relative_url }}">목차 보기 →</a></div>

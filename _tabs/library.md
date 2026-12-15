@@ -7,7 +7,12 @@ icon: fas fa-book
 ## 저서와 강의
 
 - [도메인 주도 설계로 시작하는 마이크로서비스 개발](/portfolio/microservice_dev_using_ddd/)
-- [강의 커리큘럼](https://haesikryu.github.io/edubox/#curriculum)
+- [EduBox 강의 커리큘럼]({{ site.data.projects.edubox.url }}#curriculum)
+
+## 책을 읽고 나누는 곳
+
+- [여백]({{ site.data.projects.reader.url }})에서 소장한 PDF와 EPUB을 읽고 메모를 남길 수 있습니다.
+- [여백 라운지]({{ site.data.projects.lounge.url }})에서 다른 독자들의 추천과 완독 감상을 만나 보세요.
 
 ## 서평
 

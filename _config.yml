@@ -181,6 +181,7 @@ tab_order:
   - series
   - news
   - library
+  - portfolio
   - about
   - lab
 

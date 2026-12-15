@@ -1,27 +1,24 @@
 ---
-title: Portfolio
+title: 프로젝트
 icon: fas fa-project-diagram
 order: 4
 layout: page
+description: "직접 만드는 학습 플랫폼 EduBox, PDF·EPUB 전자책 리더 여백, 독서 커뮤니티 여백 라운지를 소개합니다."
 ---
 
-# 포트폴리오
+요즘은 강의와 독서에 쓰는 도구를 직접 만들고 있습니다. 강의를 듣고 혼자 복습할 때, 읽던 책을 다시 펼칠 때, 다 읽은 책을 누군가에게 권하고 싶을 때 써 보세요.
+{: .project-intro }
 
-안녕하세요! 저는 SW 아키텍트/시니어 개발자 유해식입니다.
-- **전문 분야**: 마이크로서비스 아키텍처, 클라우드 네이티브, AI/ML, DevOps
-- **경력**: 20년 이상, 대기업/공공/교육 등 다양한 프로젝트 리딩 및 멘토링 경험
-- **기술스택**: Java, Spring Boot, React, TypeScript, AWS, Docker, Kubernetes, Python 등
-- **주요 활동**: 대외 강의, 멘토링, 오픈소스, 기술 블로그 운영
+{% include projects.html %}
 
----
-
-## 프로젝트별 포트폴리오
+## 포트폴리오
 
 {% assign projects = site.posts | where_exp: 'post', "post.path contains '_posts/portfolio/'" %}
 {% include article-list.html posts=projects %}
 
----
+## 개발과 교육 경험
 
-> 각 프로젝트명을 클릭하면 상세 내용을 볼 수 있습니다. 
+20년 넘게 기업과 공공·교육 분야에서 소프트웨어 개발과 설계를 맡아 왔습니다. 마이크로서비스 아키텍처, 클라우드 네이티브, AI와 머신러닝, DevOps를 다루고, 프로젝트에 따라 Java, Spring Boot, React, TypeScript, AWS, Docker, Kubernetes, Python을 사용해 왔습니다.
+강의와 멘토링, 오픈소스 활동을 병행하며 배운 내용을 이 블로그에 기록합니다.
 
----
+[경력과 업무 프로젝트 보기]({{ '/about/' | relative_url }}#career)

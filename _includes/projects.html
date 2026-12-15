@@ -1,0 +1,23 @@
+<div class="project-list{% if include.compact %} project-list-compact{% endif %}">
+  {% for pair in site.data.projects %}
+    {% assign project = pair[1] %}
+    {% capture symbol %}<span class="project-symbol project-{{ pair[0] }}" aria-hidden="true"><i class="fas {{ project.icon }}"></i></span>{% endcapture %}
+    {% if include.compact %}
+      <a class="project-shortcut" href="{{ project.url }}">
+        {{ symbol }}
+        <strong>{{ project.name }} <span aria-hidden="true">↗</span></strong>
+        <span class="project-tagline">{{ project.tagline }}</span>
+      </a>
+    {% else %}
+      <section class="project-profile" aria-labelledby="project-{{ pair[0] }}">
+        {{ symbol }}
+        <h2 id="project-{{ pair[0] }}">{{ project.name }} <small>{{ project.tagline }}</small></h2>
+        <p>{{ project.description | escape }}</p>
+        <div class="topic-links">
+          <a href="{{ project.url }}">{{ project.action }} <span aria-hidden="true">↗</span></a>
+          {% if project.extra %}<a href="{{ project.url }}{{ project.extra.fragment }}">{{ project.extra.label }} <span aria-hidden="true">↗</span></a>{% endif %}
+        </div>
+      </section>
+    {% endif %}
+  {% endfor %}
+</div>

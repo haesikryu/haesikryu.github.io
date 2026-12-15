@@ -13,18 +13,22 @@ description: "SK(주) AX에서 SW Architect와 AI Architect로 일하는 유해�
 비행 시뮬레이터에 들어가는 소프트웨어를 만들며 개발자로 첫발을 뗐습니다. 이후에는 기업의 업무 시스템을 마이크로서비스로 나누고, 클라우드 환경에 맞게 설계하는 일을 해 왔습니다. 요즘은 기업의 AI 에이전트 구축을 돕고, 개발팀과 함께 AI를 활용해 일하는 방법을 고민합니다.
 
 <nav class="topic-links" aria-label="유해식의 활동과 연락처">
-  <a href="{{ '/portfolio/' | relative_url }}">포트폴리오</a>
-  <a href="https://haesikryu.github.io/edubox/#curriculum">EduBox 강의 커리큘럼</a>
+  <a href="{{ '/portfolio/' | relative_url }}">개인 프로젝트</a>
+  <a href="{{ site.data.projects.edubox.url }}#curriculum">EduBox 강의 커리큘럼</a>
   <a href="https://github.com/{{ site.github.username }}">GitHub</a>
   <a href="#contact">연락하기</a>
 </nav>
 <nav class="topic-links about-index" aria-label="소개 페이지 목차">
   <a href="#teaching">강의 이력</a>
   <a href="#career">경력</a>
-  <a href="#projects">프로젝트</a>
+  <a href="#projects">업무 프로젝트</a>
   <a href="#mentoring">멘토링</a>
   <a href="#qualifications">자격과 교육 이수</a>
 </nav>
+
+## 직접 만드는 서비스
+
+강의 자료를 읽다가 그 자리에서 퀴즈를 풀어 볼 수 있도록 [EduBox]({{ site.data.projects.edubox.url }})를 만들고 있습니다. 책을 읽을 때 쓰는 도구도 두 가지가 있습니다. [여백]({{ site.data.projects.reader.url }})은 PDF와 EPUB을 읽고 메모를 남기는 개인 서재이고, [여백 라운지]({{ site.data.projects.lounge.url }})는 다른 독자에게 책을 추천하고 감상을 나누는 공간입니다.
 
 ## 이곳에 쓰는 글
 
@@ -80,7 +84,7 @@ description: "SK(주) AX에서 SW Architect와 AI Architect로 일하는 유해�
 
 SK와 KAIST가 공동으로 개설한 **Cloud 기반 소프트웨어 엔지니어링** 묶음 과정에서 ‘마이크로서비스 설계 및 구현’을 맡았습니다. 교육부와 국가평생교육진흥원이 주관한 공개 강좌입니다.
 
-[EduBox 강의 커리큘럼 보기](https://haesikryu.github.io/edubox/#curriculum)
+[EduBox 강의 커리큘럼 보기]({{ site.data.projects.edubox.url }}#curriculum)
 
 ## 경력
 {: #career }
