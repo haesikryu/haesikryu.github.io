@@ -1,0 +1,58 @@
+---
+---
+@import 'main';
+
+.notebook, .reading-list, .series-list, .article-intro, #access-lastmod {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.notebook-intro { padding: 1.3rem 0 1rem; }
+.notebook-intro h1 { font-size: clamp(1.65rem, 4vw, 2.15rem); letter-spacing: -.04em; }
+.notebook-intro p { margin: .75rem 0; font-size: 1.06rem; }
+.topic-links { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; font-size: .94rem; }
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 1.6rem 0 .7rem;
+  padding-bottom: .6rem;
+  border-bottom: 2px solid var(--heading-color);
+  h2 { font-size: 1.2rem; margin: 0; }
+  a { font-size: .9rem; }
+}
+.notebook-entry {
+  border-bottom: 1px solid var(--main-border-color);
+  a { display: flex; align-items: center; gap: 1.4rem; padding: 1.1rem 0; color: inherit; }
+  small, p { color: var(--text-muted-color); }
+  h3 { margin: .4rem 0; font-size: 1.22rem; line-height: 1.5; letter-spacing: -.02em; }
+  a:hover h3, a:focus-visible h3 { color: var(--link-color); }
+  p { font-size: .95rem; margin: 0; line-height: 1.65; }
+  .preview-img { flex: 0 0 24%; margin-left: auto; border-radius: .4rem; overflow: hidden; }
+  .preview-img img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+}
+.article-intro, .reading-list time, .page-content h2 small {
+  color: var(--text-muted-color);
+  font-size: .9rem;
+}
+.article-intro { padding-top: 1.5rem; }
+.article-intro h1 { margin: .65rem 0 1.5rem; line-height: 1.4; }
+.reading-list {
+  padding: 0;
+  list-style: none;
+  li { display: flex; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--main-border-color); }
+  time { flex-shrink: 0; line-height: 1.75; font-variant-numeric: tabular-nums; }
+}
+.series-nav, .news-month {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--main-border-color);
+  summary { cursor: pointer; font-weight: 600; }
+}
+.series-nav { margin-bottom: 1.8rem; border-top: 1px solid var(--main-border-color); }
+.series-list { margin: .8rem 0 0; padding-left: 1.5rem; li { padding: .25rem 0; } }
+.page-content h2 { scroll-margin-top: 5rem; }
+#access-lastmod li { margin-bottom: .65rem; }
+@media (max-width: 576px) {
+  .reading-list li { flex-direction: column; gap: .1rem; }
+  .notebook-entry .preview-img { display: none; }
+  .notebook-entry h3 { font-size: 1.12rem; }
+}

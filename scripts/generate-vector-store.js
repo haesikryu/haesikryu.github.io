@@ -12,13 +12,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
+import { publishedPosts } from "./posts.js";
 import { marked } from "marked";
 import { pipeline } from "@xenova/transformers";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, "..");
-const POSTS_DIR = path.join(REPO_ROOT, "_posts");
 const OUT_DIR = path.join(REPO_ROOT, "assets", "data");
 const OUT_FILE = path.join(OUT_DIR, "vector_store.json");
 
@@ -76,45 +76,6 @@ function chunkText(text, maxLen = CHUNK_MAX_CHARS, overlap = CHUNK_OVERLAP) {
 }
 
 /**
- * Jekyll permalink /posts/:title/ 용 슬러그 (날짜 접두 제거)
- * @param {string} relativePath _posts/ 기준 상대 경로
- * @param {Record<string, unknown>} data front matter
- */
-function inferPostUrlPath(relativePath, data) {
-  if (typeof data.permalink === "string" && data.permalink.startsWith("/")) {
-    return data.permalink;
-  }
-  const base = path.basename(relativePath, ".md");
-  const slug = base.replace(/^\d{4}-\d{2}-\d{2}-/, "");
-  return `/posts/${slug}/`;
-}
-
-/**
- * 디렉터리에서 재귀적으로 .md 파일 목록
- * @param {string} dir
- * @param {string} [base]
- * @returns {string[]} 절대 경로
- */
-function collectMarkdownFiles(dir, base = dir) {
-  if (!fs.existsSync(dir)) {
-    console.warn(`[generate-vector-store] Directory not found (skip): ${dir}`);
-    return [];
-  }
-  /** @type {string[]} */
-  const out = [];
-  const entries = fs.readdirSync(dir, { withFileTypes: true });
-  for (const ent of entries) {
-    const full = path.join(dir, ent.name);
-    if (ent.isDirectory()) {
-      out.push(...collectMarkdownFiles(full, base));
-    } else if (ent.isFile() && ent.name.endsWith(".md")) {
-      out.push(full);
-    }
-  }
-  return out;
-}
-
-/**
  * Float32Array / TypedArray → 일반 number[] (JSON 직렬화)
  * @param {import('@xenova/transformers').Tensor} tensor
  */
@@ -128,12 +89,12 @@ async function main() {
   console.log("[generate-vector-store] Starting…");
   console.log("[generate-vector-store] Model:", MODEL_ID);
 
-  const mdFiles = collectMarkdownFiles(POSTS_DIR);
-  if (mdFiles.length === 0) {
+  const posts = publishedPosts();
+  if (posts.length === 0) {
     console.error("[generate-vector-store] No markdown files under _posts/. Abort.");
     process.exit(1);
   }
-  console.log(`[generate-vector-store] Found ${mdFiles.length} post file(s).`);
+  console.log(`[generate-vector-store] Found ${posts.length} post file(s).`);
 
   /** @type {import('@xenova/transformers').Pipeline} */
   let extractor;
@@ -149,29 +110,8 @@ async function main() {
   /** @type {{ chunk: object, embedding: number[] }[]} */
   const entries = [];
 
-  for (const absPath of mdFiles) {
-    const relFromRepo = path.relative(REPO_ROOT, absPath).split(path.sep).join("/");
-    let raw;
-    try {
-      raw = fs.readFileSync(absPath, "utf8");
-    } catch (e) {
-      console.warn(`[generate-vector-store] Skip read error: ${relFromRepo}`, e.message);
-      continue;
-    }
-
-    let parsed;
-    try {
-      parsed = matter(raw);
-    } catch (e) {
-      console.warn(`[generate-vector-store] Skip invalid front matter: ${relFromRepo}`, e.message);
-      continue;
-    }
-
-    const fm = parsed.data || {};
-    const title =
-      typeof fm.title === "string"
-        ? fm.title
-        : path.basename(absPath, ".md").replace(/^\d{4}-\d{2}-\d{2}-/, "");
+  for (const { path: relFromRepo, title, url: urlPath } of posts) {
+    const parsed = matter.read(path.join(REPO_ROOT, relFromRepo));
     const plain = markdownToPlainText(parsed.content || "");
     if (!plain) {
       console.warn(`[generate-vector-store] Empty body after strip: ${relFromRepo}`);
@@ -179,7 +119,6 @@ async function main() {
     }
 
     const textChunks = chunkText(plain);
-    const urlPath = inferPostUrlPath(relFromRepo, fm);
 
     let chunkIndex = 0;
     for (const text of textChunks) {

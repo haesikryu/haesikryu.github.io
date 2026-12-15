@@ -1,12 +1,12 @@
 ---
-# the default layout is 'page'
+title: 소개
 icon: fas fa-info-circle
 order: 9
 ---
 
-# 유해식
+[포트폴리오](/portfolio/) · [강의](https://haesikryu.github.io/edubox/#curriculum) · [질문 남기기](/qna/)
 
-## 👋 소개
+## 유해식
 
 안녕하세요! **유해식**입니다. SK(주)AX에서 SW Architect이자 AI Architect로 근무하며, Cloud Native Application 개발 방법론과 AI 아키텍처를 담당하고 있습니다. 마이크로서비스와 클라우드 네이티브 기술의 실무 적용 경험에 더해, 엔터프라이즈 AI 도입과 AI Agent 구축을 현장에서 지원하고 있습니다. 복잡한 아키텍처 개념을 이해하기 쉽게 설명하고 실무에 바로 적용할 수 있는 인사이트를 제공하는 기술 블로거입니다.
 

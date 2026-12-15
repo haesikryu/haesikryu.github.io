@@ -61,7 +61,7 @@ function barGradientClass(percent: number): string {
 }
 
 function formatTooltip(percent: number, reason: string): string {
-  const line1 = `${percent}% 독자가 다음으로 선택 | Direct Link 연결`;
+  const line1 = `${percent}% 추천 점수`;
   return reason.trim() ? `${line1}\n${reason}` : line1;
 }
 
@@ -206,7 +206,6 @@ export function RecommendationWidget(props: RecommendationWidgetProps) {
     return withDisplayPercent(filtered);
   }, [recommendations, currentSlug]);
 
-  const headlinePct = rows[0]?.percent;
 
   return (
     <section
@@ -218,18 +217,10 @@ export function RecommendationWidget(props: RecommendationWidgetProps) {
           id="recommendation-widget-heading"
           className="text-sm font-semibold leading-snug tracking-tight text-zinc-900 dark:text-zinc-50 sm:text-[15px]"
         >
-          {headlinePct != null ? (
-            <>
-              AI 추천: 이 글을 읽은{" "}
-              <span className="text-emerald-700 dark:text-emerald-400">{headlinePct}%</span>의 사람들이
-              다음 글을 읽었습니다
-            </>
-          ) : (
-            <>AI 추천: 읽기 이력이 쌓이면 맞춤 다음 글을 제안합니다</>
-          )}
+          함께 읽을 글
         </h2>
         <p className="text-[11px] text-zinc-500 dark:text-zinc-400">
-          실시간 개인화 | 읽을수록 정확해집니다
+          읽은 글의 주제와 링크를 바탕으로 계산한 추천 점수입니다.
         </p>
       </header>
 

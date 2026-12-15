@@ -1,0 +1,23 @@
+reinvent:
+  title: AWS re:Invent 2026
+  summary: 라스베이거스에서 돌아와 에이전트를 평가하고 운영하는 방법을 생각해 봅니다.
+  posts:
+    - aws-reinvent-2026-ai-architect-trip
+    - reinvent-2026-agent-evaluation
+storytelling:
+  title: Domain Storytelling
+  summary: 도메인 전문가의 이야기를 그림으로 옮기고 서비스의 경계를 찾습니다.
+  posts:
+    - domain-storytelling-1-intro
+    - domain-storytelling-2-notation-workshop
+    - domain-storytelling-3-egonio
+    - domain-storytelling-4-ddd
+    - domain-storytelling-5-practical
+engineering:
+  title: AI 엔지니어링
+  summary: 코딩 에이전트와 일하는 팀에서 출발해 개발 환경과 검증 절차를 살펴봅니다.
+  posts:
+    - building-ai-native-team
+    - harness-engineering
+    - ai-engineering-four-layers-prompt-context-harness-loop
+    - ai-native-developer

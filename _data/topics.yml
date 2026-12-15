@@ -1,0 +1,86 @@
+ai-architecture:
+  title: AI 아키텍처
+  posts:
+    mcp_tech_standards_blog: MCP를 통해 모델과 외부 도구가 정보를 주고받는 방식을 정리합니다.
+    ddd_ai_platoform_strategy_blog: DDD의 도메인 경계를 AI 플랫폼 설계와 팀 구성에 어떻게 적용할지 살펴봅니다.
+    generative_ai_privacy_blog: 생성형 AI를 사용할 때 개인정보가 어디로 전달되고 어떤 문제가 생길 수 있는지 짚어봅니다.
+    ai_msa_architecture_blog: AI 기능을 마이크로서비스로 나눌 때 고려할 책임과 서비스 경계를 살펴봅니다.
+    agentic_ai_architect_blog_post: 스스로 도구를 선택하고 실행하는 에이전트를 기존 시스템에 연결할 때의 설계 과제를 다룹니다.
+    rag-architecture-comparison: RAG에 모든 데이터를 미리 적재할 때와 필요할 때 가져올 때의 차이를 비교합니다.
+    ai-report-1-risk: AI의 능력이 커지면서 생기는 위험과 사람이 맡아야 할 판단에 대해 생각해 봅니다.
+    gpu-vs-tpu: GPU와 TPU의 구조와 AI 연산을 처리하는 방식의 차이를 비교합니다.
+    towards-science-of-scaling-agent-systems: 에이전트 수를 늘릴 때 성능이 달라지는 이유를 연구 결과와 함께 살펴봅니다.
+    multi-agent-systems-at-scale-microsoft-ise: Microsoft ISE의 사례로 여러 에이전트에 일을 나누고 실행을 조율하는 방식을 비교합니다.
+    hugginface-security-incident: 여러 AI 에이전트가 상호작용하는 환경에서 드러난 보안 문제를 돌아봅니다.
+    skt-ai-governance-report-ai-architect-review: null
+    reinvent-2026-agent-evaluation: null
+ai-engineering:
+  title: AI 개발 방법론과 도구
+  posts:
+    ai_dev_tool_comparison_blog: Claude Code, GitHub Copilot, Cursor를 개발 환경과 작업 방식에 따라 비교합니다.
+    claude_dev_env_config_guide: 터미널에서 Claude Code를 사용하기 위한 개발 환경과 설정을 정리합니다.
+    dev_width_ai_blog: AI 코딩 도구가 보편화되면서 달라지는 개발자의 작업 방식을 살펴봅니다.
+    google_ai_mode_voice_blog: 구글 검색의 AI Mode에 음성 대화가 더해지면서 달라진 검색 경험을 살펴봅니다.
+    requirement_to_architecture_blog: 요구사항을 분석하고 아키텍처를 설계하는 과정에서 AI와 협업하는 방법을 다룹니다.
+    ai_development_guide_2025: AI가 코드를 생성하는 방식과 소프트웨어 개발 과정의 변화를 정리합니다.
+    exploring_power_of_ai_in_sw_blog: 개발 생명주기 전반에 AI를 적용하는 흐름을 DevOpsDigest의 전망과 함께 읽어봅니다.
+    claude_code_install_guide_blog: Claude Code를 설치하고 첫 실행을 준비하는 순서를 안내합니다.
+    hot_llm_ai_tools_2025_blog: LLM 기반 도구의 특징과 용도별 선택 기준을 비교합니다.
+    kiro_ide_tech_blog: Kiro에서 아이디어를 구현하고 운영 가능한 코드로 발전시키는 과정을 살펴봅니다.
+    gemini_code_assist_blog: Gemini Code Assist를 개발 환경에 연결하고 코딩에 활용하는 방법을 소개합니다.
+    cursor_reverse_engineering_guide: Cursor로 기존 코드의 클래스 관계와 호출 순서를 다이어그램으로 옮겨봅니다.
+    compare-gemini-chatcpt-clade-perplexity: Gemini, ChatGPT, Claude, Perplexity의 특성과 쓰임새를 비교합니다.
+    the-aigile-methodology: 애자일 개발 과정에서 AI의 실행과 사람의 검토를 어떻게 나눌지 살펴봅니다.
+    weather-in-my-town: 지역의 랜드마크와 날씨를 담은 미니어처 카드를 만드는 프롬프트를 소개합니다.
+    youtube-shorts-automation: 유튜브 쇼츠 제작부터 업로드까지 자동화하는 과정을 정리합니다.
+    openai-cpt-52: GPT-5.2의 특징을 기업 업무에 적용하는 관점에서 살펴봅니다.
+    gemini3-google-services: Gemini 3와 구글 서비스를 연결해 일상 업무에 활용하는 방법을 정리합니다.
+    building-ai-native-team: 코딩 에이전트가 참여하는 개발팀의 역할과 소프트웨어 개발 절차를 정리합니다.
+    harness-engineering: 코딩 에이전트가 일할 환경과 검증 절차를 설계하는 하네스 엔지니어링을 소개합니다.
+    cursor-codex-claude-code-antigravity-comparison: 개발 작업에 따라 네 가지 코딩 도구를 선택하고 조합하는 방법을 정리합니다.
+    ai-engineering-four-layers-prompt-context-harness-loop: 프롬프트, 컨텍스트, 하네스, 반복 루프가 하나의 AI 시스템에서 맡는 역할을 설명합니다.
+    ai-native-developer: AI가 작성한 코드의 방향을 결정하고 결과에 책임지는 개발자의 역할을 살펴봅니다.
+    rea-codex-mcp-setup-macos: null
+software:
+  title: 소프트웨어 아키텍처
+  posts:
+    ddd_qcon_blog: QCon London에서 소개된 대규모 조직의 DDD 적용 사례를 정리합니다.
+    architecture_trends_2025_infoq_blog: InfoQ의 아키텍처 트렌드에서 AI, 자동화, 지속 가능성과 팀 구조의 관계를 읽어봅니다.
+    transform_monolith_to_msa_with_ddd_blog: 모놀리스에서 도메인 경계를 찾아 마이크로서비스로 옮기는 과정을 정리합니다.
+    ddd_microservices_blog: 마이크로서비스 설계에 도메인 주도 설계의 주요 개념을 적용해 봅니다.
+    uber_biz_agility_using_msa_ddd_blog: 글로벌 모빌리티 서비스가 변화에 대응하기 위해 도메인과 서비스를 나눈 사례를 살펴봅니다.
+    microservices_advantages_design_strategy_2025_blog: 마이크로서비스 도입으로 얻는 이점과 운영 부담을 설계 관점에서 비교합니다.
+    programming_architecture_trends_2025_future_of_sw_dev_blog: 2025년 소프트웨어 아키텍처 동향을 기술 선택과 시스템 설계 관점에서 정리합니다.
+    hyper_modular_microservices_blog: 마이크로서비스 내부의 모듈 경계와 의존성을 설계하는 방법을 살펴봅니다.
+    package_structure_guide: 기능과 계층에 따라 애플리케이션 패키지를 구성할 때의 선택 기준을 정리합니다.
+    domain-storytelling-1-intro: 도메인 전문가와 개발자가 업무 이야기를 그림으로 옮기며 공통의 이해를 만드는 방법을 소개합니다.
+    domain-storytelling-2-notation-workshop: 업무의 주체와 활동을 그림으로 나타내고 워크숍을 진행하는 순서를 정리합니다.
+    domain-storytelling-3-egonio: Egon.io에서 업무 이야기를 그리며 표기법을 익혀봅니다.
+    domain-storytelling-4-ddd: 업무 이야기에서 도메인 용어와 바운디드 컨텍스트의 단서를 찾아봅니다.
+    domain-storytelling-5-practical: 도메인 스토리텔링을 다른 모델링 기법과 조합해 프로젝트에 적용하는 방법을 다룹니다.
+    ddd-coding-standard: DDD의 도메인 모델과 헥사고날 아키텍처를 바탕으로 백엔드 코드 구조를 정리합니다.
+    kafka-vs-rabbitmq: Kafka와 RabbitMQ의 메시지 전달 방식과 시스템별 선택 기준을 살펴봅니다.
+    its-always-process-stuid: IT 프로젝트에서 시스템 설계에 앞서 업무 흐름을 살펴야 하는 이유를 이야기합니다.
+field:
+  title: 현장과 실험 기록
+  posts:
+    welcome: 블로그를 열며 기록하고 싶은 개발 경험과 관심사를 소개합니다.
+    how_to_connect_google_analytics_to_github_blog: GitHub Pages에 Google Analytics 4를 연결해 방문 통계를 확인하는 과정을 정리합니다.
+    jekyll_multilingual_guide_blog: Jekyll 블로그에 여러 언어의 글과 메뉴를 구성하는 방법을 소개합니다.
+    dev_container_guide: VS Code의 개발 환경을 컨테이너로 구성하고 공유하는 절차를 정리합니다.
+    sds-real-summit-2025-fin-code.mig: SDS REAL Summit에서 소개된 금융 시스템 코드 전환과 에이전트의 역할을 정리합니다.
+    github-page-reaction-comments: GitHub Pages 블로그에 독자와 소통할 수 있는 댓글 기능을 연결합니다.
+    optimize-github-pages-seo: GitHub Pages에 발행한 글을 검색엔진이 찾고 이해하기 쉽게 만드는 설정을 살펴봅니다.
+    rea-macos-calculator-reverse-engineering-react-rebuild: null
+    aws-reinvent-2026-ai-architect-trip: null
+insights:
+  title: 책과 논문, 커리어
+  posts:
+    elon-musk-five-step-improvement-process: 요구사항을 다시 묻는 단계부터 자동화까지 다섯 단계의 개선 순서를 살펴봅니다.
+    why-donot-developer-study: 소프트웨어 장인정신과 개발자가 꾸준히 학습할 수 있는 환경에 대해 생각해 봅니다.
+    ai-gen-developer-to-architect: AI와 함께 개발하는 시대에 아키텍트로 성장하려면 어떤 역량이 필요한지 살펴봅니다.
+    critical-thinking-in-ai-gen: AI가 제시한 답을 소프트웨어 엔지니어가 어떻게 검토하고 판단할지 정리합니다.
+    arxiv-2603-ai-metacognitive-decoupling: AI의 도움을 받을 때 실제 수행 능력과 자기 평가 사이에 어떤 차이가 생기는지 논문을 읽어봅니다.
+    james-gunn-commencement-advice: 제임스 건의 졸업 축사를 읽고 일을 끝까지 해내는 습관에 대해 생각해 봅니다.
+    agentic-software-end-of-software-engineering: Agentic Software 논문을 통해 소프트웨어 공학에서 추상화의 경계가 어떻게 옮겨가는지 살펴봅니다.
+    intelligence-as-electricity-ai-native-architect-review: null

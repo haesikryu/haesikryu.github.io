@@ -1,0 +1,8 @@
+<ul class="reading-list">
+  {% for item in include.posts %}
+    <li>
+      <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%Y.%m.%d %H:%M' }}</time>
+      <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+    </li>
+  {% endfor %}
+</ul>

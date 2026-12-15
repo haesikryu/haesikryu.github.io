@@ -24,7 +24,7 @@ export function PostRecommendationIsland(props: PostRecommendationIslandProps) {
   });
 
   useEffect(() => {
-    if (graphPath.startsWith("/posts/")) markAsRead(graphPath);
+    if (/^\/(posts|news|portfolio)\/.+/.test(graphPath)) markAsRead(graphPath);
   }, [graphPath, markAsRead]);
 
   if (!graphPath) return null;

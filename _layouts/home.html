@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{% if paginator.page > 1 %}
+  <h1>지난 글 · {{ paginator.page }}</h1>
+  {% include article-list.html posts=paginator.posts %}
+  {% include post-paginator.html %}
+{% else %}
+  {% assign articles = site.posts | where: 'article', true %}
+  {% assign news = site.posts | where: 'automated_news', true | slice: 0, 3 %}
+  <div class="notebook">
+    <header class="notebook-intro">
+      <h1>{{ page.title }}</h1>
+      <p>{{ page.subtitle }}</p>
+      <nav class="topic-links" aria-label="작성자">
+        <a href="{{ '/about/' | relative_url }}">소개</a>
+        <a href="https://github.com/{{ site.github.username }}">GitHub</a>
+        <a href="{{ '/portfolio/microservice_dev_using_ddd/' | relative_url }}">저서</a>
+        <a href="https://haesikryu.github.io/edubox/#curriculum">강의</a>
+      </nav>
+    </header>
+    <section>
+      <div class="section-heading"><h2>최근 기술 글</h2><a href="{{ '/blog/' | relative_url }}">전체 {{ articles.size }}편 →</a></div>
+      {% for item in articles limit: 4 %}
+        <article class="notebook-entry">
+          <a href="{{ item.url | relative_url }}">
+            <div>
+              <small>{{ site.data.topics[item.topic].title | default: '기술 글' }} · {{ item.date | date: '%Y.%m.%d' }}</small>
+              <h3>{{ item.title | escape }}</h3>
+              {% if item.description %}<p>{{ item.description | escape }}</p>{% endif %}
+            </div>
+            {% if item.image.path %}
+              <img src="{{ item.image.path | relative_url }}" alt="{{ item.image.alt | default: '' | escape }}">
+            {% endif %}
+          </a>
+        </article>
+      {% endfor %}
+    </section>
+    <section>
+      <div class="section-heading"><h2>연재</h2><a href="{{ '/series/' | relative_url }}">목차 보기 →</a></div>
+      {% for pair in site.data.series %}
+        <p><a href="{{ '/series/' | relative_url }}#{{ pair[0] }}">{{ pair[1].title }}</a> · {{ pair[1].items.size }}편</p>
+      {% endfor %}
+    </section>
+    <section>
+      <div class="section-heading"><h2>기술 뉴스</h2><a href="{{ '/news/' | relative_url }}">지난 뉴스 →</a></div>
+      {% include news-list.html posts=news %}
+    </section>
+  </div>
+{% endif %}

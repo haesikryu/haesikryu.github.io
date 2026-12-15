@@ -1,0 +1,11 @@
+<ol class="series-list">
+  {% for entry in include.series.items %}
+    <li>
+      {% if entry.url == page.url %}
+        <strong aria-current="page">{{ entry.title | escape }}</strong>
+      {% else %}
+        <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ol>

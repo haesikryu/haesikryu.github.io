@@ -85,9 +85,13 @@ export function cosineSimilarity(a: number[], b: number[]): number {
 export function retrieveTopK(
   queryEmbedding: number[],
   store: VectorStoreFile,
-  k = 3
+  k = 3,
+  includeNews = false
 ): RetrievedChunk[] {
-  const scored: RetrievedChunk[] = store.entries.map((entry) => ({
+  const entries = includeNews
+    ? store.entries
+    : store.entries.filter((entry) => !entry.chunk.sourcePath.startsWith("_posts/news/"));
+  const scored: RetrievedChunk[] = entries.map((entry) => ({
     chunk: entry.chunk,
     score: cosineSimilarity(queryEmbedding, entry.embedding),
   }));

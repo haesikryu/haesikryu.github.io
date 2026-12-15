@@ -1,0 +1,41 @@
+# frozen_string_literal: true
+
+Jekyll::Hooks.register :site, :post_read do |site|
+  # AI/ai, DDD/ddd 등 같은 주소를 쓰는 분류는 한 목록으로 모은다.
+  %w[tags categories].each do |field|
+    labels = {}
+    site.posts.docs.each do |post|
+      post.data[field] = Array(post.data[field]).map do |label|
+        labels[Jekyll::Utils.slugify(label.to_s)] ||= label.to_s
+      end.uniq
+    end
+  end
+
+  articles = {}
+  site.posts.docs.each do |post|
+    next unless post.relative_path.start_with?("_posts/blog/")
+
+    articles[post.url.split("/").last] = post
+    post.data["article"] = true
+  end
+
+  site.data.fetch("topics").each do |key, topic|
+    topic["posts"].each do |slug, summary|
+      post = articles[slug]
+      next unless post
+
+      post.data["topic"] ||= key
+      post.data["description"] ||= summary
+    end
+  end
+
+  site.data.fetch("series").each do |key, series|
+    series["items"] = series["posts"].filter_map do |slug|
+      post = articles[slug]
+      next unless post
+
+      post.data["series_key"] = key
+      { "url" => post.url, "title" => post.data["title"] }
+    end
+  end
+end

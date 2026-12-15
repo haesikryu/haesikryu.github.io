@@ -1,21 +1,25 @@
 ---
-title: Blog
+title: 기술 글
 icon: fas fa-pen
 order: 1
 ---
 
-<p class="lead">
-  소프트웨어 개발, 아키텍처, AI, 트렌드 등 다양한 주제의 글을 공유합니다. 경험과 인사이트를 기록하는 공간입니다.
-</p>
-
-<ul>
-{% comment %}Blog 탭: `_posts/blog/` 아래 글 전부 표시. `categories: [Blog]`만 보면 [Engineering, AI] 등이 누락됨.{% endcomment %}
-{% for post in site.posts %}
-  {% if post.path contains '_posts/blog/' %}
-    <li>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <span style="color:#888; font-size:0.9em;">({{ post.date | date: "%Y-%m-%d" }})</span>
-    </li>
-  {% endif %}
+<nav class="topic-links" aria-label="글 주제">
+{% for pair in site.data.topics %}
+<a href="#{{ pair[0] }}">{{ pair[1].title }}</a>
 {% endfor %}
-</ul> 
+</nav>
+
+{% assign articles = site.posts | where: 'article', true %}
+{% for pair in site.data.topics %}
+{% assign entries = articles | where: 'topic', pair[0] %}
+<h2 id="{{ pair[0] }}">{{ pair[1].title }} <small>{{ entries.size }}편</small></h2>
+{% include article-list.html posts=entries %}
+{% endfor %}
+{% assign other = articles | where_exp: 'entry', 'entry.topic == nil' %}
+{% if other.size > 0 %}
+<h2>그 밖의 글</h2>
+{% include article-list.html posts=other %}
+{% endif %}
+
+[연도별 전체 목록](/archives/) · [태그](/tags/) · [카테고리](/categories/)

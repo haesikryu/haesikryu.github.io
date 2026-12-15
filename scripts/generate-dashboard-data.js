@@ -10,12 +10,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import matter from "gray-matter";
+import { publishedPosts } from "./posts.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, "..");
-const POSTS_DIR = path.join(REPO_ROOT, "_posts");
 const OUT_FILE = path.join(REPO_ROOT, "assets", "data", "dashboard-data.json");
 const GRAPH_FILE = path.join(REPO_ROOT, "assets", "data", "graph-data.json");
 const VECTOR_FILE = path.join(REPO_ROOT, "assets", "data", "vector_store.json");
@@ -27,31 +26,6 @@ const SECTION_LABELS = {
   portfolio: "Portfolio",
   other: "기타",
 };
-
-function collectMarkdownFiles(dir) {
-  if (!fs.existsSync(dir)) return [];
-  const out = [];
-  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, ent.name);
-    if (ent.isDirectory()) out.push(...collectMarkdownFiles(full));
-    else if (ent.isFile() && ent.name.endsWith(".md")) out.push(full);
-  }
-  return out;
-}
-
-function toSlug(relativePath, data) {
-  if (typeof data.permalink === "string" && data.permalink.startsWith("/")) {
-    const m = data.permalink.match(/\/posts\/([^/]+)/);
-    return m ? m[1] : path.basename(relativePath, ".md").replace(/^\d{4}-\d{2}-\d{2}-/, "");
-  }
-  return path.basename(relativePath, ".md").replace(/^\d{4}-\d{2}-\d{2}-/, "");
-}
-
-function slugToPath(slug) {
-  const s = String(slug).trim().replace(/^\/*|\/*$/g, "");
-  if (!s) return null;
-  return `/posts/${s}/`;
-}
 
 function sectionFromPath(relativePath) {
   const top = relativePath.split("/")[0];
@@ -86,56 +60,28 @@ function readJsonSafe(filePath) {
 function main() {
   console.log("[generate-dashboard-data] Starting…");
 
-  const mdFiles = collectMarkdownFiles(POSTS_DIR);
   const sections = Object.fromEntries(Object.keys(SECTION_LABELS).map((k) => [k, 0]));
   const monthly = {};
   const tagCounts = new Map();
   /** @type {{ title: string, url: string, date: string, section: string }[]} */
   const posts = [];
 
-  for (const absPath of mdFiles) {
-    const relPath = path.relative(POSTS_DIR, absPath).replace(/\\/g, "/");
-    let raw;
-    try {
-      raw = fs.readFileSync(absPath, "utf8");
-    } catch {
-      continue;
-    }
-
-    let parsed;
-    try {
-      parsed = matter(raw);
-    } catch {
-      continue;
-    }
-
-    const fm = parsed.data || {};
-    const section = sectionFromPath(relPath);
-    sections[section] = (sections[section] || 0) + 1;
-
-    const dateRaw = fm.date;
-    const dateObj = dateRaw ? new Date(dateRaw) : null;
-    const mk = dateObj ? monthKey(dateObj) : null;
-    if (mk) monthly[mk] = (monthly[mk] || 0) + 1;
-
-    const tags = Array.isArray(fm.tags) ? fm.tags.map(String) : [];
-    for (const t of tags) {
-      const key = t.trim();
+  for (const post of publishedPosts()) {
+    const section = sectionFromPath(post.path.slice("_posts/".length));
+    sections[section] += 1;
+    const month = post.date.slice(0, 7);
+    monthly[month] = (monthly[month] || 0) + 1;
+    for (const tag of post.tags) {
+      const key = String(tag).trim();
       if (key) tagCounts.set(key, (tagCounts.get(key) || 0) + 1);
     }
-
-    const slug = toSlug(relPath, fm);
-    const url = slugToPath(slug);
-    const title = typeof fm.title === "string" ? fm.title.trim() : slug;
-    if (url && title) {
-      posts.push({
-        title,
-        url,
-        date: dateObj && !Number.isNaN(dateObj.getTime()) ? dateObj.toISOString() : "",
-        section,
-        sectionLabel: SECTION_LABELS[section] || section,
-      });
-    }
+    posts.push({
+      title: post.title,
+      url: post.url,
+      date: new Date(post.date).toISOString(),
+      section,
+      sectionLabel: SECTION_LABELS[section],
+    });
   }
 
   posts.sort((a, b) => (b.date || "").localeCompare(a.date || ""));

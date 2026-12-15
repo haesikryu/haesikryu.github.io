@@ -6,7 +6,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 import google.generativeai as genai
 from openai import OpenAI
-import time
+from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit
 import yaml
 import json
 import glob
@@ -59,9 +59,9 @@ Your task is to:
 5. The post should have a catchy title (shown only in the first `## 1.` header, not as `#` heading).
 6. For each story, provide comprehensive details (2-3 paragraphs per story):
     - A clear title as a header (e.g. ## 1. Title — use h2 `##`, not h3 `###`)
-    - **Summary:** A detailed explanation of the event or announcement.
-    - **Why it matters:** An analysis of its significance.
-    - **Source:** [Link to Article](URL)
+    - **요약** A detailed explanation of the event or announcement.
+    - **왜 중요한가** An analysis of its significance.
+    - **출처** [Source](URL) on its own line. Copy exactly one URL from the provided list for each story.
 7. Use proper Markdown formatting. **Do NOT use tables.** Use blockquotes (>) or regular paragraphs.
 8. Make it easy to read but informative.
 9. If multiple sources cover the same topic, combine them into one strong entry.
@@ -126,17 +126,15 @@ def fetch_news():
             feed = feedparser.parse(response.content)
             print(f"Fetched {len(feed.entries)} items from {url}")
             for entry in feed.entries[:5]: # Take top 5 from each feed
-                # filter for recent news (last 24 hours) if possible, but for simplicity just taking latest
-                published = entry.get('published_parsed') or entry.get('updated_parsed')
-                if published:
-                    dt = datetime.datetime.fromtimestamp(time.mktime(published))
-                    # simple check: if older than 24h, skip? 
-                    # Let's keep it simple for now and rely on LLM to pick "best", 
-                    # but usually feeds are sorted by date.
-                
+                published = entry.get('published_parsed')
+                published_date = datetime.date(*published[:3]).isoformat() if published else None
+                link = entry.get('link', '').strip()
+                if not link.startswith(('https://', 'http://')) or not urlsplit(link).hostname:
+                    continue
                 news_items.append({
+                    'published': published_date,
                     'title': entry.get('title', 'No Title'),
-                    'link': entry.get('link', ''),
+                    'link': link,
                     'summary': entry.get('summary', '')[:500] # truncate summary
                 })
         except Exception as e:
@@ -388,7 +386,7 @@ def generate_blog_post(news_items):
     # Format news for the prompt
     news_text = ""
     for item in news_items:
-        news_text += f"- Title: {item['title']}\n  Link: {item['link']}\n  Summary: {item['summary']}\n\n"
+        news_text += f"- Title: {item['title']}\n  Published: {item.get('published') or 'unknown'}\n  Link: {item['link']}\n  Summary: {item['summary']}\n\n"
 
     prompt = PROMPT_TEMPLATE.format(news_data=news_text)
 
@@ -1142,7 +1140,7 @@ def _inject_article_count_badge(content, count):
     """본문 상단에 'N개의 기사가 실렸습니다' 문구를 넣습니다. 인사말 바로 다음 줄에 삽입."""
     if count <= 0:
         return content
-    badge = f"\n\n이번 digest에는 **{count}개의 기사**가 실렸습니다.\n\n"
+    badge = f"\n\n이번 소식에는 **{count}개의 기사**가 실렸습니다.\n\n"
     lines = content.split("\n", 1)
     if len(lines) == 1:
         return content + badge
@@ -1152,8 +1150,45 @@ def _inject_article_count_badge(content, count):
     return first_line + badge + ("\n" if rest_after else "") + rest_after
 
 
+def article_key(url):
+    parts = urlsplit(url.strip())
+    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+             if not k.lower().startswith('utm_')]
+    return urlunsplit((parts.scheme, parts.netloc.lower(), parts.path.rstrip('/'), urlencode(query), ''))
+
+
+def validate_digest(content, candidates):
+    """기사별 출처를 RSS 원본과 대조하고 실제 인용한 기사만 반환한다."""
+    sources = {article_key(item['link']): item for item in candidates}
+    content = content.replace('**Summary:**', '**요약**').replace('**Why it matters:**', '**왜 중요한가**')
+    sections = re.split(r'(?m)(?=^#{2,3}\s+\d+\.\s+)', content.strip())
+    if len(sections) < 2:
+        raise ValueError("기사 제목을 찾을 수 없습니다.")
+    used = {}
+    for index in range(1, len(sections)):
+        section = sections[index]
+        if not re.match(rf'^## +{index}\. +\S', section):
+            raise ValueError(f"기사 번호 또는 제목을 확인하세요: {index}")
+        links = re.findall(r'\]\((https?://[^\s]+)\)', section)
+        if len(links) != 1:
+            raise ValueError(f"{index}번 기사의 원문 링크를 확인하세요.")
+        key = article_key(links[0])
+        if key not in sources or key in used:
+            raise ValueError(f"{index}번 기사의 출처가 중복되거나 RSS 목록에 없습니다.")
+        item = sources[key]
+        used[key] = item
+        host = urlsplit(item['link']).hostname
+        date = f" · {item['published']} (UTC)" if item.get('published') else ""
+        source = f"**출처** [{host}](<{item['link']}>){date}"
+        sections[index], count = re.subn(
+            r'(?im)^[ *]*(?:출처|source)[:： *]*\[[^\n]*?\]\(https?://\S+\)[ \t]*$',
+            lambda _: source, section)
+        if count != 1:
+            raise ValueError(f"{index}번 기사의 출처 형식을 확인하세요.")
+    return ''.join(sections), list(used.values())
+
+
 def save_post(content):
-    content = _sanitize_foreign_scripts(content)
 
     kst = datetime.timezone(datetime.timedelta(hours=9))
     # Subtract 5 minutes to ensure the post is in the past relative to build server time
@@ -1187,7 +1222,6 @@ def save_post(content):
 
     # TAGS 줄 제거 후 본문에 기사 개수 배지 삽입
     content_clean = _strip_tags_line_from_content(content)
-    tags = _extract_tags_from_content(content)
     content_with_badge = _inject_article_count_badge(content_clean, article_count)
 
     # 본문에서 실제 등장 단어·구 기준으로 태그 약 TAGS_TARGET_COUNT개 생성
@@ -1220,42 +1254,29 @@ def main():
         
         # Deduplication using History File
         history_items = load_history()
-        posted_urls = set()
-        if isinstance(history_items, list):
-            posted_urls = {item.get('link') for item in history_items if item.get('link')}
-
-        print(f"Found {len(posted_urls)} previously posted URLs in history.")
-        
+        if not isinstance(history_items, list):
+            history_items = []
+        seen = {article_key(item['link']) for item in history_items if item.get('link')}
         new_news = []
         for item in news:
-            if item['link'] not in posted_urls:
+            key = article_key(item['link'])
+            if key not in seen:
+                seen.add(key)
                 new_news.append(item)
-            else:
-                # print(f"Skipping duplicate: {item['title'][:30]}...")
-                pass # Silent skip to reduce log noise
-                
+
         if not new_news:
             print("No new news items found (all duplicates).")
             return
 
         print(f"Proceeding with {len(new_news)} new items.")
-        content = generate_blog_post(new_news)
+        content, cited = validate_digest(generate_blog_post(new_news), new_news)
         save_post(content)
 
-        # Update History
-        # We assume the LLM used most of the items, but to be safe we mark all 'new_news' as seen 
-        # because we don't want to re-process them immediately even if LLM skipped one.
-        # Ideally, we would parse the output to see what was used, but that's complex.
-        # Marking all candidates provided to LLM as "processed" is safer to avoid endless loops.
-        
         # Use KST for recording date
         kst = datetime.timezone(datetime.timedelta(hours=9))
         today_str = datetime.datetime.now(kst).strftime('%Y-%m-%d')
         
-        if not isinstance(history_items, list):
-            history_items = []
-            
-        for item in new_news:
+        for item in cited:
             history_items.append({
                 'title': item['title'],
                 'link': item['link'],

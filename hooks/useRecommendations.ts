@@ -240,6 +240,7 @@ export function useRecommendations(
 
     for (const node of data.nodes) {
       if (seedSet.has(node.id)) continue;
+      if (node.group === "news" && currentGroup !== "news") continue;
       const d = distances.get(node.id);
       if (d === undefined || d < 1 || d > 3) continue;
 

@@ -4,6 +4,8 @@
 
 Jekyll::Hooks.register :posts, :post_init do |post|
 
+  next if post.site.config["catalog_only"]
+
   commit_num = `git rev-list --count HEAD "#{ post.path }"`
 
   if commit_num.to_i > 1

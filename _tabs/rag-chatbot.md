@@ -5,15 +5,8 @@ order: 98
 permalink: /blog/rag-chatbot/
 ---
 
-<p class="lead">
-  RAG 챗봇과 지식 그래프 추천 위젯은 이 사이트 전역(기본 레이아웃)에 로드됩니다. 우측 패널에서 <strong>추천 글</strong> 카드가 보이면 Step 6 사이드바 통합이 동작 중입니다.
-</p>
+블로그 글을 문단 단위로 나눠 질문과 가까운 내용을 찾습니다. 기본 검색 범위는 직접 작성한 글과 서평, 포트폴리오입니다. 기술 뉴스까지 포함해 검색할 수 있습니다.
 
-<ul>
-  <li>
-    <a href="{{ '/posts/welcome/' | relative_url }}">샘플 포스트 (welcome)</a> — 본문 하단 바 차트 + 사이드 카드 목록
-  </li>
-  <li>
-    로컬 UI만 빠르게 보려면 저장소 루트에서 <code>npm run dev</code> (Vite) 후 브라우저에서 미리보기 페이지를 여세요.
-  </li>
-</ul>
+{% unless site.rag_chat.enabled %}
+현재 대화 기능은 꺼져 있습니다. [지식 그래프](/knowledge-graph/)에서 관련 글을 찾거나 [대시보드](/dashboard/)에서 색인 현황을 확인할 수 있습니다.
+{% endunless %}

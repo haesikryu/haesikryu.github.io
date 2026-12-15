@@ -1,5 +1,5 @@
 /**
- * 사이드바용 추천: 세로 카드, 3초 주기 갱신 애니메이션, 접기/펼침
+ * 사이드바용 추천: 세로 카드, 접기/펼침
  */
 
 import { ChevronDown, ChevronUp } from "lucide-react";
@@ -9,7 +9,6 @@ import { useRecommendations, type Recommendation } from "../hooks/useRecommendat
 import { graphPathFromPageUrl } from "../utils/jekyllPageUrl";
 
 const COLLAPSE_KEY = "sidebar-recommendations-collapsed";
-const REFRESH_MS = 3000;
 
 export type SidebarRecommendationsProps = {
   baseUrl: string;
@@ -37,7 +36,7 @@ export function SidebarRecommendations(props: SidebarRecommendationsProps) {
   );
 
   const { markAsRead } = useRecommendationContext();
-  const { recommendations, isLoading, error, mutate } = useRecommendations({
+  const { recommendations, isLoading, error } = useRecommendations({
     currentPostId: graphPath || undefined,
     baseUrl,
   });
@@ -47,8 +46,6 @@ export function SidebarRecommendations(props: SidebarRecommendationsProps) {
     return window.localStorage.getItem(COLLAPSE_KEY) === "1";
   });
 
-  const [refreshGen, setRefreshGen] = useState(0);
-
   const setCollapsedPersist = useCallback((next: boolean) => {
     setCollapsed(next);
     if (typeof window !== "undefined") {
@@ -57,16 +54,8 @@ export function SidebarRecommendations(props: SidebarRecommendationsProps) {
   }, []);
 
   useEffect(() => {
-    if (graphPath.startsWith("/posts/")) markAsRead(graphPath);
+    if (/^\/(posts|news|portfolio)\/.+/.test(graphPath)) markAsRead(graphPath);
   }, [graphPath, markAsRead]);
-
-  useEffect(() => {
-    const id = window.setInterval(() => {
-      void mutate(undefined, { revalidate: true });
-      setRefreshGen((g) => g + 1);
-    }, REFRESH_MS);
-    return () => window.clearInterval(id);
-  }, [mutate]);
 
   const cards = useMemo(() => {
     return recommendations.map((r) => ({
@@ -82,6 +71,8 @@ export function SidebarRecommendations(props: SidebarRecommendationsProps) {
       </div>
     );
   }
+
+  if (!isLoading && cards.length === 0) return null;
 
   return (
     <section
@@ -128,15 +119,8 @@ export function SidebarRecommendations(props: SidebarRecommendationsProps) {
               />
             ))}
           </ul>
-        ) : cards.length === 0 ? (
-          <p className="text-xs text-zinc-500 dark:text-zinc-400">
-            표시할 추천이 없습니다. 글을 더 읽으면 맞춤 추천이 생깁니다.
-          </p>
         ) : (
-          <ul
-            key={refreshGen}
-            className="sidebar-rec-refresh flex flex-col gap-2"
-          >
+          <ul className="sidebar-rec-refresh flex flex-col gap-2">
             {cards.map((item) => (
               <li key={item.node.id} className="min-w-0">
                 <a

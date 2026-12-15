@@ -210,6 +210,7 @@ export default function RagChatbot({ baseUrl = "", proxyUrl = "" }: Props) {
   const [apiKeyInput, setApiKeyInput] = useState("");
   const [modelInput, setModelInput] = useState(DEFAULT_CHAT_MODEL);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [includeNews, setIncludeNews] = useState(false);
   const [input, setInput] = useState("");
   const [store, setStore] = useState<VectorStoreFile | null>(null);
   const [storeError, setStoreError] = useState<string | null>(null);
@@ -319,7 +320,7 @@ export default function RagChatbot({ baseUrl = "", proxyUrl = "" }: Props) {
       const qEmb = await embedQuery(trimmed);
       setEmbeddingLoading(false);
 
-      const top = retrieveTopK(qEmb, store, 2);
+      const top = retrieveTopK(qEmb, store, 2, includeNews);
       const context = buildContextBlock(top);
       const model = settings.chatModel?.trim() || DEFAULT_CHAT_MODEL;
 
@@ -380,7 +381,7 @@ export default function RagChatbot({ baseUrl = "", proxyUrl = "" }: Props) {
       setChatLoading(false);
       setEmbeddingLoading(false);
     }
-  }, [input, chatLoading, store, useProxy, proxyUrl]);
+  }, [input, chatLoading, store, useProxy, proxyUrl, includeNews]);
 
   const hasKey = useProxy || Boolean(readGeminiKey());
 
@@ -487,6 +488,15 @@ export default function RagChatbot({ baseUrl = "", proxyUrl = "" }: Props) {
           </div>
 
           <div className="border-t border-slate-200 px-4 py-3 dark:border-slate-700">
+            <label className="mb-2 flex items-center gap-2 text-sm">
+              <input
+                type="checkbox"
+                checked={includeNews}
+                disabled={chatLoading}
+                onChange={(event) => setIncludeNews(event.target.checked)}
+              />
+              자동 요약 뉴스도 검색
+            </label>
             <div className="flex gap-2">
               <input
                 type="text"

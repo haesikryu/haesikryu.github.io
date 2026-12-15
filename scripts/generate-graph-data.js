@@ -13,46 +13,16 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
+import { publishedPosts } from "./posts.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const REPO_ROOT = path.resolve(__dirname, "..");
-const POSTS_DIR = path.join(REPO_ROOT, "_posts");
 const OUT_DIR = path.join(REPO_ROOT, "assets", "data");
 const OUT_FILE = path.join(OUT_DIR, "graph-data.json");
 
 /** 마크다운 링크 추출: [text](url) 또는 [[slug]] */
 const LINK_REGEX = /\[([^\]]*)\]\(([^)]+)\)|\[\[([^\]]+)\]\]/g;
-
-/**
- * 디렉터리에서 재귀적으로 .md 파일 목록
- */
-function collectMarkdownFiles(dir) {
-  if (!fs.existsSync(dir)) return [];
-  const out = [];
-  const entries = fs.readdirSync(dir, { withFileTypes: true });
-  for (const ent of entries) {
-    const full = path.join(dir, ent.name);
-    if (ent.isDirectory()) {
-      out.push(...collectMarkdownFiles(full));
-    } else if (ent.isFile() && ent.name.endsWith(".md")) {
-      out.push(full);
-    }
-  }
-  return out;
-}
-
-/**
- * Jekyll permalink /posts/:title/ 용 슬러그
- */
-function toSlug(relativePath, data) {
-  if (typeof data.permalink === "string" && data.permalink.startsWith("/")) {
-    const m = data.permalink.match(/\/posts\/([^/]+)/);
-    return m ? m[1] : path.basename(relativePath, ".md").replace(/^\d{4}-\d{2}-\d{2}-/, "");
-  }
-  const base = path.basename(relativePath, ".md");
-  return base.replace(/^\d{4}-\d{2}-\d{2}-/, "");
-}
 
 /**
  * 슬러그 → /posts/slug/ 경로
@@ -78,8 +48,8 @@ function extractLinks(content) {
     if (m[2]) {
       // [text](url)
       const url = m[2].trim().split("#")[0];
-      if (url.startsWith("/posts/") || url.startsWith("posts/")) {
-        links.add(slugToPath(url));
+      if (url.startsWith("/")) {
+        links.add(url);
       } else if (!url.startsWith("http") && !url.startsWith("mailto:")) {
         links.add(slugToPath(url));
       }
@@ -94,70 +64,54 @@ function extractLinks(content) {
 function main() {
   console.log("[generate-graph-data] Starting…");
 
-  const mdFiles = collectMarkdownFiles(POSTS_DIR);
-  if (mdFiles.length === 0) {
-    console.error("[generate-graph-data] No markdown files under _posts/. Abort.");
-    process.exit(1);
-  }
-
-  /** slug -> { id, name, group, tags } */
-  const nodeMap = new Map();
-  /** Set<"source|target"> */
+  const posts = publishedPosts();
+  const validUrls = new Set(posts.map((post) => post.url));
+  const nodes = [];
   const linkSet = new Set();
+  const authorsByTag = new Map();
 
-  for (const absPath of mdFiles) {
-    const relPath = path.relative(POSTS_DIR, absPath).replace(/\\/g, "/");
-    let raw;
-    try {
-      raw = fs.readFileSync(absPath, "utf8");
-    } catch (e) {
-      console.warn("[generate-graph-data] Skip:", relPath, e.message);
-      continue;
-    }
-
-    let parsed;
-    try {
-      parsed = matter(raw);
-    } catch (e) {
-      console.warn("[generate-graph-data] Skip front matter:", relPath);
-      continue;
-    }
-
-    const fm = parsed.data || {};
-    const slug = toSlug(relPath, fm);
-    const id = slugToPath(slug);
-    const title = typeof fm.title === "string" ? fm.title : slug;
-    const tags = Array.isArray(fm.tags) ? fm.tags.map(String) : [];
-    const group = tags[0] || "default";
-
-    nodeMap.set(id, { id, name: title, group, tags, val: 1 + Math.min(tags.length, 3) });
-
-    const links = extractLinks(parsed.content || "");
-    for (const target of links) {
-      if (target && target !== id && nodeMap.has(target)) {
-        const key = [id, target].sort().join("|");
-        linkSet.add(key);
-      }
+  function connect(source, target) {
+    if (source !== target && validUrls.has(target)) {
+      linkSet.add([source, target].sort().join("|"));
     }
   }
 
-  // 공통 태그 1개 이상으로 연결
-  const slugList = [...nodeMap.keys()];
-  for (let i = 0; i < slugList.length; i++) {
-    for (let j = i + 1; j < slugList.length; j++) {
-      const a = nodeMap.get(slugList[i]);
-      const b = nodeMap.get(slugList[j]);
-      if (!a?.tags?.length || !b?.tags?.length) continue;
-      const aSet = new Set(a.tags);
-      const common = b.tags.filter((t) => aSet.has(t));
-      if (common.length >= 1) {
-        const key = [slugList[i], slugList[j]].sort().join("|");
-        linkSet.add(key);
-      }
+  // 뉴스끼리 ai 같은 공통 태그로 연결하면 수십만 개의 간선이 생긴다.
+  // 직접 작성한 글은 모든 태그로 연결하고 뉴스는 구체적인 주제별로 연결한다.
+  for (const post of posts) {
+    const tags = post.tags.map((tag) => String(tag).toLowerCase());
+    const news = post.path.startsWith("_posts/news/");
+    nodes.push({
+      id: post.url,
+      name: post.title,
+      group: news ? "news" : tags[0] || "default",
+      val: news ? 1 : 1 + Math.min(tags.length, 3),
+    });
+    const { content } = matter.read(path.join(REPO_ROOT, post.path));
+    for (const target of extractLinks(content)) connect(post.url, target);
+    if (news) continue;
+    for (const tag of tags) {
+      const related = authorsByTag.get(tag) || [];
+      for (const other of related) connect(post.url, other);
+      related.push(post.url);
+      authorsByTag.set(tag, related);
     }
   }
 
-  const nodes = [...nodeMap.values()].map(({ tags, ...rest }) => rest);
+  const generic = new Set(["ai", "daily-news", "news", "automation"]);
+  for (const post of posts) {
+    if (!post.path.startsWith("_posts/news/")) continue;
+    const matches = new Map();
+    for (const tag of post.tags) {
+      const key = String(tag).toLowerCase();
+      if (generic.has(key)) continue;
+      for (const url of authorsByTag.get(key) || []) {
+        matches.set(url, (matches.get(url) || 0) + 1);
+      }
+    }
+    const ranked = [...matches].sort((a, b) => b[1] - a[1]);
+    for (const [url] of ranked.slice(0, 2)) connect(post.url, url);
+  }
   const links = [...linkSet].map((k) => {
     const [source, target] = k.split("|");
     return { source, target };
