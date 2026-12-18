@@ -15,9 +15,9 @@ future: false
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Haesik Ryu
+title: 아키텍트 유해식의 노트
 tagline: SW & AI Architect · 유해식
-description: "엔터프라이즈 AI와 소프트웨어 아키텍처를 설계하며 배운 점을 기록합니다."
+description: "AI와 소프트웨어 아키텍처, 함께 일하는 방법, 그리고 성장하는 과정에서 배운 것들을 기록합니다."
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -178,9 +178,10 @@ kramdown:
 # 사이드바 메뉴에 표시할 탭 순서 (tab_order에 없는 항목은 숨김)
 tab_order:
   - blog
+  - growth
+  - library
   - series
   - news
-  - library
   - portfolio
   - about
   - lab

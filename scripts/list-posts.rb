@@ -9,11 +9,10 @@ site.read
 posts = site.posts.docs.map do |post|
   series = site.data["series"][post.data["series_key"]]
   topic = post.data["topic"]
-  topic ||= "insights" if post.relative_path.start_with?("_posts/book-review/")
   topic ||= "portfolio" if post.relative_path.start_with?("_posts/portfolio/")
   {
     path: post.relative_path, url: post.url, title: post.data.fetch("title"),
-    topic: topic, topicTitle: site.data.dig("topics", topic, "title"),
+    section: post.data["section"], topic: topic, topicTitle: site.data.dig("topics", topic, "title"),
     series: series && { title: series["title"], order: series["items"].index { |item| item["url"] == post.url } },
     date: post.date.iso8601, tags: post.data["tags"] || []
   }.compact

@@ -1,0 +1,35 @@
+{% assign limit = 4 %}
+{% assign recent = '' | split: '' %}
+<section id="recent-articles" aria-labelledby="recent-heading">
+  <div class="section-heading">
+    <h2 id="recent-heading">최근 글</h2>
+    <a class="all-articles" href="{{ '/articles/' | relative_url }}">전체 {{ include.posts.size }}편 →</a>
+  </div>
+  <div class="article-filters" role="group" aria-label="최근 글 분류" hidden>
+    <button type="button" aria-pressed="true" data-section="" data-url="{{ '/articles/' | relative_url }}" data-count="{{ include.posts.size }}">전체</button>
+    {% for pair in site.data.sections %}
+      {% assign entries = include.posts | where: 'section', pair[0] %}
+      {% assign latest = entries | slice: 0, limit %}
+      {% assign recent = recent | concat: latest %}
+      <button type="button" aria-pressed="false" data-section="{{ pair[0] }}" data-url="{{ '/' | append: pair[0] | append: '/' | relative_url }}" data-count="{{ entries.size }}">{{ pair[1].filter | default: pair[1].title }}</button>
+    {% endfor %}
+  </div>
+  {% assign recent = recent | sort: 'date' | reverse %}
+  <div class="recent-list" aria-live="polite" data-limit="{{ limit }}">
+    {% for item in recent %}
+      <article class="notebook-entry" data-section="{{ item.section }}"{% if forloop.index > limit %} hidden{% endif %}>
+        <a href="{{ item.url | relative_url }}">
+          <div>
+            <small><span>{{ site.data.topics[item.topic].title | default: '기술 글' }}</span> · <time datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%Y.%m.%d' }}</time></small>
+            <h3>{{ item.title | escape }}{% include new-post.html url=item.url %}</h3>
+            {% if item.description %}<p>{{ item.description | escape }}</p>{% endif %}
+          </div>
+          {% if item.image.path %}
+            <img src="{{ item.image.path | relative_url }}" alt="{{ item.image.alt | default: '' | escape }}">
+          {% endif %}
+        </a>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+<script src="{{ '/assets/js/recent-articles.js' | relative_url }}" defer></script>

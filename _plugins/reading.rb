@@ -26,19 +26,48 @@ Jekyll::Hooks.register :site, :post_read do |site|
 
   articles = {}
   site.posts.docs.each do |post|
-    next unless post.relative_path.start_with?("_posts/blog/")
+    next unless post.relative_path.start_with?("_posts/blog/", "_posts/book-review/")
 
     articles[post.url.split("/").last] = post
     post.data["article"] = true
+    post.data["topic"] ||= "reviews" if post.relative_path.start_with?("_posts/book-review/")
   end
 
   site.data.fetch("topics").each do |key, topic|
-    topic["posts"].each do |slug, summary|
+    topic.fetch("posts", {}).each do |slug, summary|
       post = articles[slug]
       next unless post
 
       post.data["topic"] ||= key
       post.data["description"] ||= summary
+    end
+  end
+
+  # 주제별 목록, 카테고리 아카이브, 검색과 통계에서 같은 분류를 사용한다.
+  legacy = Hash.new { |hash, label| hash[label] = [] }
+  articles.each_value do |post|
+    topic = site.data["topics"][post.data["topic"]]
+    if post.data["topic"] && !topic
+      raise Jekyll::Errors::FatalException, "등록되지 않은 주제: #{post.data['topic']} (#{post.relative_path})"
+    end
+    section = post.data["section"] = topic ? topic.fetch("section") : "blog"
+    next unless topic
+
+    post.data["categories"].each { |label| legacy[label] << post }
+    post.data["categories"] = [site.data.fetch("sections").fetch(section).fetch("title"), topic.fetch("title")]
+  end
+
+  # 이전 카테고리 주소를 즐겨찾기한 독자에게 기존 목록을 계속 제공한다.
+  unless legacy.empty? || site.config["catalog_only"]
+    legacy.each do |label, posts|
+      next if site.categories.key?(label)
+
+      path = "categories/#{Jekyll::Utils.slugify(label)}"
+      archive = Jekyll::PageWithoutAFile.new(site, site.source, path, "index.html")
+      archive.data.merge!("layout" => "page", "title" => label, "sitemap" => false,
+                          "entries" => posts.sort_by(&:date).reverse)
+      archive.content = '<a href="{{ \'/articles/\' | relative_url }}">전체 글 보기</a>{% include article-list.html posts=page.entries %}'
+      site.pages << archive
     end
   end
 

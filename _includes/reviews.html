@@ -1,0 +1,3 @@
+{% assign reviews = site.posts | where: 'section', 'library' %}
+<h2 id="reviews">서평 <small>{{ reviews.size }}편</small></h2>
+{% include article-list.html posts=reviews %}

@@ -20,10 +20,11 @@ const GRAPH_FILE = path.join(REPO_ROOT, "assets", "data", "graph-data.json");
 const VECTOR_FILE = path.join(REPO_ROOT, "assets", "data", "vector_store.json");
 
 const SECTION_LABELS = {
-  blog: "Blog",
-  news: "News",
-  "book-review": "Book Review",
-  portfolio: "Portfolio",
+  blog: "기술 글",
+  growth: "일과 성장",
+  library: "서평",
+  news: "기술 뉴스",
+  portfolio: "프로젝트",
   other: "기타",
 };
 
@@ -67,7 +68,7 @@ function main() {
   const posts = [];
 
   for (const post of publishedPosts()) {
-    const section = sectionFromPath(post.path.slice("_posts/".length));
+    const section = post.section || sectionFromPath(post.path.slice("_posts/".length));
     sections[section] += 1;
     const month = post.date.slice(0, 7);
     monthly[month] = (monthly[month] || 0) + 1;

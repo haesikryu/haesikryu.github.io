@@ -10,8 +10,8 @@ layout: default
   {% assign news = site.posts | where: 'automated_news', true | slice: 0, 3 %}
   <div class="notebook">
     <header class="notebook-intro">
-      <h1>{{ page.title }}</h1>
-      <p>{{ page.subtitle }}</p>
+      <h1>{{ site.title }}</h1>
+      <p>{{ site.description }}</p>
       <nav class="topic-links" aria-label="작성자">
         <a href="{{ '/about/' | relative_url }}">소개</a>
         <a href="https://github.com/{{ site.github.username }}">GitHub</a>
@@ -22,33 +22,17 @@ layout: default
         <a href="{{ '/portfolio/' | relative_url }}">프로젝트</a>
       </nav>
     </header>
-    <section>
-      <div class="section-heading"><h2>최근 기술 글</h2><a href="{{ '/blog/' | relative_url }}">전체 {{ articles.size }}편 →</a></div>
-      {% for item in articles limit: 4 %}
-        <article class="notebook-entry">
-          <a href="{{ item.url | relative_url }}">
-            <div>
-              <small>{{ site.data.topics[item.topic].title | default: '기술 글' }} · {{ item.date | date: '%Y.%m.%d' }}</small>
-              <h3>{{ item.title | escape }}{% include new-post.html url=item.url %}</h3>
-              {% if item.description %}<p>{{ item.description | escape }}</p>{% endif %}
-            </div>
-            {% if item.image.path %}
-              <img src="{{ item.image.path | relative_url }}" alt="{{ item.image.alt | default: '' | escape }}">
-            {% endif %}
-          </a>
-        </article>
-      {% endfor %}
-    </section>
-    <section>
-      <div class="section-heading"><h2>만들고 있는 프로젝트</h2><a href="{{ '/portfolio/' | relative_url }}">프로젝트 소개 →</a></div>
-      {% include projects.html compact=true %}
-    </section>
+    {% include recent-articles.html posts=articles %}
     <section>
       <div class="section-heading"><h2>연재</h2><a href="{{ '/series/' | relative_url }}">목차 보기 →</a></div>
       {% for pair in site.data.series %}
         {% assign newest = pair[1].items | sort: 'date' | last %}
         <p><a href="{{ '/series/' | relative_url }}#{{ pair[0] }}">{{ pair[1].title }}{% if newest %}{% include new-post.html url=newest.url %}{% endif %}</a> · {{ pair[1].items.size }}편</p>
       {% endfor %}
+    </section>
+    <section>
+      <div class="section-heading"><h2>만들고 있는 프로젝트</h2><a href="{{ '/portfolio/' | relative_url }}">프로젝트 소개 →</a></div>
+      {% include projects.html compact=true %}
     </section>
     <section>
       <div class="section-heading"><h2>기술 뉴스</h2><a href="{{ '/news/' | relative_url }}">지난 뉴스 →</a></div>

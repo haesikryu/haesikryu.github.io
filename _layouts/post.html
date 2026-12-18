@@ -8,7 +8,7 @@ layout: default
     {% if page.automated_news %}
       <a href="{{ '/news/' | relative_url }}">기술 뉴스</a> · AI가 수집한 기사를 자동으로 요약했습니다.
     {% elsif page.topic %}
-      <a href="{{ '/blog/' | relative_url }}#{{ page.topic }}">{{ site.data.topics[page.topic].title }}</a> ·
+      <a href="{{ '/' | append: page.section | append: '/' | relative_url }}#{{ page.topic }}">{{ site.data.topics[page.topic].title }}</a> ·
     {% endif %}
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
     {% assign opening = content | strip | slice: 0, 3 %}

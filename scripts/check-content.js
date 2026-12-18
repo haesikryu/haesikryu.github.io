@@ -26,7 +26,22 @@ const dashboard = readData("dashboard-data.json");
 assert.equal(dashboard.summary.totalPosts, posts.length);
 for (const item of dashboard.recentPosts) assert(nodes.has(item.url), item.url);
 
-const blog = readPage("/blog/");
+function listing(url) {
+  return readPage(url).match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+}
+const articles = listing("/articles/");
+const home = listing("/");
+const search = JSON.parse(fs.readFileSync(path.join(site, "assets/js/data/search.json"), "utf8"));
+const categories = new Map(search.map(item => [item.url, item.categories]));
+const sections = new Map(["blog", "growth", "library"].map(key => [key, listing(`/${key}/`)]));
+const groups = new Map(graph.nodes.map(node => [node.id, node.group]));
+const published = posts.filter(post => post.section);
+assert(home.includes(`data-url="/articles/" data-count="${published.length}"`), "홈 전체 글 수");
+for (const key of sections.keys()) {
+  const count = published.filter(post => post.section === key).length;
+  assert(home.includes(`data-url="/${key}/" data-count="${count}"`), key);
+  assert.equal(dashboard.summary.sections.find(section => section.key === key)?.count, count, key);
+}
 const news = readPage("/news/");
 const series = readPage("/series/");
 const legacy = new Map();
@@ -34,8 +49,16 @@ for (const post of posts) {
   const html = readPage(post.url);
   assert(nodes.has(post.url), post.path);
   const link = `href="${post.url}"`;
-  if (post.path.startsWith("_posts/blog/")) {
-    assert(blog.includes(link), `기술 글 목록에서 누락: ${post.path}`);
+  if (/^_posts\/(blog|book-review)\//.test(post.path)) {
+    assert(sections.has(post.section) && post.topic, `분류 누락: ${post.path}`);
+    assert(articles.includes(link), `전체 글에서 누락: ${post.path}`);
+    for (const [key, page] of sections) {
+      assert.equal(page.includes(link), key === post.section, `${key} 목록 확인: ${post.path}`);
+    }
+    assert(categories.get(post.url)?.split(", ").includes(post.topicTitle), `검색 분류: ${post.path}`);
+    assert(html.includes(`href="/${post.section}/#${post.topic}"`), post.path);
+    assert(sections.get(post.section).includes(`id="${post.topic}"`), post.topic);
+    assert.equal(groups.get(post.url), post.topic, post.path);
     if (html.includes('class="series-nav"')) assert(series.includes(link), post.path);
   }
   if (post.path.startsWith("_posts/news/")) {

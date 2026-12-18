@@ -3,7 +3,7 @@ layout: post
 title: "Source Code: My Beginnings"
 date: 2025-06-22
 categories: [Book Review]
-tags: [Book, BillGates, Memoir, Coding, Startup, Leadership]
+tags: [인물·회고록, Book, BillGates, Memoir, Coding, Startup, Leadership]
 ---
 
 # 📚 Source Code: My Beginnings - 책 리뷰

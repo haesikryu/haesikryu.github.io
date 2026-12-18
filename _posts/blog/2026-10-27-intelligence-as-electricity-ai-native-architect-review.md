@@ -5,6 +5,7 @@ date: 2026-10-27 12:50:00 +0900
 categories: [AI, Architecture]
 tags:
   [
+    기술과-과학,
     ai-native,
     ax,
     ai-architecture,

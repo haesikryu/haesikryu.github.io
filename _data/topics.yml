@@ -1,4 +1,5 @@
 ai-architecture:
+  section: blog
   title: AI 아키텍처
   posts:
     mcp_tech_standards_blog: MCP를 통해 모델과 외부 도구가 정보를 주고받는 방식을 정리합니다.
@@ -15,6 +16,7 @@ ai-architecture:
     skt-ai-governance-report-ai-architect-review: null
     reinvent-2026-agent-evaluation: null
 ai-engineering:
+  section: blog
   title: AI 개발 방법론과 도구
   posts:
     ai_dev_tool_comparison_blog: Claude Code, GitHub Copilot, Cursor를 개발 환경과 작업 방식에 따라 비교합니다.
@@ -41,7 +43,9 @@ ai-engineering:
     ai-engineering-four-layers-prompt-context-harness-loop: 프롬프트, 컨텍스트, 하네스, 반복 루프가 하나의 AI 시스템에서 맡는 역할을 설명합니다.
     ai-native-developer: AI가 작성한 코드의 방향을 결정하고 결과에 책임지는 개발자의 역할을 살펴봅니다.
     rea-codex-mcp-setup-macos: null
+    arxiv-2603-ai-metacognitive-decoupling: AI의 도움을 받을 때 실제 수행 능력과 자기 평가 사이에 어떤 차이가 생기는지 논문을 읽어봅니다.
 software:
+  section: blog
   title: 소프트웨어 아키텍처
   posts:
     ddd_qcon_blog: QCon London에서 소개된 대규모 조직의 DDD 적용 사례를 정리합니다.
@@ -61,7 +65,9 @@ software:
     ddd-coding-standard: DDD의 도메인 모델과 헥사고날 아키텍처를 바탕으로 백엔드 코드 구조를 정리합니다.
     kafka-vs-rabbitmq: Kafka와 RabbitMQ의 메시지 전달 방식과 시스템별 선택 기준을 살펴봅니다.
     its-always-process-stuid: IT 프로젝트에서 시스템 설계에 앞서 업무 흐름을 살펴야 하는 이유를 이야기합니다.
+    agentic-software-end-of-software-engineering: Agentic Software 논문을 통해 소프트웨어 공학에서 추상화의 경계가 어떻게 옮겨가는지 살펴봅니다.
 field:
+  section: blog
   title: 현장과 실험 기록
   posts:
     welcome: 블로그를 열며 기록하고 싶은 개발 경험과 관심사를 소개합니다.
@@ -73,14 +79,29 @@ field:
     optimize-github-pages-seo: GitHub Pages에 발행한 글을 검색엔진이 찾고 이해하기 쉽게 만드는 설정을 살펴봅니다.
     rea-macos-calculator-reverse-engineering-react-rebuild: null
     aws-reinvent-2026-ai-architect-trip: null
-insights:
-  title: 책과 논문, 커리어
+leadership:
+  section: growth
+  title: 조직과 리더십
   posts:
     elon-musk-five-step-improvement-process: 요구사항을 다시 묻는 단계부터 자동화까지 다섯 단계의 개선 순서를 살펴봅니다.
     why-donot-developer-study: 소프트웨어 장인정신과 개발자가 꾸준히 학습할 수 있는 환경에 대해 생각해 봅니다.
+career:
+  section: growth
+  title: 커리어와 자기계발
+  posts:
     ai-gen-developer-to-architect: AI와 함께 개발하는 시대에 아키텍트로 성장하려면 어떤 역량이 필요한지 살펴봅니다.
     critical-thinking-in-ai-gen: AI가 제시한 답을 소프트웨어 엔지니어가 어떻게 검토하고 판단할지 정리합니다.
-    arxiv-2603-ai-metacognitive-decoupling: AI의 도움을 받을 때 실제 수행 능력과 자기 평가 사이에 어떤 차이가 생기는지 논문을 읽어봅니다.
+essay:
+  section: growth
+  title: 생각과 경험
+  posts:
     james-gunn-commencement-advice: 제임스 건의 졸업 축사를 읽고 일을 끝까지 해내는 습관에 대해 생각해 봅니다.
-    agentic-software-end-of-software-engineering: Agentic Software 논문을 통해 소프트웨어 공학에서 추상화의 경계가 어떻게 옮겨가는지 살펴봅니다.
+reviews:
+  section: library
+  title: 서평
+  posts:
+    clean-code-review: 이름 짓기와 함수 나누기부터 테스트까지, 동료가 읽기 쉬운 코드를 만드는 원칙을 정리합니다.
+    ddd-microservices-book-review: 도메인을 나누고 마이크로서비스로 구현하는 과정을 책의 사례와 함께 살펴봅니다.
+    source-code-my-beginings-review: 빌 게이츠가 처음 컴퓨터를 만나고 마이크로소프트를 창업하기까지의 이야기를 읽습니다.
+    design-your-perspective: 익숙한 문제를 다른 각도에서 바라보면 일하는 방식이 어떻게 달라질지 생각해 봅니다.
     intelligence-as-electricity-ai-native-architect-review: null

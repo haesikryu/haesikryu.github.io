@@ -1,0 +1,27 @@
+{% assign articles = site.posts | where: 'section', include.section %}
+<nav class="topic-links" aria-label="글 주제">
+{% for pair in site.data.topics %}
+  {% if pair[1].section == include.section %}
+    <a href="#{{ pair[0] }}">{{ pair[1].title }}</a>
+  {% endif %}
+{% endfor %}
+</nav>
+
+{% for pair in site.data.topics %}
+  {% unless pair[1].section == include.section %}{% continue %}{% endunless %}
+  {% assign entries = articles | where: 'topic', pair[0] %}
+  <h2 id="{{ pair[0] }}">{{ pair[1].title }} <small>{{ entries.size }}편</small></h2>
+  {% include article-list.html posts=entries %}
+{% endfor %}
+{% assign other = articles | where_exp: 'entry', 'entry.topic == nil' %}
+{% if other.size > 0 %}
+  <h2>그 밖의 글</h2>
+  {% include article-list.html posts=other %}
+{% endif %}
+
+<nav class="topic-links" aria-label="다른 글 찾기">
+  <a href="{{ '/articles/' | relative_url }}">전체 글</a>
+  <a href="{{ '/archives/' | relative_url }}">연도별 목록</a>
+  <a href="{{ '/tags/' | relative_url }}">태그</a>
+  <a href="{{ '/categories/' | relative_url }}">카테고리</a>
+</nav>

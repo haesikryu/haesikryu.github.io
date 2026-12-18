@@ -3,7 +3,7 @@ layout: post
 title: "‘더 가파른 던닝–크루거 곡선’ 너머: AI가 메타인지를 어떻게 분리하는가 (arXiv:2603.29681)"
 date: 2026-05-06 10:00:00 +0900
 categories: [Blog, AI]
-tags: [generative-ai, human-AI-interaction, metacognition, research-paper, LLM, calibration]
+tags: [논문-리뷰, generative-ai, human-AI-interaction, metacognition, research-paper, LLM, calibration]
 author: Ryu
 ---
 

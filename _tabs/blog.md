@@ -4,22 +4,6 @@ icon: fas fa-pen
 order: 1
 ---
 
-<nav class="topic-links" aria-label="글 주제">
-{% for pair in site.data.topics %}
-<a href="#{{ pair[0] }}">{{ pair[1].title }}</a>
-{% endfor %}
-</nav>
+{% include topic-list.html section="blog" %}
 
-{% assign articles = site.posts | where: 'article', true %}
-{% for pair in site.data.topics %}
-{% assign entries = articles | where: 'topic', pair[0] %}
-<h2 id="{{ pair[0] }}">{{ pair[1].title }} <small>{{ entries.size }}편</small></h2>
-{% include article-list.html posts=entries %}
-{% endfor %}
-{% assign other = articles | where_exp: 'entry', 'entry.topic == nil' %}
-{% if other.size > 0 %}
-<h2>그 밖의 글</h2>
-{% include article-list.html posts=other %}
-{% endif %}
-
-[연도별 전체 목록](/archives/) · [태그](/tags/) · [카테고리](/categories/)
+<p id="insights">커리어와 조직 이야기는 <a href="{{ '/growth/' | relative_url }}">일과 성장</a>에서, 책을 읽고 쓴 글은 <a href="{{ '/library/' | relative_url }}#reviews">서재</a>에서 볼 수 있습니다.</p>

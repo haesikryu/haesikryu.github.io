@@ -3,7 +3,7 @@ layout: post
 title: "관점을 디자인하라 (박용우)"
 date: 2025-12-19
 categories: [Book Review]
-tags: [design-your-perspective, productivity, career, perspective, design, design-thinking]
+tags: [인문과-자기계발, design-your-perspective, productivity, career, perspective, design, design-thinking]
 author: haesikryu
 ---
 

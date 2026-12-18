@@ -14,7 +14,10 @@ const centers = {
   'ai-architecture': [0.6, 0.26],
   software: [0.68, 0.69],
   field: [0.87, 0.29],
-  insights: [0.33, 0.76],
+  leadership: [0.23, 0.64],
+  career: [0.34, 0.77],
+  essay: [0.22, 0.84],
+  reviews: [0.47, 0.67],
   portfolio: [0.1, 0.68],
   other: [0.5, 0.5],
 };
