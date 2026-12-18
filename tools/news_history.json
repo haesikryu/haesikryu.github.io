@@ -1,165 +1,5 @@
 [
   {
-    "title": "코드 리뷰를 없애거나 AI에 맡기기 전에: 사람에게 남는 리뷰는 무엇인가",
-    "link": "https://news.hada.io/topic?id=38804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Claude가 지어낸 언어로 사고 과정을 숨기려 함, 언어학자가 이를 해독",
-    "link": "https://news.hada.io/topic?id=38803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Romacs: Rust로 구현한 Emacs, 180배 빨라지고 마침내 멀티스레드 지원",
-    "link": "https://news.hada.io/topic?id=38801&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "당신의 아들은 오픈소스 AI 해커인가요?",
-    "link": "https://news.hada.io/topic?id=38800&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Show GN: 명령어를 입력해서 읽는 터미널 모바일 청첩장 (테마 6종, 오픈소스)",
-    "link": "https://news.hada.io/topic?id=38799&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Investing in San Francisco",
-    "link": "https://openai.com/index/investing-in-san-francisco-housing",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Honoring human rights defenders",
-    "link": "https://openai.com/index/honoring-human-rights-defenders",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Additional privacy information for Australian users",
-    "link": "https://openai.com/policies/au-privacy-information",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Reconstructing molecular structures with AI",
-    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "New updates to SynthID Detector",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Our work with the Farm Bureau to support U.S. farmers",
-    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "The Open Data Behind Nemotron Models",
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Phonon TTS now speaks 15 languages",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "The passport data of world leaders was exposed by flaws in border systems",
-    "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-    "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-    "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
-    "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Albanese Calls AI a Major Factor in Global Cyberattack Surge",
-    "link": "https://www.unite.ai/albanese-calls-ai-a-major-factor-in-global-cyberattack-surge/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "OpenAI Establishes Shanghai Supply-Chain Unit for Consumer Hardware",
-    "link": "https://www.unite.ai/openai-establishes-shanghai-supply-chain-unit-for-consumer-hardware/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "TÜBİTAK BİLGEM Releases Bilge Turkish AI Models for Local Deployment",
-    "link": "https://www.unite.ai/tubitak-bilgem-releases-bilge-turkish-ai-models-for-local-deployment/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Your AI Pilot Never Saw a Ground Stop",
-    "link": "https://www.unite.ai/airline-customer-service-ai-faa-ground-stop/",
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Cisco Acquires Crimson Ray for Human-Governed AI Security Operations",
-    "link": "https://www.unite.ai/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations/",
-    "date": "2026-12-11"
-  },
-  {
     "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
     "link": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-12"
@@ -588,5 +428,30 @@
     "title": "How Gemini 4 is helping scientists accelerate their research",
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "date": "2026-12-17"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Sharon AI Secures Up to $400M in Senior Secured Debt for GPU Deployment",
+    "link": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Pangram, AI 글 탐지기 오탐 현상금 수상자 발표",
+    "link": "https://news.hada.io/topic?id=39224&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-18"
   }
 ]
