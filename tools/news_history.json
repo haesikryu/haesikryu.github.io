@@ -1,145 +1,5 @@
 [
   {
-    "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
-    "link": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "외교관은 세계를 어떻게 바라보는가",
-    "link": "https://news.hada.io/topic?id=38848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
-    "link": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
-    "link": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Cosmopolitan Libc 5.0 출시 - C/C++ 표준 호환성과 Windows 지원 개선",
-    "link": "https://news.hada.io/topic?id=38844&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Jensen Huang had another bad day in Congress",
-    "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Introducing GPT‑6.3 Astra",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "link": "https://huggingface.co/blog/training-swarms-part-2",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "For sale: Custom space program, ready to launch",
-    "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-    "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-    "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Discord is ditching Electron for a new Rust-based client",
-    "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-    "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
-    "link": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
-    "link": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
-    "link": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Before the ambulance arrives: How AI is helping the NHS rethink patient care",
-    "link": "https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "A concrete vision: Saint-Gobain and Microsoft Discovery build for the future",
-    "link": "https://news.microsoft.com/source/emea/features/a-concrete-vision-saint-gobain-and-microsoft-discovery-build-for-the-future/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Trump Orders Civilian Agencies to Use SI for Cybersecurity",
-    "link": "https://www.unite.ai/trump-orders-civilian-agencies-to-use-si-for-cybersecurity/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Thinking Machines Lab Shares Pre-Assistant Checkpoint for Research",
-    "link": "https://www.unite.ai/thinking-machines-lab-shares-pre-assistant-checkpoint-for-research/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Waters Seeks SEC Probe of NVIDIA’s Reinstatement of Jensen Huang",
-    "link": "https://www.unite.ai/waters-seeks-sec-probe-of-nvidias-reinstatement-of-jensen-huang/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Maryland Mobilizes National Guard for Cyber Incidents It Attributes to AI",
-    "link": "https://www.unite.ai/maryland-mobilizes-national-guard-for-cyber-incidents-it-attributes-to-ai/",
-    "date": "2026-12-12"
-  },
-  {
-    "title": "Senate Advances Bill to Let President Appoint Copyright Chief",
-    "link": "https://www.unite.ai/senate-advances-bill-to-let-president-appoint-copyright-chief/",
-    "date": "2026-12-12"
-  },
-  {
     "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
     "link": "https://news.hada.io/topic?id=38903&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-13"
@@ -453,5 +313,30 @@
     "title": "Pangram, AI 글 탐지기 오탐 현상금 수상자 발표",
     "link": "https://news.hada.io/topic?id=39224&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-18"
+  },
+  {
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
+    "link": "https://news.hada.io/topic?id=39282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
+    "link": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "date": "2026-12-19"
   }
 ]
