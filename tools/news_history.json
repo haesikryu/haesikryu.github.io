@@ -1,95 +1,5 @@
 [
   {
-    "title": "네이버의 물류 투자는 주주 입장에서도 일자리 측면에서도 좋지 않습니다",
-    "link": "https://news.hada.io/topic?id=38903&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "OpenAI, 매출 성장세가 크게 둔화한 것으로 알려져",
-    "link": "https://news.hada.io/topic?id=38902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Chrome과 Edge, HTML `&lt;install&gt;` 태그로 PWA 설치 지원",
-    "link": "https://news.hada.io/topic?id=38900&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Seagate, 내년 HDD 생산분 전량 판매… 가격을 계속 올려도 아직 상한선 못 찾아",
-    "link": "https://news.hada.io/topic?id=38898&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Show HN: No Slop UI - Claude Code와 Codex용 무료 UI 디자인 스킬",
-    "link": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Fairy 서비스 오픈 및 GeekNews Show GN 연동",
-    "link": "https://news.hada.io/blog/fairy_and_geeknews",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "GeekBadge 시스템을 추가했습니다",
-    "link": "https://news.hada.io/blog/introducing_geekbadge",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "List 가 GeekLists 기능으로 확대 개편 되었습니다.",
-    "link": "https://news.hada.io/blog/GeekLists",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "‘함께 보면 좋은 글’ 기능을 추가했습니다",
-    "link": "https://news.hada.io/blog/related-reads",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "GeekNews를 편하게 구독하는 법",
-    "link": "https://news.hada.io/blog/subscribe_geeknews",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "AI46 Signs MoU to Build Jordan’s Physical AI Data Infrastructure",
-    "link": "https://www.unite.ai/ai46-signs-mou-to-build-jordans-physical-ai-data-infrastructure/",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "LG Display’s Real Face Adds Software-Driven Expressions to Humanoids",
-    "link": "https://www.unite.ai/lg-displays-real-face-adds-software-driven-expressions-to-humanoids/",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Hi3D Review: I Turned My Running Shoe Into a 3D Model",
-    "link": "https://www.unite.ai/hi3d-review/",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "OpenAI Adds 12 Manuscripts Claiming Riemann and Abc Proofs",
-    "link": "https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/",
-    "date": "2026-12-13"
-  },
-  {
-    "title": "Google Reportedly Pauses Work With AI Training-Data Provider Mercor",
-    "link": "https://www.unite.ai/google-reportedly-pauses-work-with-ai-training-data-provider-mercor/",
-    "date": "2026-12-13"
-  },
-  {
     "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
     "link": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-14"
@@ -363,5 +273,30 @@
     "title": "Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus",
     "link": "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
     "date": "2026-12-19"
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
+    "link": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "Ming-Image Design Layer - 이미지 한 장을 편집 가능한 여러 레이어로 분리하는 AI 모델",
+    "link": "https://news.hada.io/topic?id=39333&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-20"
+  },
+  {
+    "title": "Claude API 요금을 내지 마세요",
+    "link": "https://news.hada.io/topic?id=39332&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-20"
   }
 ]
