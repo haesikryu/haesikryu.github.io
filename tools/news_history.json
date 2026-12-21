@@ -1,80 +1,5 @@
 [
   {
-    "title": "Show GN: GridNib - SQL 조회 결과에서 셀을 고치고 커밋 전에 변경을 검토하는 에디터",
-    "link": "https://news.hada.io/topic?id=38975&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Show GN: 에이전트 26개로 1인 회사를 굴리며 쓴 Claude Code 한국어 가이드 7편 (설치·권한 모드·hooks·서브에이...",
-    "link": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "변호사 없이 혼자 민사소송에 나서는 사람들을 위한 안내서",
-    "link": "https://news.hada.io/topic?id=38973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Show GN: personal-harness-kit - AI 코딩 에이전트가 내 규칙을 제때 기억하게 하는 개인 하네스 공개합니다.",
-    "link": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "창업자 주도 마케팅이 대중화되기 전, a16z의 전략",
-    "link": "https://news.hada.io/topic?id=38971&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Claude users’ biggest request is AI safety",
-    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-    "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Who Checks What a Sponsored AI Agent Tells You?",
-    "link": "https://www.unite.ai/chatgpt-sponsored-agents-advertiser-accountability/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "South Korea Unveils Free Nationwide AI Services for Everyday Use",
-    "link": "https://www.unite.ai/south-korea-unveils-free-nationwide-ai-services-for-everyday-use/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "N8n Adds Microsoft Teams, WhatsApp and API Channels to Agents Preview",
-    "link": "https://www.unite.ai/n8n-adds-microsoft-teams-whatsapp-and-api-channels-to-agents-preview/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Huawei Details Stellar AI Automation for Enterprise Networks",
-    "link": "https://www.unite.ai/huawei-details-stellar-ai-automation-for-enterprise-networks/",
-    "date": "2026-12-14"
-  },
-  {
-    "title": "Advokatfirman Fylgia Plans Firmwide Harvey Rollout After Pilot",
-    "link": "https://www.unite.ai/advokatfirman-fylgia-plans-firmwide-harvey-rollout-after-pilot/",
-    "date": "2026-12-14"
-  },
-  {
     "title": "OpenAI Rolls Out Skydive for Faster Computer Control on macOS",
     "link": "https://www.unite.ai/openai-rolls-out-skydive-for-faster-computer-control-on-macos/",
     "date": "2026-12-15"
@@ -323,5 +248,30 @@
     "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "date": "2026-12-20"
+  },
+  {
+    "title": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals",
+    "link": "https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "ASUS Announces Extra Employee Bonuses as Its AI Business Expands",
+    "link": "https://www.unite.ai/asus-announces-extra-employee-bonuses-as-its-ai-business-expands/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Show GN: AI Anime Generator - 텍스트와 사진으로 애니메이션 풍 이미지를 만드는 웹 도구",
+    "link": "https://news.hada.io/topic?id=39400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+    "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-21"
   }
 ]
