@@ -42,6 +42,7 @@ ai-engineering:
     cursor-codex-claude-code-antigravity-comparison: 개발 작업에 따라 네 가지 코딩 도구를 선택하고 조합하는 방법을 정리합니다.
     ai-engineering-four-layers-prompt-context-harness-loop: 프롬프트, 컨텍스트, 하네스, 반복 루프가 하나의 AI 시스템에서 맡는 역할을 설명합니다.
     ai-native-developer: AI가 작성한 코드의 방향을 결정하고 결과에 책임지는 개발자의 역할을 살펴봅니다.
+    future-of-ai-and-software-engineering: null
     rea-codex-mcp-setup-macos: null
     arxiv-2603-ai-metacognitive-decoupling: AI의 도움을 받을 때 실제 수행 능력과 자기 평가 사이에 어떤 차이가 생기는지 논문을 읽어봅니다.
 software:
