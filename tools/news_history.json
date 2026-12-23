@@ -1,55 +1,5 @@
 [
   {
-    "title": "Nvidia reportedly pauses AI chip shipments to China",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-    "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Claude now lets you create widgets on iOS and Android",
-    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "AI 공격 도구, 기술 부채에 마진콜을 걸다",
-    "link": "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Meta Launches Muse AI Agent in India With WhatsApp Access",
-    "link": "https://www.unite.ai/meta-launches-muse-ai-agent-in-india-with-whatsapp-access/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "date": "2026-12-16"
-  },
-  {
-    "title": "STMicroelectronics to Supply InP Lasers for AWS AI Data Centers",
-    "link": "https://www.unite.ai/stmicroelectronics-to-supply-inp-lasers-for-aws-ai-data-centers/",
-    "date": "2026-12-16"
-  },
-  {
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
     "date": "2026-12-17"
@@ -293,5 +243,30 @@
     "title": "Space AI in 2027: Satellites Will Decide Which Data Is Worth Sending Home",
     "link": "https://www.unite.ai/space-ai-in-2027-satellites-will-decide-which-data-is-worth-sending-home/",
     "date": "2026-12-22"
+  },
+  {
+    "title": "AI agents are asking questions about their consciousness",
+    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Fireworks AI Makes Flex and Spot Inference Generally Available",
+    "link": "https://www.unite.ai/fireworks-ai-makes-flex-and-spot-inference-generally-available/",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "LG Uplus Launches Ixi Driving for Multi-Step In-Car Voice Control",
+    "link": "https://www.unite.ai/lg-uplus-launches-ixi-driving-for-multi-step-in-car-voice-control/",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "date": "2026-12-23"
   }
 ]
