@@ -1,55 +1,5 @@
 [
   {
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Google launches Titanium, its first dedicated frontier cyber model",
-    "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
-    "link": "https://news.hada.io/topic?id=39147&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Open models had a moment this year: Here's what you need to know about them.",
-    "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "link": "https://openai.com/business/customer-stories/perfectted",
-    "date": "2026-12-17"
-  },
-  {
-    "title": "How Gemini 4 is helping scientists accelerate their research",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "date": "2026-12-17"
-  },
-  {
     "title": "Thinking Machines launches its real-time AI model in limited preview",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "date": "2026-12-18"
@@ -293,5 +243,30 @@
     "title": "Shanghai Outlines Monthly AI Token Subsidies for Microenterprises",
     "link": "https://www.unite.ai/shanghai-outlines-monthly-ai-token-subsidies-for-microenterprises/",
     "date": "2026-12-23"
+  },
+  {
+    "title": "네덜란드 법원, Meta 스마트 안경 판매 금지와 개인정보 처리 제한 명령",
+    "link": "https://news.hada.io/topic?id=39636&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "젠슨 황 “Nvidia는 이제 프런티어 AI 모델 기업이 될 것”",
+    "link": "https://news.hada.io/topic?id=39635&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "date": "2026-12-24"
   }
 ]
