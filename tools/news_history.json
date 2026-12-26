@@ -1,55 +1,5 @@
 [
   {
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "AI 벤치마크 점수는 빙산의 일각, 어떤 모델에 일을 맡길 수 있을까?",
-    "link": "https://news.hada.io/topic?id=39282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "Show HN: RTX 3090 한 장으로 Mistral 5 Nano(95B)에서 초당 107.9토큰 생성",
-    "link": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "Liquid AI Details ParaTTT for Parallel Test-Time Training Layers",
-    "link": "https://www.unite.ai/liquid-ai-details-parattt-for-parallel-test-time-training-layers/",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "X-Humanoid Launches TianYi 3.0 at Global Ecosystem Conference",
-    "link": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/",
-    "date": "2026-12-19"
-  },
-  {
-    "title": "Anthropic Plans LLM Pretraining Research Blocks for Next Claude Opus",
-    "link": "https://www.unite.ai/anthropic-plans-llm-pretraining-research-blocks-for-next-claude-opus/",
-    "date": "2026-12-19"
-  },
-  {
     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
     "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
     "date": "2026-12-20"
@@ -293,5 +243,30 @@
     "title": "오픈 웨이트 AI 모델 입문 가이드 - 모델 선택부터 로컬 실행, API 비용 관리까지",
     "link": "https://news.hada.io/topic?id=39681&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-25"
+  },
+  {
+    "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
+    "link": "https://news.hada.io/topic?id=39716&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "date": "2026-12-26"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "date": "2026-12-26"
   }
 ]
