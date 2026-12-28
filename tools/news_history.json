@@ -1,30 +1,5 @@
 [
   {
-    "title": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals",
-    "link": "https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "ASUS Announces Extra Employee Bonuses as Its AI Business Expands",
-    "link": "https://www.unite.ai/asus-announces-extra-employee-bonuses-as-its-ai-business-expands/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Show GN: AI Anime Generator - 텍스트와 사진으로 애니메이션 풍 이미지를 만드는 웹 도구",
-    "link": "https://news.hada.io/topic?id=39400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "date": "2026-12-21"
-  },
-  {
-    "title": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
-    "link": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-21"
-  },
-  {
     "title": "OpenAI Voyager 발표 - 기업과 연구기관의 난제 해결에 최신 AI 모델을 활용하는 협력 프로그램",
     "link": "https://news.hada.io/topic?id=39437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-22"
@@ -278,5 +253,25 @@
     "title": "FTLC - 오브젝트 파일 없이 빌드하는 C/C++ 컴파일러",
     "link": "https://news.hada.io/topic?id=39783&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2026-12-27"
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "South Korea’s PIPC Issues Privacy Guidance for Agentic AI",
+    "link": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "date": "2026-12-28"
   }
 ]
