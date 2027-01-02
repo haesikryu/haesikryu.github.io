@@ -1,50 +1,5 @@
 [
   {
-    "title": "구글, 사진과 영상으로 3D 얼굴을 복원하고 전신을 제어하는 오픈소스 모델 GNM 공개",
-    "link": "https://news.hada.io/topic?id=39716&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "Why tech made us feel insane this year",
-    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "Animating worlds",
-    "link": "https://openai.com/index/animating-worlds",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "A Sonnet for Another Machine",
-    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "Ant Group Releases Ling-3.3-Flash for Multimodal Agentic Workflows",
-    "link": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "Show GN: AI Studio Showcase (djai) 앱 모음 - 가입 없이 브라우저에서 바로 실행하는 한국어 게임·AI 앱 75개",
-    "link": "https://news.hada.io/topic?id=39733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "Evenlab - 색상을 바꿔도 명암비를 유지하는 색 공간",
-    "link": "https://news.hada.io/topic?id=39736&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-26"
-  },
-  {
-    "title": "2026년, 엔지니어 성과 평가는 달라졌을까?",
-    "link": "https://news.hada.io/topic?id=39735&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "date": "2026-12-26"
-  },
-  {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "date": "2026-12-27"
@@ -277,6 +232,31 @@
   {
     "title": "OpenAI Posts 29-Part Tensor Series Claiming Grand Riemann Proof",
     "link": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+    "date": "2027-01-02"
+  },
+  {
+    "title": "통제 불능인 건 AI가 아니라 AI 기업의 CEO들이다",
+    "link": "https://news.hada.io/topic?id=40173&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2027-01-02"
+  },
+  {
+    "title": "Dory 2.0 4B - 질문의 난이도에 따라 생각하는 깊이를 조절할 수 있는 NVIDIA의 경량 언어 모델",
+    "link": "https://news.hada.io/topic?id=40167&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "date": "2027-01-02"
+  },
+  {
+    "title": "Noah Labs Brings Offline AI Coding Agents to Legacy Software Modernization",
+    "link": "https://www.unite.ai/noah-labs-offline-ai-coding-agents/",
+    "date": "2027-01-02"
+  },
+  {
+    "title": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+    "link": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/",
+    "date": "2027-01-02"
+  },
+  {
+    "title": "Ask HN: 특정 AI 업체에 종속되지 않기 위해 어떤 도구를 쓰시나요?",
+    "link": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "date": "2027-01-02"
   }
 ]
